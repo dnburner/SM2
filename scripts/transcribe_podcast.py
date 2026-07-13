@@ -18,12 +18,65 @@ Install dependencies:
 """
 
 import argparse
+import json
+import re
 import sys
+import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
+
+
+def resolve_apple_podcasts_url(url: str) -> str:
+    """Apple Podcasts pages aren't playable media links, so resolve them to
+    the actual episode audio file via the iTunes lookup API + the show's
+    RSS feed."""
+    show_match = re.search(r"/id(\d+)", url)
+    if not show_match:
+        return url
+
+    episode_match = re.search(r"[?&]i=(\d+)", url)
+    if episode_match:
+        episode_id = episode_match.group(1)
+        lookup_url = f"https://itunes.apple.com/lookup?id={episode_id}&entity=podcastEpisode"
+        with urllib.request.urlopen(lookup_url, timeout=15) as resp:
+            data = json.load(resp)
+        for result in data.get("results", []):
+            if result.get("episodeUrl"):
+                return result["episodeUrl"]
+
+    # No episode id (or lookup failed) - fall back to the latest episode
+    # in the show's RSS feed.
+    show_id = show_match.group(1)
+    lookup_url = f"https://itunes.apple.com/lookup?id={show_id}&entity=podcast"
+    with urllib.request.urlopen(lookup_url, timeout=15) as resp:
+        data = json.load(resp)
+
+    feed_url = next(
+        (r["feedUrl"] for r in data.get("results", []) if r.get("feedUrl")), None
+    )
+    if not feed_url:
+        return url
+
+    with urllib.request.urlopen(feed_url, timeout=15) as resp:
+        feed_xml = resp.read()
+    root = ET.fromstring(feed_xml)
+    item = root.find("./channel/item")
+    if item is not None:
+        enclosure = item.find("enclosure")
+        if enclosure is not None and enclosure.get("url"):
+            return enclosure.get("url")
+
+    return url
 
 
 def download_audio(url: str, workdir: Path) -> Path:
     import yt_dlp
+
+    if "podcasts.apple.com" in url:
+        resolved = resolve_apple_podcasts_url(url)
+        if resolved != url:
+            print(f"Resolved Apple Podcasts link to audio file: {resolved}")
+            url = resolved
 
     outtmpl = str(workdir / "%(title).200s.%(ext)s")
     ydl_opts = {
