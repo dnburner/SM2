@@ -1,0 +1,1104 @@
+Welcome to FICFocus, where Bloomberg intelligence, fixed income, credit currency, and commodity
+strategists and analysts discuss their short and long-term views on debt markets and
+issuers.
+Now, here's the Bloomberg Intelligence FIC research team.
+Good tidings, earl listeners, and welcome to the July 2026 edition of State of Distressed
+debt.
+Part of the FICFocus podcast series where we focus on the U.S. Trust, Distressed, and Bank
+of Sea markets, I'm your host, Noel Hebert, and joining me to explore the State of
+Play, Senior Litigation Analyst, Nagisa Bluku, and Senior Distressed Analyst, Phil Brindell,
+each of us of Bloomberg intelligence, that's the research arm of Bloomberg LP.
+In addition, we're excited to bring you Phil and Nagisa's conversation with John Hennesse.
+He's the founder and CEO of Sea Street Advisory Group, one of the nation's premier strategic
+communications firms.
+Sea Street is focused on helping companies navigate restrictions, LMEs, chapter 11s, all those
+fun and complex financial situations, so a great conversation there.
+Before we get into that, however, we do like to start with a little bit of a state of play,
+kind of a level set, you know, across high yield July is, you know, depending on your look
+back period, probably the strongest or certainly among the strongest in terms of average performance
+for the asset class this year, we enter in with relatively tight spread, relatively narrow
+distress, which brings Phil, you into the conversation.
+You know, it's been, you know, a little bit of a slog at least in the high yield landscape
+here today, but positive returns, nonetheless, what have you been seeing in distress, and
+I guess more importantly, what are we looking for through the back half of the year?
+We're sitting in front of the worst part of the calendar, historically, even though I think
+last year was actually pretty good, but like August, July is actually supposed to be somewhat
+positive or at least a break even month for, I believe it's a distress, but like August,
+September, October are pretty bad months, and even November tends to be negative.
+But what we've seen at least through June, and you know, actually we've flatlined the number
+of distress bonds at 68 billion across the, you know, the U.S. high yield index, which
+is kind of interesting, that's about a four and a half percent level.
+And it seems like that's where we've kind of set the floor.
+We have a slew of communication names, a slew of technology names, and when I say slew,
+it's not, you know, nothing that peaks 11%, but it's about 10.6 or 7% for communications
+and then just under 10% for technology.
+But again, what we're seeing also is that high yield, I think we're seeing less distress
+because when we take a look at just loans over 20%, yielding over 20%, we're debt in general,
+yielding over 20%, we're really seeing loans show up there.
+And then I think technology names actually, you know, really dominate that space as well.
+So, and then obviously private credit, we've been hearing murmurs that like things are really
+not looking great over there.
+But yeah, so I would say more of the same that we're just kind of like, and you know, this
+isn't not strange for high yield rallies and cycles is that you just sort of bounce along
+a trough of distressed until, you know, finally, you see it spring higher.
+And we haven't seen that in quite a long time.
+It's been 71 months since the distressed ratio has been over 11%, so I'm kind of waiting.
+You may have to keep waiting.
+It seems to be sort of the dynamic that's in the market right now where it's, yeah, there's
+only two states of play, right, you're either currently distressed or you're trading around
+two basis points or tighter.
+So, I am kind of curious in terms of, you know, the market is obviously proving to be very
+resilient here.
+We do have a handful of names.
+Like I said, that are more perennially distressed as they're, are there any catalysts that you
+look for?
+I mean, it just seems, you know, the bids are relatively indefatigable here.
+You know, is there anything that sort of gets us off the Schneid that gets people more concerned
+with credit?
+There's just too much capital out there and yield terms.
+People are still just attracted to where the market's at.
+And you'll hear a little bit in our conversation with John Hannes, but like one of the things that
+I think we're going to consistently see is that a lot of the inflation, you know, companies
+are reluctant to raise prices and risk losing customers immediately, especially with inflationary
+pressures.
+And I think, but over time, they start realizing, hey, we got to, we got to make money.
+That's one of the objectives of companies.
+And you know, one of the things John pointed out is that, yeah, LMEs are really hot right
+now, but he does expect things to kind of like, to hire down the road on account that these
+LMEs kind of generally fail in terms of, and they just, they just extend the runway and
+but typically the planes aren't getting off the ground.
+So you know, we'll see, but I generally think that a lot of the things that we're seeing,
+you know, a tough consumer environment, AI investment, possibly losing its momentum, all
+these things are kind of setting up.
+And you know, maybe we'll see that in two QE earnings when they finally get announced.
+I mean, the early, the early two QE earnings reports are usually quite positive, and the
+lagrids, which is what I'm used to is, you know, they show up on the 15th of August with
+our earnings reports.
+And that's generally where you see a lot of the more troubling names.
+But, you know, I think we're still focused on kind of seeing these names bear out, you
+know, like what we think is a troubling macro environment.
+And the high, and the high, higher for longer continues to be a sticking point.
+It just makes refinancing so tough.
+Well, we say that maybe in certain parts of the market, but you did reference there sort
+of the conversation that you didn't have with John Hennesse.
+So that's probably the right point to bring that conversation in now.
+So without further ado, we'll give you the swish and Phil and Negisa's conversation with
+John Hennesse.
+Welcome listeners.
+Negisa and I are thrilled to welcome John Hennesse to our state of distress podcast.
+John is the founder and CEO of Sea Street Advisory Group, one of the premier strategic communication
+firms in this special situations and restructuring space.
+We founded Sea Street in 2021 after 20 years at Kirkland and Ellis in their leading debtor's
+restructuring practice.
+John, welcome.
+Thank you guys so much.
+It's great to be here.
+So John, I want to start out with a quick bio.
+You went to Union College, then the Benjamin Cardoza School of Law.
+You are a K&E for 20 years, 2001 to 2021.
+And I guess right off the bat, I'd like to take a brief pause.
+And did you realize that this was the space that you wanted to call home?
+Sure.
+So after graduating from Cardoza, actually prior to graduating from Cardoza, I was a summer
+associate at Wildgacha.
+And at Wildgacha, one of my first days, I was sitting on, I believe it was the 29th floor
+of the GM building and Harvey Miller, who was the king of bankruptcy, king of the restructuring
+world, very intimidating figure, always wore his tailored suits and his suspenders, kind
+of stuck his head into my office, said hello, asked me a couple questions, and then just
+like walked out.
+From there, I met all the people, because I was on the 29th floor, which was the restructuring
+floor, all of the restructuring attorneys started to see what they did.
+I thought I wanted to be an M&A lawyer.
+I did one M&A assignment and found myself bored out of my mind, didn't realize that being
+an M&A lawyer was not necessarily doing the deal, which, you know, I think depending on
+the firm and depending on the people it can be, but the one deal that I got put on, it wasn't,
+we were literally sitting around waiting to hear from the business people.
+And then I got involved in a couple of restructuring and saw what the restructuring lawyers did.
+And they were involved in everything from strategy to how to put the deals together, there
+was yelling, there was screaming, it was, I felt it to be exciting.
+So I went back to my, you know, finishing law school and started it while in the restructuring
+group.
+And so that was my, my start there, and I learned a huge amount from all the amazing lawyers
+and partners that while some of them like Paul Boss, I ended up being partners with for
+a while.
+It was an incredible, incredible run.
+I remember that 29th floor in the GM building quite, I think I was like, it's thermonine with
+Carl Icono is definitely interesting times.
+Yeah, so founding C street advisory in 2021, and I'm going to read this.
+I found it off your website.
+I thought it was fascinating.
+And I thought it said so much C street was built on a simple idea, the most consequential
+moments in business require a different kind of advisor, one who has lived these situations
+from the inside, not studied them, not observed them from the outside, lived them as partners,
+operators, and advisors at the highest levels of law and business.
+And I was thinking as I read that, I love that mission statement, you know, humans are
+still making the biggest decisions, despite AI kind of showing up every now and then.
+And while expertise is flailing in many corners of the world, I'd argue it is most needed
+now, please take a moment to share what you would like our listeners to know about your
+firm.
+Sure.
+So, you know, I spent, as you mentioned, the 20 years at Kirkland and focused almost all on
+company side work.
+So public company, restructuring, increasing crises and private companies, so portfolio companies
+and private equity funds.
+What I loved about it as I mentioned was we got involved, you were involved in everything,
+we were involved in the business, the strategy, all of the discussions, but what I did find
+was that communications was always a little bit, you know, to the side.
+It wasn't looked at as strategy, it was looked at as kind of, okay, we need a press release,
+we need, you know, we need some talking points, whatever it might be.
+But as I was working with management teams, what I was finding was the biggest stress the
+management teams that would have was not what's the deal going to necessarily look like,
+right?
+Or how are we going to negotiate it?
+That was kind of being done.
+It was, how do we talk about everything that's happening right now with our stakeholders?
+Our employees are asking questions, our customers are asking questions, our suppliers are asking
+questions.
+And there's real ramifications to any of those stakeholders losing focus or losing confidence.
+And so I would work very closely with management to put together those messages, but it was
+really my job.
+I always thought there was an opportunity in the market to have a firm that actually stepped
+in and like we wrote, you know, with an insider's view of how these situations unfold, what
+the dynamics are, not coming in from the outside, but really working it from the inside.
+And so we started C-street.
+And what we found knock on wood is that it's going well and people see the value in it.
+And so when we get involved in the situation, we dive in, we roll our sleeves up, we learn
+everything about the company.
+It's almost thinking about it like a management consultant coming in and saying, okay, give
+me the deep download.
+I need to know everything from where the company comes from, where's the company going, what
+is the company do?
+Let's map out all the stakeholders.
+And let's map out what those stakeholders are going to be concerned with and thinking
+about, how can those stakeholders impact the business in a negative way?
+How can if we get their confidence, they help us increase the value of the company.
+And we dive in and we work directly with the leadership team, but also the other professionals,
+the lawyers, the bankers, the financial advisors, the board of directors, making sure everyone
+is together, everyone is consistent with what they're saying, cohesive with what they're
+saying.
+It's collaborative.
+And we find that that adds such value.
+And so the strategic communications work is not just, are we scribes, are we just writing
+down what we're hearing, are we putting a press release out when the deal is done?
+The strategic communications is truly a strategy.
+It's a business strategy for how to maximize value.
+So that's how we look at it, one last thing, and at the risk of talking too much, which
+I always do, and our team, as we've trained them, there's a couple of things that we really
+focus on.
+And I think this is really important, because we've had very little attrition, and we have
+incredible, not just camaraderie, but collaboration.
+And there's two things that we focus on.
+And before, when we make it offer, before anyone joins the firm, I talk to them, and I tell
+them these two things.
+It's all about culture.
+Number one is internal.
+We have each other's backs.
+There are no sharp elbows.
+There's no competition.
+There's nothing about origination.
+It's all about coming together to do the job for the clients, and it's there to support
+each other.
+So if there's a mistake, we all jump in and fix it.
+If there's a success, we all celebrate in it.
+If we see sharp elbows, if we see competition, there will be one conversation of that can't
+happen.
+Let's work through it.
+If we see it again, the next conversation will be you have to leave, because we're not going
+to allow that to infiltrate the culture that we're building.
+Number two, we are a client service business, and that means 24-7 client service.
+And a lot of the people we hire are younger, and I'll say, if you're sitting down on a Sunday
+to meet your significant others, parents, for the first time over brunch, and a client calls,
+you're taking that call.
+You get up and you take it, because that is the job.
+It doesn't mean that you can't take vacation.
+It doesn't mean that you can't have time off, of course you can.
+You need it.
+Everybody needs that.
+But now go back to number one.
+We all work together.
+We all have each other's backs.
+We all support each other.
+And by the way, if you are in vacation, but you don't want to miss out on the situation you've
+been working on for the last three months, and you want to do it for vacation, you can
+so long as you really can handle it.
+So that's kind of the culture that we've created, and what that means is that our team
+not only has each other's backs, they have the clients backs, and they jump in and they
+think about the clients as much or more than the clients are thinking about themselves,
+and they're anticipating what's going to happen next, and they're letting the clients know
+and they're providing real strategic advice.
+So that's what we're building here.
+That's what we've been building.
+For me, it's incredible to come to work every day and work with all these amazing people
+that jump in and care so much, but that was a very long answer to your question, which
+I probably hear.
+No, well, it's fascinating.
+And I wonder how much of it comes from what you've learned at K&E, and sometimes we learn
+we see things we don't like, and then we bring them, or sometimes it's like, wow, I want
+to recreate what we had.
+It's a sense of transparency there, and being upfront is fundamental to your business.
+I would say to the K&E point, there's kind of three things throughout my career, or three
+places where I've learned so much, and while so much of it was Harvey, and Harvey, he perfected
+his craft.
+He cared about every little detail.
+For those people who are listening right now who know what a joint administration motion
+is in a bankruptcy case, which is the most mundane motion you could file, there's no judge
+in the world that's not going to approve it.
+He would actually read every single one, and he'd actually mark them up, because he cared
+about every word that was going out the door, and I think that was a lesson that I took about.
+You need things.
+You have to care so much about the work that you're doing in the work product.
+I then took a break actually from law during the dot-com boom and tried to start a company.
+What I learned from that was it's great to think about a company and write a lot of business
+plans, but companies have to make money, have to make profit.
+That part I kind of missed.
+Then third, at Kirkland, what I learned was it was all about the collaboration.
+Jeff Thomas, who was the chair of Kirkland from 2010 to 2020, when he came in as chair,
+he actually sat the partner's dad at a partner's meeting and told everyone that we were all
+everybody had to be collaborative, that we were going to go, and I'm truncating this,
+we're going to go away from an origination system to a team-based system for getting clients.
+We're going to be working collaboratively to help not just do the best work for those clients,
+but try to expand relationships.
+That collaborative approach really, truly, changed the firm and turned the firm into what
+it is today, and Jeff Thomas handed the baton off to John Ellis who has obviously continued
+that trajectory and done an amazing job and you brought up AI before and think about what he's
+doing there. I've learned on those things and tried to bring them all to C Street, that we need
+to do the best work, we need to have a collaborative culture, and we need to be entrepreneurial and thoughtful
+for our clients. That's great. I want to jump into how we first met, because I think that's
+illustrative of so many of the concepts that we're kind of talking about in terms of, especially
+consequential moments, and that was Welman's restructuring in 2007 to 2009, I believe. I was
+working to stress situations out for BlackRock, your K&E. Boy, talk about a company living on the
+knife's edge. That would, in all my workouts, like 10, 15 years, that one was like no other, and
+we were one of the pockets of new money, just to give a small synopsis for people because I
+don't imagine many of the listeners are familiar with Welman. Welman was a small player in the pet
+resin business with a relatively new facility and an old facility, an eventual consolidation target,
+but not in the downturn it was experienced. It made the hard decision to shutter its old
+facility and go to loan in its newer facility in Post-Catrina, Louisiana. You had revolver banks with
+a first lean on working capital, you had first lean term lenders, 185 million with a first lean on
+PPA, and then you had us who were sitting in the second lean term loan, and that had seconds on both
+the working capital assets and the PPA, which made it kind of interesting. John, I'm going to let
+you give me what you remember of that. I appreciate whatever that may be because I didn't realize it was
+a while ago. You were living it day by day. I was kind of sitting back there running a
+comportfully of distressed situations, and I was kind of thinking about it a lot at the time because
+it was one of those that constantly needed attention, but maybe you can talk a little bit from your
+purview. Sure. I remember the case incredibly well because to your point, it was one of those
+situations. It was unique because it was not linear. It was unique because the first lean and the
+second lean almost like what they wanted and where they were and who they were aligning themselves with
+was not the typical way it would work, but my recollection was this and maybe I have it a little
+bit wrong because it was 15, 16 years ago. I remember we had a massive valuation litigation,
+right? Yes. We were really teamed up, I believe, with you on the second lean, and the first
+lean really wanted to get rid of the plants and kind of just sell them. I don't know if you recall
+this, but for me, what I remember most was we went in to court and we had this litigation. We had
+our expert, first lean said their experts, second lean said their expert, and it was Judge Bernstein
+in the Southern District, and Judge Bernstein listened to the whole trial, listened to all the
+evidence, and then at the kind of went back into his chambers and said to us as he was going back,
+I'm going to make my decision today because I'm going away on vacation. He went into his chambers
+for a while. He came back and I remember he said, I really didn't like the debtors expert. I didn't
+find the debtors expert credible, and I didn't really find the first lean expert credible, but I did
+find the second lean expert credible except for one piece. He said, I'm going to basically change
+this one thing and by changing the one thing from the expert of the second lean, the first lean's
+one. We lost. We and you lost, and then he left, and because of that, we had to shut down. I think
+two plants. I thought there were three, and we kept one alive, right, that we then were struggling.
+We thought we're going to have to liquidate the company, and Brandon Abersald, who was at
+Lesard at the time, and he was a young banker who was working on me. I remember the weekend after I
+called and I said that weekend after the decision, I was like, what do we do here? We cannot let this
+company liquidate. We've got to do something. What we realized was that the only way they could sell
+the plant was I think it was BP that was involved was if BP agreed to kind of go with whoever the buyer
+for that plant was going to be in the liquidation. We decided we had to get BP on our side to say
+BP would never go with that plant. Anyway, we orchestrated this whole thing. I won't go into all the
+details. The thing that I remember most was when the judge got back from vacation, we asked for a
+chamber's conference, and we said to the judge, I said to the judge, as I said before the trial
+started, that if you had ruled in the first lean's favor, the company was going to have to shut down,
+we were going to have to lay off a lot of people. You made that decision, and so we had to shut down
+two of the plants and lay off. I was like 400 people. I remember him just looking at me and shocked,
+and saying, wait a second, my decision, did that? Can you start the plants up again? We were like, no,
+and he was like, wait, and he just didn't understand at all. It was a moment where I realized again,
+we want to come back to communications, how important communications are. I thought I had
+been very clear at the start of the trial about what the ramifications would be if we lost.
+The judge clearly either didn't hear it, or I didn't communicate it well enough. I don't
+want to put that on Judge Bernstein, but his decision had massive ramifications, and he could have
+done a lot of things. He didn't have to decide. He could have said, look, I'm troubled by all
+of the experts here, and I'm not sure what to do or what to rule. I'm going to hold off on it,
+and I think you should all really get into a room and figure it out because I don't know who's going
+to win this, and we could have all gotten in and negotiated it. But he was running off to vacation,
+he made a decision, and that decision had big ramifications. But I do remember we pulled it all together,
+and got a restructuring done around that final, that the largest plant, which I wasn't sure
+was going to happen, and to this day, Brandon, Aberson, and I, every time we go and sit down for coffee
+or drink or dinner, we talk about Walnut. I believe it because it was one of those cases where I,
+you know, and I mean, I was just kind of a blank checkbook at the fund, and it was like, okay,
+what are we going to do here? And I remember our conscious decision was, okay, we're going to liquidate,
+and we're going to get something from the receivables inventory. Maybe we're not, but like,
+what we're not going to do is put new money into a situation that we don't think is going to be
+sustainable or make money. And I mean, the cold hard facts of investing sometimes can be as rough as,
+you know, perhaps that decision, you know, on the court. And it is all kind of interesting,
+you know, so much later, because, you know, to a certain extent, you see courts handling this a lot
+more, you know, a lot differently today than, you know, those cold, you know, a court is presented
+with the numbers, it was presented with evaluation arguments, and then it made a cold hard choice,
+and, you know, there were ramifications from that. I mean, one of the interesting ramifications
+was because of that high number, and we were trying to put take back debt onto the, it was like,
+well, that's too much debt. We're not going to write an equity check behind that. And so it brought
+all kinds of interesting things into it. I, yeah, we don't want to take the whole listener audience
+back to well, and even though it's fascinating case, what I would like to talk about is just
+basically board dynamics. I know firsthand that board dynamics amid consequential moments can
+radically alter a company's fortunes. As a K&E debtors counsel, you were there for many of these
+moments. I can imagine that C Street advisory reps in that regard are just getting significantly more.
+Throwing top of that, many of our listeners have never sat on a board, and that decision making
+may be speculated at, but fundamentally, it's a bit of a black box. That's where I'd like to focus our
+conversation initially. Maybe start with what you often share with investors about board dynamics
+that they generally don't appreciate. Sure. Well, if you think about any difficult situation,
+right? So here's the way they typically start, right? You have a management team that is operating
+in its business, and there's some challenge, whether that is, there's too much debt and they're
+having a liquidity issue because they need to make an interest payment, whether something leaks into
+the press about that a maturity coming up and supplier start to squeeze the company. Some issue is
+popping up. Management has to internalize that. Understand it. Think about it. Then there's going to
+go to a board. They're bored, and they're bored, which is going to be made up, depending on whether
+it's public or private, but it's going to be made up of a group of people who generally, almost always,
+are sophisticated business people that have different expertise in different areas. They go and
+present. Usually, if it's a situation where the company could be in distress, that presentation that
+they're going to go to a board with, you'll have the lawyers and potentially bankers and potentially
+financial advisors there with you, and they explain everything to the board. So if you think about being a
+board member, again, for the most part, you're really a passive recipient of information. You're getting
+the information that your management team is giving to you, right? So that's what you know. So
+you as a board member need to be pushing the management team and the professionals to provide you
+with every piece of information that you can have. Then what's going to happen is the management team
+is going to have a focus on where it thinks the company should go, what it thinks the company should do
+to get itself out of that difficult situation. It's going to have its lawyers and its bankers and
+its financial advisors all on the same page for the most part. Again, I've had situations where that
+hasn't happened. But generally, there's a lot of preparation before you're going to boards to talk
+about what the issues are and boards are hearing about that. And then it's up to the board members to
+make decisions. But you see a lot in the distress world is bringing in board members that have actual
+the stress experience with the view being that this is different than other situations. It's
+different than an M&A transaction. It's different than a bet the company litigation. It's different than
+doing an internal restructuring of an operational restructuring where you're trying to increase
+revenue and decrease expenses. So you're increasing EBITDAB. To stress situations like we were talking
+about in Wellman, that takes an expertise that the everyday person doesn't have. There's a
+jargon to it. There's what does it actually mean to file for bankruptcy? What does it mean to threaten
+to file for bankruptcy? So having people on board that have on board of a board that have that
+experience can be helpful. But they are just gathering that information and that helping to make good
+decisions. So a lot of the time I think maybe going to your question is when you're dealing with
+your investors, your creditors, your debt holders and they want the company to do something.
+It's a very different situation saying I'm a first lean holder. For me, the best thing would be
+for the company to do X. And as a result, I want the company to do X. And I can try to use whatever
+leverage I have by being that first lean holder to push the company to do X. That what I just said,
+that information is part of the information that will go to a board to explain what the options
+are. But for the board and for the company, it's a much broader focus. You have all these employees.
+What are you going to do with those employees? You have vendors and customers that you need to deal
+with. You have an operating business. You're thinking about your own well-being. You're thinking
+about your management team. You're thinking about your middle management team. So there's so many
+things that a management team and a board are thinking about that your debt holders or your shareholders
+may not be. And that's where the conflicts can come in sometimes. But what I have found time and time
+again is that decisions are not made for lack of a better way of saying it willy-nilly. They are
+incredibly well thought out. And even if those decisions don't always result in the company
+maximizing value or making it through a process in the way everybody would like,
+it's not because people are not making thoughtful decisions. It's because there's a lot of dynamics
+that you can't always work your way through in the way everybody wants you to. So I don't know
+if that answers your question. But that's what kind of happens behind the scenes in boardrooms.
+No, it really does. And to a certain extent, what is the range of boards that you've seen where
+people are really sophisticated? And then I imagine there's sometimes restructuring needs to be explained
+more than 10 times. I don't know. Yeah, the toughest boards can be with a private equity owned
+company because, understandably, private equity funds that own a company that's finding itself in
+some sort of distress are going to try to figure out how do we make this company survive and how do
+we continue to own the company? But when things are going well for a private equity owned company,
+the private equity fund is putting its own members on the board and some people that the private
+equity fund knows well. And so that's the board. If that company starts to get into distress,
+now that private equity fund will, and they do, will go and get sophisticated council and say,
+what do we do now? And sophisticated council will generally say, or sophisticated council will always
+say, lawyers may generally say, that you need to go bring in some independent members to this board
+that can do a number of things. Number one, can make decisions if there is something a decision to be
+made where the private equity fund is, you know, has an interest in that decision, which in every
+restructuring that private equity fund will. You need any spring people in who actually have real distress
+experience. So when you first get involved, you know, there's an education process, especially if a
+private equity fund has not been through a restructuring before to say, this is what it is, this is what
+it means. This is why you don't right necessarily have the same control that you had when the company was
+not in distress. And here's that we work it through to get to the best result, to protect you,
+to protect the board, to protect the process. When you're with a public company, it's a little bit different
+because you're going to have independent members, you know, based on the exchange rules and everything.
+But that doesn't necessarily mean you're going to have people who have a sophistication and restructuring.
+So for the lawyers, there's a huge amount of education that goes on. And you need to be patient,
+you need to do it thoughtfully, you need to walk people through it, you need to explain what is going,
+what could happen in the future. And then at the same time, I think the biggest challenge that I'm
+curious when people hear this, especially if some of my former brethren in the legal space here,
+I think the biggest challenge is a lot of the time you get involved in situations. And if you've
+been doing this for 20 years, 25 years in the distress world, you look at it and say, I know where
+this is going. I know that here's where we are today, but three months from now, I know exactly where
+we'll be because I've seen this play out before. Not, and if you go and tell a board and a management
+team that they're not going to like that because they're going to say, how do you know? And our
+company is different and, you know, don't tell us where we're going to be in three months,
+help us through a process. And we don't necessarily want to be wearing a telling us in three months.
+So having the patients, the understanding of people, the empathy, the thoughtfulness, Harvey Miller
+always used to say that restructuring's are traumatic for management teams and you need to understand
+that you can't, you know, you cannot, you need to be there for them. In some ways, you're almost a
+therapist as much as you are an advocate and a lawyer for them. So I think there's a lot of education,
+a lot of challenges. It's one of the things that for me, when I was a lawyer and now on our strategic
+comms role, it's what makes it so fascinating, interesting, and different every single time because
+you're dealing with different situations, you're dealing with different people, different personalities,
+and different market dynamics. And so it's, I find it to be just fascinating and rewarding when you
+get to the end. No, that's a great point because for people and we have a business where, you know,
+I think someone mentioned to me at one point, the Ralph Wolfe and Sam Sheepdog analogy from
+Looney Tunes where they would, you know, live in the same house or have breakfast together and then
+they'd go out and they'd beat each other up in the Looney Tunes cartoon. And it was just business
+is normal, but you know, to the rest of everyone, this is, this is not normal. And I think that
+that empathy is important. Well, I feel like you're going to give you one story, very quick story because
+this one is stuck with me forever. One of the companies that I represented, the CEO asked me for
+dinner one night. And so we went to dinner and at dinner, he said, there's something I need to talk
+to you about. And it was a very complex case. He said, every time we walk into a room, there's you,
+our banker, our financial advisor, the lenders have their lawyer, financial advisor and banker,
+right, all the bond holders and he went through all the different people and he said,
+and we're all sitting in that room together. And I feel like I'm in one big game of poker.
+Except you know what your cards are and you know what my cards are and you know what everybody in
+the room's cards are. And so do they. The only person who doesn't know what anybody's cards are
+are is me. And he said, and I'm the CEO of the company. He's like, so what I really need you to do
+is start telling me what all the cards are. So I can actually play my role and help make decisions.
+And it it just struck me. It was like, it's to your point. It's like, you're right. Like
+in the restructuring world, we know everybody that the lawyer for the bond holders, the lawyer for the
+lenders, the lawyer for the the the the landlord, we know them all. And and and giant goes even
+beyond that. All the judges know you too. All the judges know us. So we know everybody knows everybody
+we're all talking. We're all at the same charitable events. A lot of us are friends outside of work.
+And so yeah, for a for a management team and for a board, it's got to look so weird, right? Because
+it's like, wait, so you all know each other. You all like, you know, you're kidding the kids. You just
+were at a wedding or a bar mitzvah or went to you know, Italy together. And now you're negotiating this
+deal for me. But you know, are you really negotiating the deal for me? Are you guys just trying to get
+this done for each other? There is that aspect to it. And so find it a way to make sure that
+leadership teams are empowered and informed and can do their job. And it's not just the professionals
+getting the deals done and moving it forward. I think it's really incredible, really important
+and challenging. I'm going to hand it off to Negisa now because I know she has a ton of questions.
+But I do want to leave it with one more. And that is in terms of conflicts. We've seen this
+whole trend. And I think it's picked up. I'd be interesting to hear if like you think it's picked up too.
+But boards are getting very process oriented. We realize that independent committees can sometimes
+be a good vehicle for having these conflicts resolved. And you know, the disinterested directors that
+we've seen just one case that I've looked at recently. It was QVC where like four different companies
+got too direct disinterested directors. And then they said hammer out a deal. And it did result in a
+pre-range deal that you know, I guess we're still all waiting to hear from Judge Alfredo Perez.
+But I guess I want to hear your thoughts on the conflicts, this process, and also given this
+previous discussion, you know, these are familiar faces. And you know, I'm curious how you've seen
+that change from, you know, 2001 to 2026? Yeah, so it has been an evolution. And the evolution,
+it really started with what something we spoke about that you have a firm that represents a private
+equity fund. That private equity fund has a portfolio that gets into distress. That firm is
+been kind of working with both because that's that's just what happens. But now there needs to be a
+separation. And what a lot of firms started to do is to say, well, we're going to continue to work
+with the the portfolio company instead of our private equity client. So how can you do that? And the
+only way you can do that is to make sure there is a separation. And so the way that that separation
+would occur and there's a lot to it would be putting independent board members or disinterested board
+members onto the board of the portfolio company. So you had non private equity fund, you know,
+members to work with. It would be to make sure the private equity fund got its own law firm. It
+would to make sure that you working with the now portfolio company also got Conflicts Council in case
+a conflict did arise so that that firm could handle it as opposed to you. So that's kind of how a lot
+of it started. As it moved on and as as capital structures became more complex, you can see situations
+where you would have two subsidiaries of a company that may have different views. And so they may
+need different lawyers. They may need different board members. So there's a lot that goes into the
+thinking that through and really figuring out how do we make it so this process is not doesn't just
+seem fair. It's actually fair and it's without conflict. We're never going to get away from I don't
+think the everybody knowing everybody that's just the, you know, nature of the distressed world. But making
+sure that that you do have separation, you do have independence is so critical to making sure that
+deals get done and deals get done in a right way and a fair way. And obviously in in a bankruptcy,
+it has to go to a judge and the judge gets to ask all the questions and everybody can object. So
+with that whole process and that fish bowl, it all does work out, but it is complex and it takes a lot
+of thought and, you know, going back to your AI comment. I guess you could try to plug into AI.
+Here's this create the situation. How do I deal with it? And what people should be put in and what
+board, you know, members should be set up and where should you have conflict scout. So that seems like
+you know, something that maybe could be helpful, but you really need the people to understand all
+of the nuances of the dynamics and how it'll all work. Yeah, then we bring that to you and you go
+that AI is hallucinating. By the way, there's big dangers and you know, as much as AI is a great tool
+and we all know it and it can help. And when, you know, people in AI work, you know, you're kind of
+collaborating with your own AI system, you can get to, sometimes you can move more quickly. Sometimes
+you can probably get to better answers. I think there's also you're probably missing some of the digging
+in yourself to really learn and internalize it. So there's a lot of challenges. But I do think
+there's risks, you know, for instance, everybody, clients get a piece of advice from their lawyer
+and decide I'm going to put that into cloud and ask cloud what cloud thinks about it and two things.
+One, now you've put that advice in the cloud. So it's probably no longer a privilege and probably
+discoverable. So that can be a bad thing for you. And second, cloud could spit out a lot of things
+without having full information of everything. And the next thing you know, you're actually spending
+more time and money with your lawyer than last because the lawyers are having to run around now,
+explain to you why cloud is either wrong or, you know, you didn't feed in the right information to
+get cloud to come up with the right answer. I think there's a lot we're going to be working through over
+the next number of years. I believe it. Can I jump in since you're talking an AI and I wanted to
+go back and just focus on communication a bit more. But I'm curious sort of in this, obviously,
+since you're of AI generated content, I wonder how that word, it's, it's not difficult, I guess,
+to package certain communications in what may look like a cohesive way. How does that impact
+credibility or thing of what kind of what makes a difference when it comes to communications now?
+Sure. Well, I think what makes the difference with communications is first understanding the situation
+incredibly well, understanding the company incredibly well, and understanding the stakeholders
+incredibly well. All of communications at the end of the day is you want to make sure you're getting
+the right information to your stakeholders in an authentic way or real way. And you never want a
+stakeholder to be confused or ask why they're hearing something new that they weren't expecting.
+So what do I mean by that? So if we get involved in a situation and we see that
+the company may need to file for bankruptcy, we don't 100% know we definitely don't know enough
+that we're going to announce that it's going to because you're not going to make that announcement
+until the board makes the final decision and the button is pressed to file it, but you're working
+with your stakeholders and what you would not want is your stakeholders to be walking around thinking
+there's no way this company's filing for bankruptcy and then one day it does. That you would lose
+a huge amount of credibility. It would be you'd have a lot of reputational damage. So how do you
+actually have that can have the communications going out while that processes unfolding knowing that
+you're probably going to file? That takes a lot of nuance, a lot of thought, a lot of understanding about
+who's giving the messaging from the company, who's talking to which stakeholders, what do the
+stakeholders need to know? It's a huge amount of effort, focus, time, and coordination of all of the
+different players from management to middle management to the professionals. So it's every and every
+situation is different. So there's no playbook for it outside of the, I would call the playbook
+of how do you gather all the information and figure out what formats you're putting it in, that there
+can be a playbook, but the actual language, the actual communication, the actual cadence,
+the actual stakeholder mapping, that's all case-by-case. When it comes to the stakeholder groups,
+whether they're employees, or customers, creditors, media, regulators, which one do you think
+maybe sometimes overlooked or underestimated? I assume it differs among the groups. What do you
+see out there? That's such a great question. You say it does differ, but what I would say is this,
+suppliers as an example, depending on the type of company, that can be a, if you get it wrong with
+suppliers, it can be lights out at least for a company trying to stay out of bankruptcy because
+if your suppliers all decide to go from 30 or 60-day terms to you've got to pass an advance,
+you now have a major liquidity problem. So really focusing on your suppliers and making sure
+that they're on board is so critical. Employees obviously are always so critical, and in some ways
+easier, and I'll say it because of this, I think there's, you never want your employees confused or
+nervous, but so long as you have enough money to continue to pay them, you're being open with them,
+you're explaining where things are going. Most companies are very, very focused on their
+employee base. They care deeply. I know it may not always seem like that, but when you get involved
+and you start talking to these leadership teams, one of the things we almost always hear is we need
+to protect our employees. I'll say the other thing though that I think people really underestimate
+our leaks and the media. People don't realize that the second that a leak happens, and it starts to
+get around, that that's when the nervousness starts, the anxiety starts, the anxiousness starts
+from your stakeholders, and if you're not prepared and ahead of that, then you're running to catch up.
+We see this all the time, and in today's world, it's very, very different. Wellman, the only way
+anybody would have known anything about Wellman is if they went to court or if somebody, if we
+told them. But even there, great, we tell Bloomberg, somebody leaks that Wellman may file for bankruptcy,
+Bloomberg posts that back in 2009. How many people are going to see that? People on their
+Bloomberg terminal see it, but it's not going to go everywhere. Today it's so different, and everybody's
+running and trying to break the stories. Bloomberg is trying to break it in Octis, in
+Ninefin, in Deadlyer, in Wall Street Journal, and they're literally running around trying to feed
+you out. It's a company in trouble who's representing the company, and they're putting it out there.
+Those little leaks are almost deaths by a thousand cuts, and unless you're prepared for it and ready
+for it. But that's something that people so underestimate is the leak happens, and all of a sudden
+that leak is like a leak in a boat, and the boat starts to deflate. You got to be ahead of that.
+You got to be ready, so either you're never going to have that puncture to your boat or you can patch
+it up immediately, but you got to be ready for it, and a lot of companies save that, which they
+probably shouldn't. I think it's a question that I asked sometimes from the perspective of creditors,
+saying in an LME context where cloud groups are forming earlier and earlier, whether that's
+from their site, too, are you waving that red flag a little bit earlier than you may have wanted
+to and how that may translate in practice? It could have an impact, right? It's not necessarily
+a positive thing to have the information out there. Sure. In the LME, because it's interesting,
+we set up the first ever LME-focused practice for comms, and one of the things with LMEs
+that can be easier, especially in these co-ops that are forming early. If you have a co-op that
+forms early, and they form today, but maturity is not until 2028, and the company has significant
+liquidity, but it's trading at a discount, and so the discussion is, should we give you another year
+for maturity? Should we put some more liquidity into the company and we'll take the discount so
+you can reduce your debt a little bit? That's a pretty easy conversation because you know you're not
+filing for bankruptcy. If you don't do the deal, you know you're fine at least until 2028. It does
+highlight that there could be issues coming up, so that you're going to get ready for. But so long as you
+are making sure that everybody realizes that the company is actually in a position at least of
+strength or neutrality, you can make it through without your suppliers and employees and everybody
+getting nervous, and the you may get one, you know Bloomberg may report that there's going to be an
+LME or the co-op was formed, but people aren't running around then writing other stories because
+the reporters are all very sophisticated. When if you're doing an LME that where the company has
+maturity coming up and you're trying to get that done and if you don't the company's going to file,
+then you really need to be so focused and planning for that potential filing because what you don't
+want to do is kind of get to the end of the LME process that doesn't work out and then you file and
+it's a mad rush to get all the communications together, that's always a you know a a risk.
+Has the I assume the LME conversation has probably changed through your career and kind of even now
+I mean for two or three or five years ago, I assume some of the skepticism sort of acceptance generally
+has changed, has that how well does it change communication around those topics now that it's kind
+of an accepted path in some ways? No you're you're you're so right and it happened fast and when you think
+about the I won't even say I'll come to LME specifically I promise but when you think about the
+the restructuring world and it's it's always changed and what do I mean by that? When I first started
+practicing in 1996 and I'm simplifying this but it was you had a company you had your lenders and
+these were big banks and these big banks held onto their loans they did not there was not a big trading
+market maybe ads and bondholders and if you filed you had a creditors committee that was made up of
+generally trades and so the lenders would really work with the companies because the lenders couldn't
+trade out so they were trying to minimize damage and so you know it wasn't easy but you kind of
+that's how you worked then as the markets evolved and became more we're trading became more you had
+these hedge funds jumping up then it went to kind of that loaned oh right so you'd have the companies
+and the companies would be you know a company would be in distress but it was still a good company bad
+balance sheet the banks now either would already be syndicated or they'd they'd start to unload it
+to stress funds would come in they buy it and say we're actually buying this because we think we're
+buying this debt at a major discount we'll convert it to equity and we think we can go make a lot of
+money then you kind of got to the like CLO stage right where the CLOs were holding all the debt and
+the CLOs didn't want to they couldn't either couldn't take equity or didn't want to take equity so
+things would kind of get stretched out until it finally had to file and now you're in this LME
+stage where it's let's especially in private companies why wouldn't we give it a try to extend
+maturity you know extend that runway get some more liquidity get some discount and see if we can
+make the company work out or in a more aggressive situation you know we think we still have a good
+company if we can move a bunch of assets out of the lenders you know from away from the lenders
+and put it into a sub where we can borrow more money you know why wouldn't we try that like let's
+try it so but to your point it has become so accepted now especially the kind of the friendly co-op
+thing like when we first did in this and by the way this has all happened quickly this is over
+last three years when we first started to get involved in LMEs it was how do we talk to our LPs
+can we get can you guys get on the phone with the reporters and make sure they understand what's
+happening this is not credit or on credit or violence this is a very different thing so we spent
+we spent about a year involved in so many of those situations now if it's a co-op forming the way
+you were explaining it reporters aren't writing about credit or on credit or violence they're not
+you know they're not you know raising the flag to say this company may file for bankruptcy
+they're saying oh this is just another co-op and we'll see what happens it'll get done probably
+and then you know in a year or two either we'll never hear about this company again on the distressed
+front or it's going to need a big restructuring and then we can follow up on it so there's been this
+evolution and that evolution definitely impacts the communications of things what's the I'm asking
+this question kind of looking at one particular recent case instance and we don't have to get a name
+specific but like in some of the recent releases optimum describing their assets transfer
+said was pretty open about the goals and why they're doing it and how they're hoping to prompt
+negotiations and whatnot I'm curious as to from your perspective as far as communications go what's
+that calculus what does it calculus look like in terms of how much to say is it sometimes advisable
+to say less that one is advisable to say more like how does that conversation looks like behind the
+scenes sure another fantastic question so first I don't talk about any
+on your step and that doesn't mean we're working with people are not working with people I just
+from a discretion point of view other than like a wellman that's already happened I won't talk about
+current specific situations but with that being said the reason I love your question is there's
+there's been there's a major change going on right now and if so if if you think about it
+the flow of information obviously is so fast there's a lot of fake information that can get
+out there right and AI is just accelerating that every like I said before every media outlet is trying
+to break every little thing that they can break and get the story get their story out there the lenders
+you know will put their own information out there or leak what they want to leak so there's been
+a lot of discussion we've had a lot of discussion I shouldn't say there's been I just know what we've
+been talking about about are things different now so a press release then the old days a press release
+was very bland and most of them still are and it's yep here's where we can tell you and the
+securities lawyers are saying what we can say and here it is but is that the right way or is the
+right way to say hey look everybody here's what we're doing here's where we're going here's how we're
+trying to achieve this and and you should all know and and tell the actual story so somebody else
+doesn't we're seeing that in so many situations a lot of what we do it is not in distress it's in healthy
+situations it's in positioning we help a lot of especially in the law firm space a lot of law
+firms on how are they marketing branding positioning themselves and our view is you know let's
+go here let me give an example in that space I know I'm getting away from the distress space for a
+second but let's say you're making a massive hire right you've decided we're going to bring in a
+a partner with a bunch of other partners that have clients that can fit on your law firms platform
+well the old way to do it would be you put out a press release you put out a LinkedIn and you move on
+but is that the right way whereas the right way to actually tell the story why wait for the
+journalist to write the story why not tell it yourself right you can get your story out there
+there's so many ways to do it now so I think you know if you think about kind of the influencers and
+you think about there's this this this this um not conflict but like the combination now of
+journalists and people who are self-proclaimed journalists and influencers and and so the business
+world needs to get on board to that too and you really can write your own story and get it out
+there to the people you want to get it out there too right so if you think about it and you think
+about LinkedIn um I mean every business person's on LinkedIn so if you're trying to get to like
+business people why not write your story and put it on LinkedIn now all those people are seeing
+it why do you have to wait for a journal you know a journalist to write the story and by the way
+and there's no offense to journalists I think I have a huge amount of respect for uh journalist and
+reporters and what they do but they only are gonna they they only get what they know right they they
+they're not gonna get all the inside scoop so tell your own story so I do think I know that was
+a little bit jumbled and all over the place and you can clearly see I'm thinking about it while
+I'm speaking and and I'll probably leave this podcast and we're gonna go in and have a whole conversation
+now about it but we're seeing a lot of this which is the world's changed we got to change with it
+and and so I think you're gonna see a lot more of these longer press releases that explain more things
+and um and at my if I had to predict and I hate predicting but you're gonna start seeing that put out
+more on social media which you know when you know your stakeholders are reading that so you can
+again write your own story control it that's that's really interesting thank you for that uh I do want
+to give you a chance because you mentioned you have uh you have this law firm optimization initiative
+as history uh and I assume like I mean I I think of it as kind of what talent moves
+impact with me this uh this restructuring strategies uh you also argue that we're sort of in an
+inflection point now what do you think is fundamentally changed by the legal market in this last five
+years where do you think it's going I mean if you have kind of vision of what the most successful law
+firms of 2030 will look like what's what's there your thoughts on that? Sure yeah now I there's no
+question we're at an inflection point um law firms have evolved the legal spaces evolved law firms
+who evolved and what you're seeing you see a number of firms that have just grown in scale so
+huge amount of revenue huge amount of profit huge amount of partners huge amount of employees
+offices all over the world these are you now have multi billion dollar law firms with thousands of
+employees that are involved in every aspect of the business world um but they're still partnerships
+and they're still private but so it's changed a lot and what we're seeing I'd say as as trends
+you're seeing a trend of um platform versus platform with law firms and what I mean by that is
+it used to be um you know you're a partner you have a great client you are at a law firm a lot of
+people are working on that client you're going to retire at some point your you know mentees are
+going to take over that client and that's what made the law firms great and they were partnerships and
+people didn't really leave today it's you have a platform but you know let's say a private equity
+platform in that private equity platform spits off M&A litigation restructuring tax advice
+intellectual property like all these different things so so you have so many partners working on it
+so today it's really about figuring out how to build that platform and then having lawyers who
+can do great legal work and figure out how to expand and enhance it so that leads to talent wars
+and you're seeing talent wars right now people we I get my team sends me at the end of every day
+an overview of every partner that is moved in big law and every kind of critical article about big law
+and the amount of moves are crazy I was literally with a friend this weekend over July 4th
+who was asking about the legal space and I said you want to see the legal space here's the overview
+of how many lawyers have partners have lateraled to another firm just this week that it's been announced
+and it was I don't know 45 sit whatever it made a huge amount so we're seen talent wars also people
+are very focused on the pay and the comp of how much people are getting and I will say some of
+that's overblown right which is is difficult because when people do end up getting into the market
+their expectation of what people are going to pay is not quite the same as they're going to pay
+and that's not for everybody but for a lot of people but so there's there's the platform v platform
+there's the talent or the kind of the free agency in the partner space there's obviously AI
+and AI I would say people just don't know you know if you if you read the headlines
+you'll think there's never you know lawyer like why go to law school there's no not going to be a
+need for lawyers anymore I think that that's a dangerous thing to be thinking or saying my view is
+that every practice is different there are certain practices that AI is great you know a nation's
+a great for AI can can take over for a lot of lawyers you probably need less there's other practices
+where it's such high level advice and so different each time and so you know like restructuring so
+focused on the dynamics and the personalities that AI will be a tool to use but is it going to take
+it over I mean I don't know but I don't think so I always think back and I know it's different to
+kind of when West law and Lexus took over and I remember conversations about how now that you
+enough to go to the library and go through all these you know case books to find the cases but you
+can just find it online you're not going to need as many lawyers and we've seen that's not true
+so AI is huge and to me AI is not a technology decision it's a strategy decision
+it's about where you deploy in your cash it's about how do you how do you get everybody focused
+and and don't forget about the risks that you can have some overworked partner who says you know what
+I just threw this into cloud and cloud gave me an answer and I just don't have time to review this
+anymore so I'm going to get it out and the next thing you know it's a mistake and you got a massive
+malpractice suit against you so I think there's so much strategy that goes into AI and what to do
+and how to deploy it I've also heard an AI a few senior or chairs of law firms say I don't know if
+I really want to invest so much money in AI because it keeps changing so the second I invest and do
+something it could be obsolete so I've just kind of thrown money away so there's just a huge amount
+going on there and that people are thinking through and I really think we're at the early
+endings of figuring out how it's all going to work you then have branding and communication what we
+were just talking about telling your own story each law firm is unique what makes you different
+and then I think finally in this kind of pulls it all together you have a lot of firms out there
+that are saying where are we going to be in three to five years if we can't scale and grow at the pace
+that we need to are we going to be relevant and we want to be relevant so does that mean we can
+we need to go out and just do more lateral hiring does that mean that we need to go acquire some groups
+from other firms or does that mean that we're going to see the first and maybe of many
+mergers of equals affirms that when I was coming out of law school you know we're firms that I was like
+would have died to go you know interview with and potentially be at not that wow got you all
+my got shows great and awesome firm and Kirkland's an awesome firm but there's so many awesome firms
+out there now figuring out and I'm not saying Kirkland or a while on this but figuring out what are
+we going to do you know and I think when you look and I'll just use Kirkland as an example but this
+is a firm as I said which built that collaborative culture built that team culture built the platform
+has a huge huge platform that it keeps growing you know has obviously reached such heights on
+revenue on profits per partner is investing and being very upfront about what it's investing
+on AI so taking a leadership position there so a lot of firms are watching and saying do we need to do
+that to be relevant is there something different we can do and I do I think it's different I think
+every firm is different so I just threw a ton of stuff out there but at the end of the day what we saw
+about a year and a half two years ago was this change in the legal market and with my expertise my two
+partners Michael Fishburg and Ben Shragg's expertise our communications and branding expertise we saw
+an opportunity to put together an integrated solution of communication strategy and talent
+to work with law firms and help those law firms become exceptional that's thank you that's
+that's that's an optimistic way to conclude I guess unless Phil has you may have a few more questions
+oh yeah no sorry John I'm gonna keep bothering you a little bit of a question but uh
+well I and just a quick follow-up on that point what are the biggest legal HR mistakes that you see out
+there like is it is it that a law firm's not appreciating the talent that they have in house and like
+doesn't realize this guy can make that much more out in the marketplace or is it that they're not
+aggressive in attaining it or not having a strategy yeah so great questions and and many answers but
+let me give a few um first a lot of partners now are not just looking at the money they're looking at
+the platform they're looking where they are and they're saying where is my firm going to be in the
+next three to five years and will it be relevant and if they think no then they're looking for firms that
+will be relevant so um there's that and we hear that a lot from partners and that may mean I'm going
+to a firm where I'm not getting as much money as I could in another firm but I think over the long
+term it's going to be more lucrative and it's going to be a better better for my career there's a lot
+of firms because of the way that partnerships worked where they can be siloed and what I mean by that
+is you know they have a system where John Henness I have my clients and they are mine and I've
+originated them and I'm the originating partner and so um I and I get paid at this firm based on that
+but at the same time because they're my clients it's not easy to it's not hard to move with my clients
+so if you're a firm that's not institutionalizing those relationships the risk is that somebody can
+leave and go someplace else third on the other side of it there's firms that are being incredibly
+aggressive of saying I want to get into a new area or I want to enhance an area let me find the best
+lawyers and if I have a big balance sheet not only can I let them know that I have the that platform
+for them but I can also go pay them a ton um so there's a lot that goes into it and you know but they're
+and then fourth I would say the other one is much more personal to lawyers so different lawyers
+like different things right some are just pure business people and say I want to go to some place
+where I can build the biggest practice I can make the most money I can because I'm a business person
+there's other people who say I want to be at a very collegial place where the partnership means something
+you know where we're still voting on uh we need 75% or 90% of the partners to vote
+yes to bring a new partner in before we can make it offer where there's other people who are saying
+why do I care about that I'm building my practice and I want to be and I'm at a
+day of an eight billion dollar firm that um should have a CEO and a board and should make decisions
+right so everybody's got different kind of views of looking at um the the world and
+but but I don't know if it's really an HR mistake I think it's much more um partners figuring out
+where things are going to be over the next few years where they want to be making sure that they
+still have great practices and the ability to do what they want to do and make a living for their
+families and I think that's much more where it is so I think it's not an HR that move I think it's more
+leadership needs to be looking at their firms from a top-down approach and saying who are we
+where are we going and then going to a communications aspect of it how do we communicate that to our
+partner so they feel good about the firm and we're all aligned on where we're moving um I think
+that all that goes into it okay two more questions the first one I'm bringing it back to
+restructuring what what's your view for restructuring in the rest of 2026 and maybe going into
+2027 and I'm also kind of a corollary question there is like this whole uh that we're exporting
+our restructurings or restructurings are exported over to Europe and then brought back here into
+chapter 15 I'm curious what you make of all that because your views on restructuring and you know
+what debtors do is I think really insightful so to the first one uh right now it is a pretty slow
+market for chapter 11 cases it is a hot market for LME I'm sorry I'm going to give a bad answer
+now I'd love to just be like so affirmative and like I know it's going to happen but
+that's some point over the next six months to 18 months we're going to see a lot of bankruptcies
+right because there a lot of these LMEs are not going to work and when they don't work they're
+going to need to go into bankruptcy whether that gets whether that happens sooner rather than later
+I just don't know but from everything we're seeing in the market right now you know we're starting to
+hear more and more about you know wow this LME we thought it was going to work but it may not work
+because the company's underperformed and so that's really what we're going to start seeing is a bunch
+of underperformance and and look the world you know I know we see where the stock market goes and it
+just keeps going up and we you know and everybody earnings are up because everybody's focused on AI
+investment but at the end of the day we're living in a very fraught world right I mean where there's a
+lot of issues globally there's issues domestically there's there is the AI and are you going to lose
+jobs or not lose jobs there's there's just a lot of uncertainty out there and it's been a very
+resilient market and I think you have a lot of great leaders that are doing great things with
+their companies but we're going to start seeing some of these out of court restructurings becoming
+court restructurings and I think that'll happen if I had to guess I'm going to predict and we can
+look back my guess is when we used to kit kind of October November we're going to see a bunch of
+things start to file kind of the chapter 15 stuff I mean that's that is definitely more
+it's very case dependent you know I'm not sure that's there's a theory of like let's outsource it
+to Europe and then bring it back I think it's more the situation has to call for a chapter 15
+so I think that that's more just case dependent and then this is your chance to give our listeners any
+words of wisdom or personal rules of thumb that you've developed for more than a quarter century
+of experience in this space actually it sounds close to 30 years so it's been yeah it's
+yeah 30 years so so you know do you have certain things that you just like live by
+yeah so a few things and not not necessarily good I'm just kidding I hope you think
+me personally I move quickly it's I've always been like this I'm not I don't sit around and think
+I just kind of go and do and that can be good and bad right for my team it's not always great
+because all of a sudden I start doing something like wait wait we haven't even talked about this
+right now we got to go run and like figure out what you're doing but I've I've always kind of
+been a believer of once you have an idea for something just go do it my my my grandfather
+my grandparents when my dad was young got divorced and it's a much longer story but my grandfather
+and grandmother ended up not not talking my grandmother got remarried quickly and my dad got
+adopted by her new husband we don't really know how that all worked my grandfather ended up
+though not being able to see my dad until my dad was 18 my and my grandfather was an advertising
+went out to Hollywood and was one of the co-founders of lore in our productions and so he did like
+Dallas and eight and eight and eight is enough and Walton's had found the press for people old
+enough to know all that stuff and then became the CEO of MJ MUA and but I didn't know him because
+he didn't have he didn't see my dad to my what he couldn't see my dad until I was 18 but then it
+just kept going and so until my bar mitzvah I had never met him then I met him and then something
+else happened and so he disappeared again and when I was graduating from college I thought maybe I
+wanted to go out to Hollywood right now don't ask me why it's just because I didn't know what I
+wanted to do so I was just throwing things out there but I kept I wrote him a letter saying you know
+I want to come out to Hollywood and I and in the letter I wrote and I want to run a movie studio
+one day and then I kept calling him once a week and his assistant would pick up and say it wasn't
+available one day he picked up and I so surprised I was like oh my god hi he's like what do you
+want right and that was and I said but you know I may come out to LA I wrote you this letter he goes yeah
+I read your letter what do you want and I was like I really don't want anything for me other than
+advice and he was like you want advice I'll give you advice you want to run a movie studio run a
+movie studio and he hung up and I got off the phone and I was like that's maybe the best advice ever
+right like we want to do something do it and so from that moment I was kind of like if I want to
+do something I'm just gonna go do it and we'll see how it works out and something might work and
+something might not so that that's just kind of me and maybe so the day that's one of my monitors and
+by the way it would be to almost anybody who would ask me like I want advice I want to go do this
+I might be nicer than my grandfather and actually sit down and try to help them figure out
+to do it but I would say you want to go do it do it like no one's stopping you but yourself so I
+think that that is probably one piece of advice but I think the second thing is life's long and lots of
+things happen over throughout the course of people's lives people in business and family and everything
+and there's good and there's bad and sometimes you're the perfect citizen and sometimes you're making
+mistakes and I think you know you need to own up to the things that you make mistakes on but you
+also need to keep moving and just try to make yourself better every day and you're not going to be
+able to do it every single day but I think that that's a good lesson for people because I think and
+especially in today's world where you go on social media and you know you see the quick fixes for
+things or everybody looks perfect and we know that that's not true and I think understanding that
+and realizing that you know you make a mistake it's not the end of the world it could be painful
+you may have to go through a lot you may right but and you're gonna but if you keep pushing you're
+gonna end up being successful so I think that's really important so I you know but at the end of the
+day I know a lot of people have a lot of sayings and all that and I guess this goes along with my
+social media thing of all the you know the quick fixes I just think life's about and business and I'll
+bring it back to business not life but you know simple things in business you're gonna start a
+company you got to make money if you have employees you have a huge responsibility if you have clients
+you have a huge responsibility and so kind of those three things you got to focus on it's we're making
+money our employees need to be treated well and need to have opportunities and need to be paid well
+and clients need to get the best advice those three things but underlying all of that
+is we're all people we want to be enjoying ourselves while we do it we want to be cared about
+we want to be treated fairly we want to you know people to care about where we're going you know
+if something goes wrong we want people to come in and have our backs and when things go right we
+want to celebrate together so I don't like that was that was long winded like usual but just by that
+was wonderful john you know we were looking for restructuring rules of thumbs but like you gave us a
+ton of personal rules of thumb from someone who's incredibly successful and you know lived as said
+you know it'd been in the front row for or on stage for many of the biggest workouts and
+restructurings and you know I really appreciate it that that was wonderful thank you so much
+thank you john thank you both so much I really enjoyed this and I appreciate it thank you
+welcome back listeners we now turn to that part of the program where negisa and phil dig into those
+particulars of given distrust and bankruptcy situations and we've got a few of them today so
+but we do always like to start in the courts so negisa let's bring you into the conversation here
+and maybe start with our old friends over at in kora so it is our old friends indeed we haven't been
+talking in in kora in a while but we do have the fifth circuit appeal now this is japy morgan black
+rock other note holders that were excluded from the up tier exchange in 2022 and this follows the
+this record reversals of judge iskurs ruling bankruptcy court ruling that this record ultimately
+reinstating the transaction that judge iskurs had had once previously found that it violated the
+indentures so the appeal also it's obviously contract dispute but the appeal also is interesting because
+it it does seem to in large part also target that hasty reversal of judge iskurs ruling and it allows
+to take a closer look at what chief judge rendy cranes what baby scene is sort of an outer
+out of the ordinary approach to reversals and district court decisions and may eventually actually
+proms more scrutiny and caution from the fifth circuit so it's it is core in kora is really
+the significance of this series of potentially entangled steps that supposedly manufacture to
+this consent for the up tier exchange that's what the bankruptcy court rule but the appeal the
+current appeal also kind of targets this alleged rubber stamping by the district court of the majority
+groups proposed order we have this somewhat unexpected bench ruling by judge crane during a status
+conference where he averts the case it was issued without an oral argument the the appellancer
+argue that it was also potentially included misunderstand misunderstand misunderstand is a fact from
+the from the from the bench so that's what kind of the whole procedure lasted makes it interesting but
+that following that hearing the court also went ahead and asked pinkel and silver point to
+brief their position a brief some sort of order for for the appeal and then it adopted that
+brief that 40 page brief in its entirety effectively in lieu of writing its own written opinion
+which is kind of an uncommon approach by this record so when we look at the fifth circuit the
+briefing has concluded we look at the standard of review what how will the fifth circuit look at it
+and if the fifth circuit will review the contract interpretation questions of those questions of law
+denova so it's own but the but the facts that adoption of it goes silver points rendition of facts that
+this record adoptance in its entirety as I said that that could just be taken as is because
+judge crane insisted that he had the right to make different factual findings and that's what he did
+by via the new within you brief that those findings you typically see a circuit court adopt
+a review solely for clear error which is a pretty high standard so we're kind of it'll be kind of
+interesting to see what kind of what what take the the fifth circuit takes there I think putting all
+that aside kind of the interesting questions about procedure and review I think the most significant
+consequences of the case probably of the appeal in general maybe what it's taken damages and
+is potential to reduce the risk for majority note holders that participate in liability management
+transactions following is fighting that the transaction breached the indentures judge is going to
+reinstate it the leans of the excluded note holders and that left pymco and silver point which had
+contributed $250 million more in secured notes with just an unsecured claim claim and then when
+judge crane reversed he emphasized that there was money damages available here and that's a
+traditional remedy for breach of contract and if it were for judge crane he wouldn't award an
+equitable remedy the way judge escorted so if the fifth circuit upholds a district court decision
+to award just an unsecured claim for money damages even if the breach is found in this case that
+would on its own significantly lower the risk faced by majority holders generally because if that's
+the case then that that outcome could leave excluded holders without meaningful recovery even if
+they prevail and that in a way would shield them from an LME risk down the line timing wise realistically
+I think the appeal probably won't be resolved until late this year but probably more so early 2027
+interesting well someone to keep an eye on there and I guess maybe we stay with the oldies but goodies
+here uh CERDA would be another one that we've heard of in a couple of months but I guess we've got a
+little bit that's new there so that there's actually a lot new in CERDA a judge love us in Texas just
+releases opinion which we've been waiting for since the marsh trial effectively awarding the lenders
+that were excluded from the 2020 opt here just about 400 million dollars in damages and that's from
+lenders that had participated in the transaction uh just days before the decision actually there were
+a series of settlements that's with Black Rock oak tree eaten bands that and given that the
+liability here is several so not joined that means that each defendant is liable solely for its own
+portion of damages I expect other settlements will be coming as well but but back to the decision
+in the fifth circuit opinion that reversed then judge Jones decision that had upheld the opt here
+we saw the circuit court strike down in debnerative provisions in the CERDA plan that had that then
+opened the door for excluded lenders to go after the participating lenders to seek recovery and that's
+that's I believe probably the first time that we're seeing recovery actions in an LME context
+against participating lenders as opposed to the company I do want to take a step back and hit on
+some of the most important highlights here and some of which I think will likely have an impact that's
+broad enough to go perhaps beyond up to here and beyond LMEs generally but before I highlight
+the key rulings and lessons here I do want to start by saying that this the opinion is grounded
+almost exclusively on the contract language that's the credit agreement here and the court does
+acknowledge in several instances it seems mainly those that have to do with the calculations of
+damages that the outcome may not necessarily always make sense from an economic perspective
+but over and over judge Lopez rejects what he calls a textual arguments or methodologies that
+aren't rooted in the language of the agreement at some point he sort of writes that the agreement
+sort of says what it says and I think I think that we are seeing here first hand how important
+drafting is but kind of started with some of the concepts that played a role here the Council
+of Payment is an important one we had gathered from the briefings and the trial but a lot
+heroic hinge on the meaning of payment under the credit agreement we at lenders we had those that
+participated are doing that the exchange through which they had received the senior loans didn't
+actually constitute a payment in respect of their prior loans because the credit agreement is limited
+solely to cash payments and judge Lopez disagreed here based on the contract again and that ruling on
+the meaning of payment could have an impact that goes beyond up to yours I think and we see this because
+just before the decision there were post trial exchanges that brought up the significance or the
+impact of another ruling that's judge Kaplan's decision in New Jersey in Del Monte there are questions
+as to what impact that may have on Serda's then pending decision it turns out that Del Monte decision
+was really analyzed in Serda Serda relying again solely on the entirely on the contract on the
+contract language in the credit agreement but the Del Monte ruling added to many courts grow
+in scrutiny of this non-parada deal mechanics the New Jersey Court they're found that not a non-parada
+dip role I've didn't trigger a credit agreement for rather sharing provision because it was an
+payment of prohibition debt or reduction of the term loan in that case Judge Kaplan did let
+another claim eventually survive when this role that loans are eventually paid he said that that
+value may constitute payment and that would be potential distributed parada but that was a separate
+claim and all of this are distinguished away on the facts what we had the Del Monte ruling when it
+came out arguably conflicting with a Delaware bankruptcy court analysis in American
+tire distributors and though unlike American tire and perhaps also unlike Serda that Del Monte
+transaction was in fact available to all similarly situated lenders so there's a lot to distinguish but
+but here we have Serda that finding that payment does refer to just doesn't just refer to cash
+and that that provision the radical provision in the credit agreement is in fact triggered or can
+be triggered by debt exchanges so we are dealing when you think of Serda and Del Monte and American tire
+we are dealing with different mechanics here one up to here the others this dip role ups mechanisms
+what Serda does add to this heightened scrutiny of what payment means in the context of this non-parada
+mechanics putting payment aside other findings worth noted noting is this duty to mitigate the
+participating lenders had argued that those that were excluded should have actually sold their
+firstly in term loans on the secondary market after the transaction rather than hold them and that
+would have mitigated some of the decline in value and judge Lopez again disagreed here and that's
+not only because there was not necessarily a meaningful market to sell their positions post the
+opt here but interestingly interestingly said that they also the excluded lenders had actually no
+obligation to forfeit their right to assert the breach of contract claims so it's interesting to
+have a court here note that there's no need for plaintiffs to surrender their claims in order to
+minimize loss it's acknowledged also that sometimes the right to litigate such claims here in
+this LME context can be more valuable that any sale price and excluded lender may recover in
+the secondary market so that's that's an important note here from the court and I guess the last point
+is damages judge Lopez moved away here from analyzing the economic benefits of the transactions
+that the participated lenders had argued for and this could be the possibility that the
+transaction may have benefited all lenders he did away with that and focused instead solely on the
+benefits of the payment itself and that ultimately resulted in that the calculation of that 261 million
+dollars of damages add to that the pre-judgment interest at New York's high 9% rate fraught from June
+2020 to now and you end up with that with a pretty high amount of damages so this that we have we've
+been waiting for it for a while so that that's that was certainly an interesting one to get
+all right going on there so we're going to finish on this trifecta of the the the old revisits
+or maybe it's the coast of Christmas past president future I don't know exactly what it is but first
+brands oh just a just a few words of say on first brands it's it's obvious that the company
+anticipates plan challenges we've seen it play out in the previous disclosure statement hearings
+I think what's interesting it is is to see the company try to mitigate visibility concerns that
+will stem do stem from the uncertainty around the plans effective date by anchoring it seems
+key claim calculations other considerations other plan mechanics to the confirmation date instead
+of the plan effective date and with the goal being to reduce whatever risk that's tied to
+this heightened scrutiny over the ability to fund about 200 and an estimated 222 million dollars
+of administrative claims and for the company to meet what we typically think of as effective
+date obligations and I think that I think that the changes to the plan kind of highlight
+a way to potentially mitigate those those objections I think we have a can a disclosure statement
+that was already conditionally approved but I think that really just merely establish that the plan
+has some reasonable a reasonable possibility of confirmation but also we have seen
+we have seen the bankruptcy court appreciating the benefits of chapter 11 liquidation compared to
+chapter 7 conversions so we'll we'll get a closer look at that once once the confirmation here
+comes along but yeah I guess but I guess they'll be interesting to see how those what seemingly minor
+plan changes may affect may affect confirmation all right so we'll keep our eyes on that one Phil
+I know you're feeling lonely over there so why don't we bring you back into the conversation and catch
+your latest thoughts on optimum yeah so we just initiated on optimum communications from a distressed
+credit coverage Nick East has been looking at the antitrust situation for a while
+but it's it's it's it's it's truly a fascinating situation I think most of us recognize optimum
+communications as the cable cable provider their flagship assets obviously is their footprint in
+the tri state area and then they've got you know the certain Texas cities a good presence as well
+but really this story is it's an intro fascinating story in terms of lenders versus the equity owner
+here versus the kind of the company being stuck in in the middle you have roughly 27 billion
+dollars of debt and I'm going to to give you a perspective I'm going to just kind of lay out the
+different pockets of debt and you know and I'll start with the most covered because you have
+light path which is their fiber network in the mostly tri state area they might have some other
+legs but I think in Boston they have something but there's 1.7 billion dollars of securities notes
+under under that umbrella then that rolls up into the unsub topco this is the current capital structure
+a lot of stuff has been moved around but I just want to paint a picture of as it is today there you
+have 3.1 billion dollars and that is a lot of the east coast assets the tri state area the the coax and
+hybrid network along with the fiber there too and and there's about 3.1 billion of debt on that
+that all that is rolled up under unsub topco so you've got the light path equity there too
+and so in these unrestricted subs you have about 4.8 billion dollars of debt
+a year ago there was like next to no EBITDA in unrestricted subs now there's about 2.3 billion
+dollars of annual EBITDA so they've literally shifted all the assets under CSE holdings from
+restricted subs into or at least some of the premier assets into unrestricted subs and so
+then we roll up to CSE holdings and this is where you have 3 different layers of debt you have nearly
+5 billion dollars of debt that has restricted group guarantees from some of the subs in the
+restricted group it also owns leans on the capital stock of the restricted groups subsidiaries
+which doesn't tend to be worth a lot if you've got the guarantee because the equity is only
+get paid if the guarantees are if there's enough assets to cover the guarantees and then you've got
+10.7 billion dollars of senior guaranteed notes and these are these are going to be also guarantees
+from the restricted groups subs and then you have finally 6.1 billion dollars of senior unsecured notes
+that don't have any guarantees and so all of this is at CSE holdings but the interesting thing
+there is these aren't really secured assets because all you have are the leans of capital stock of
+restricted subsidiaries which are already guaranteeing debt so it's not a lot of value in those
+in that collateral all told that's 21.8 billion dollars of debt at CSE holdings
+and what's made this fascinating is that I discussed how all the assets that make up 2.3 billion
+dollars of ipadot were shifted out of the restricted group it's so in doing that you've basically
+reduced the value of those restricted group subsidiary guarantees now it all lies in an unrestricted
+sub and theoretically the equity of that unrestricted sub recall that there's only 4.8 billion dollars
+in the unrestricted subgroup that all the equity value would end up being just under CSE holdings
+and where there's 21.8 billion dollars of claims so it's interesting and you know this is something
+that we point out is that while all these restricted group guarantees have lost their value
+we haven't seen that affect the price of securities all that much the in fact you'd think that this
+would make the senior unsecured notes presumably be closer to the assets because they have a
+senior claim at CSE holdings and you know the the SGNs the senior guaranteed notes and the bank loans
+are not getting their value from restricted group guarantees or restricted group capital stock
+leans it's they're really it's it's to at least on that 2.3 billion there is some assets left and
+that's they they've divided up but they call it optimum east and optimum west and so optimum west
+remains in the restricted group anyway this is this is we're just initiating the the big the big
+story here too is that there's a co-op that basically covers all 21.8 billion dollars of that debt
+in the at CSE holdings and so really these lenders and their cross holdings they're going to figure out
+they're going to have to figure out with the company how to divide up the pie and so I think that might
+say more the prices of the securities might say more about what might the inner workings of that
+co-op group be rather than what optimum might be doing with the assets and where they're located
+where does this all end up we don't know but there's about six billion dollars of debt due in
+2027 the company raised about a billion in 2025 it's capital you know capital intensive business
+this company's not going to be able to refinance as this in this situation as it is and with the co-ops
+you know as it is I think they have co-op maturity extensions running every six months between
+January and July so I think the current version is expiring in January and that can get extended with I
+think just a simple majority vote but the details of that you know they don't make the co-op
+you know available to the public but anyway fascinating situation I don't I don't want to talk too
+much because I could keep going yeah I mean I just think I just think that it's we've just picked
+up the coverage and it's going to be really interesting to just watch this play out yeah it's
+been interesting within that space within that sort of communication space more broadly because we have
+started to see some of those stress-stress situations start to come to a head so we'll be interested
+to see if CSC holdings is one of those names or joins out list I mean he got used on the wire but most
+recently in the Gisa maybe we're bringing you back to the conversation here we did get a TBS that
+did decide to finally seek chapter 11 protection maybe I get us up to date on that situation
+so so much of the case of our has been I think we'll probably continue to be about dish wireless
+actually and the company's effort to pursue both the dish the BS and wireless bank groups is jointly
+and there's an interesting question that's come up as to what qualifies as a prepack and there's not
+an answer to it now just Lopez the case is in front of just Lopez in Texas noted during the first
+hearing that there wasn't he wasn't sure that what this really qualifies as a prepack though we
+more commonly use it when a company starts the voting process before the petition date so we have
+the BS in chapter 11 following what appears to be months of negotiations it has a support of well
+over 80% of bondholders and that looks a lot more of a traditional prepack but then we have the
+wireless that are looking a lot different unlike the BS which is reorganizing wireless is liquidating
+you'll need a bar date rejection procedures it seems it will need rule 30 18 motions release some
+of the parties and on top of that the two entities are very separate wireless isn't an obligatory
+on the DVS debt it also seems quite possible that that may make it okay and doable for the two
+chapter 11s to proceed on different timelines so the main friction in the case is this effort to slow
+down the overall process for wireless and that push comes primarily from crown castle and other
+similar companies that own and operate shares communication towers to make infrastructure available
+to dish with crown castle potentially being the largest on secured creditor and that obviously
+depends how those claims are estimated but they claim to have a 3.5 billion dollar claim at dish
+wireless and they're only projected to get one to two cents of the dollar so and but we obviously had
+crown castle and American tower and others that initiated suits outside of bankruptcy when dish
+maintained that it wouldn't be able to pay under the contracts given the sale of spectrum to AT&T
+and space X forced by FCC and what dish called a forced mature event so there's a lot of complexity
+there but to add to that so aside from that need to estimate the claims other factors as play
+here is also the fact that they only claim that appears to support the wireless plan is this 8.8
+billion dollar and what a claim assigned to DVS bondholders
+it will claim that crown castle and others argue is structure to make it appear as a non insider claim
+but that's effect and insider claim and then on top of that is also the fact that equal star
+is the stocking horse bitter for the wireless assets so there's a lot of moving pieces here
+and a lot of complexities but I think moving forward the timing may eventually play a significant role
+in actually dictating the outcome for the wireless credit for the wireless creditors so that's I
+think that's what would be keeping an eye on great stuff well the gason fill thanks is always for your
+insights and of course thank you to marium and at the end of the rest of our editorial team for their
+continued support and of course a special note of thanks to this month's guest that's john henna
+sees founder and CEO of c street advisory group until next time this has been stated distressed debt
