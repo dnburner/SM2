@@ -23,16 +23,18 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 
-def resolve_apple_podcasts_url(url: str) -> str:
+def resolve_apple_podcasts_url(url: str):
     """Apple Podcasts pages aren't playable media links, so resolve them to
     the actual episode audio file via the iTunes lookup API + the show's
-    RSS feed."""
+    RSS feed. Returns (audio_url, metadata_dict_or_None)."""
     show_match = re.search(r"/id(\d+)", url)
     if not show_match:
-        return url
+        return url, None
 
     episode_match = re.search(r"[?&]i=(\d+)", url)
     if episode_match:
@@ -42,7 +44,12 @@ def resolve_apple_podcasts_url(url: str) -> str:
             data = json.load(resp)
         for result in data.get("results", []):
             if result.get("episodeUrl"):
-                return result["episodeUrl"]
+                meta = {
+                    "title": result.get("trackName"),
+                    "show": result.get("collectionName"),
+                    "pub_date": (result.get("releaseDate") or "")[:10] or None,
+                }
+                return result["episodeUrl"], meta
 
     # No episode id (or lookup failed) - fall back to the latest episode
     # in the show's RSS feed.
@@ -51,29 +58,49 @@ def resolve_apple_podcasts_url(url: str) -> str:
     with urllib.request.urlopen(lookup_url, timeout=15) as resp:
         data = json.load(resp)
 
-    feed_url = next(
-        (r["feedUrl"] for r in data.get("results", []) if r.get("feedUrl")), None
+    show_result = next(
+        (r for r in data.get("results", []) if r.get("feedUrl")), None
     )
-    if not feed_url:
-        return url
+    if not show_result:
+        return url, None
 
-    with urllib.request.urlopen(feed_url, timeout=15) as resp:
+    with urllib.request.urlopen(show_result["feedUrl"], timeout=15) as resp:
         feed_xml = resp.read()
     root = ET.fromstring(feed_xml)
     item = root.find("./channel/item")
     if item is not None:
         enclosure = item.find("enclosure")
         if enclosure is not None and enclosure.get("url"):
-            return enclosure.get("url")
+            title_el = item.find("title")
+            pubdate_el = item.find("pubDate")
+            pub_date = None
+            if pubdate_el is not None and pubdate_el.text:
+                try:
+                    pub_date = parsedate_to_datetime(pubdate_el.text).strftime("%Y-%m-%d")
+                except ValueError:
+                    pub_date = None
+            meta = {
+                "title": title_el.text if title_el is not None else None,
+                "show": show_result.get("collectionName"),
+                "pub_date": pub_date,
+            }
+            return enclosure.get("url"), meta
 
-    return url
+    return url, None
 
 
-def download_audio(url: str, workdir: Path) -> Path:
+def _format_upload_date(upload_date):
+    if not upload_date or len(upload_date) != 8:
+        return None
+    return f"{upload_date[0:4]}-{upload_date[4:6]}-{upload_date[6:8]}"
+
+
+def download_audio(url: str, workdir: Path):
     import yt_dlp
 
+    apple_meta = None
     if "podcasts.apple.com" in url or "itunes.apple.com" in url:
-        resolved = resolve_apple_podcasts_url(url)
+        resolved, apple_meta = resolve_apple_podcasts_url(url)
         if resolved != url:
             print(f"Resolved Apple Podcasts link to audio file: {resolved}")
             url = resolved
@@ -106,7 +133,13 @@ def download_audio(url: str, workdir: Path) -> Path:
             raise FileNotFoundError("Could not locate downloaded audio file.")
         audio_path = candidates[-1]
 
-    return audio_path
+    meta = {
+        "title": (apple_meta or {}).get("title") or info.get("title") or audio_path.stem,
+        "show": (apple_meta or {}).get("show") or info.get("uploader"),
+        "pub_date": (apple_meta or {}).get("pub_date") or _format_upload_date(info.get("upload_date")),
+        "source_url": url,
+    }
+    return audio_path, meta
 
 
 def transcribe(audio_path: Path, model_size: str, language: str | None):
@@ -138,10 +171,46 @@ def format_timestamp(seconds: float) -> str:
     return f"{hh:02d}:{mm:02d}:{ss:02d},{ms:03d}"
 
 
-def write_txt(segments, out_path: Path):
-    with out_path.open("w", encoding="utf-8") as f:
-        for seg in segments:
-            f.write(seg.text.strip() + "\n")
+def slugify(text: str, max_len: int = 80) -> str:
+    text = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    return text[:max_len].strip("-") or "episode"
+
+
+def build_paragraphs(segments, max_gap: float = 2.0, sentences_per_para: int = 6):
+    """Group whisper's per-utterance segments into readable paragraphs
+    instead of one choppy line per segment."""
+    paragraphs = []
+    current = []
+    prev_end = None
+    for seg in segments:
+        text = seg.text.strip()
+        if not text:
+            continue
+        if prev_end is not None and (seg.start - prev_end) > max_gap and current:
+            paragraphs.append(" ".join(current))
+            current = []
+        current.append(text)
+        if len(current) >= sentences_per_para:
+            paragraphs.append(" ".join(current))
+            current = []
+        prev_end = seg.end
+    if current:
+        paragraphs.append(" ".join(current))
+    return paragraphs
+
+
+def write_markdown(segments, out_path: Path, meta: dict):
+    header_lines = [f"# {meta['title']}"]
+    if meta.get("show"):
+        header_lines.append(f"**Show:** {meta['show']}")
+    if meta.get("pub_date"):
+        header_lines.append(f"**Published:** {meta['pub_date']}")
+    header_lines.append(f"**Source:** {meta['source_url']}")
+    header = "\n".join(header_lines)
+
+    body = "\n\n".join(build_paragraphs(segments))
+
+    out_path.write_text(header + "\n\n---\n\n" + body + "\n", encoding="utf-8")
 
 
 def write_srt(segments, out_path: Path):
@@ -152,6 +221,46 @@ def write_srt(segments, out_path: Path):
                 f"{format_timestamp(seg.start)} --> {format_timestamp(seg.end)}\n"
             )
             f.write(seg.text.strip() + "\n\n")
+
+
+def update_index(outdir: Path, meta: dict, base_name: str):
+    index_path = outdir / "README.md"
+    existing_entries = []
+    if index_path.exists():
+        for line in index_path.read_text(encoding="utf-8").splitlines():
+            if line.startswith("- "):
+                existing_entries.append(line)
+
+    pub_date = meta.get("pub_date")
+    entry = f"- **{pub_date or 'unknown date'}** — [{meta['title']}]({base_name}.md) ([srt]({base_name}.srt))"
+    if meta.get("show"):
+        entry += f" — *{meta['show']}*"
+
+    existing_entries.append(entry)
+    # sort newest-first by the bolded date at the start of each line;
+    # entries with an unknown date sort last.
+    date_re = re.compile(r"^- \*\*(\d{4}-\d{2}-\d{2}|unknown date)\*\*")
+
+    def sort_key(line):
+        m = date_re.match(line)
+        date_str = m.group(1) if m else ""
+        return date_str if date_str != "unknown date" else ""
+
+    existing_entries.sort(key=sort_key, reverse=True)
+
+    lines = ["# Podcast Transcripts", "", "Auto-generated index, newest first.", ""]
+    lines.extend(existing_entries)
+
+    index_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def unique_base_name(outdir: Path, base_name: str) -> str:
+    if not (outdir / f"{base_name}.md").exists():
+        return base_name
+    i = 2
+    while (outdir / f"{base_name}-{i}.md").exists():
+        i += 1
+    return f"{base_name}-{i}"
 
 
 def main():
@@ -184,7 +293,7 @@ def main():
     outdir.mkdir(parents=True, exist_ok=True)
 
     try:
-        audio_path = download_audio(args.url, outdir)
+        audio_path, meta = download_audio(args.url, outdir)
     except Exception as e:
         print(f"Failed to download audio: {e}", file=sys.stderr)
         sys.exit(1)
@@ -195,18 +304,23 @@ def main():
         print(f"Failed to transcribe audio: {e}", file=sys.stderr)
         sys.exit(1)
 
-    stem = audio_path.stem
-    txt_path = outdir / f"{stem}.txt"
-    srt_path = outdir / f"{stem}.srt"
-    write_txt(segments, txt_path)
+    date_prefix = meta["pub_date"] or datetime.now().strftime("%Y-%m-%d")
+    slug = slugify(meta["title"] or audio_path.stem)
+    base_name = unique_base_name(outdir, f"{date_prefix}-{slug}")
+
+    md_path = outdir / f"{base_name}.md"
+    srt_path = outdir / f"{base_name}.srt"
+    write_markdown(segments, md_path, meta)
     write_srt(segments, srt_path)
+    update_index(outdir, meta, base_name)
 
     if not args.keep_audio:
         audio_path.unlink(missing_ok=True)
 
     print("\nDone!")
-    print(f"  Transcript (text): {txt_path}")
+    print(f"  Transcript (markdown, for LLMs): {md_path}")
     print(f"  Transcript (SRT subtitles): {srt_path}")
+    print(f"  Index: {outdir / 'README.md'}")
 
 
 if __name__ == "__main__":
