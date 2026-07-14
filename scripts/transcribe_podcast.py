@@ -28,6 +28,18 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 
+def _item_title_and_date(item):
+    title_el = item.find("title")
+    pubdate_el = item.find("pubDate")
+    pub_date = None
+    if pubdate_el is not None and pubdate_el.text:
+        try:
+            pub_date = parsedate_to_datetime(pubdate_el.text).strftime("%Y-%m-%d")
+        except ValueError:
+            pub_date = None
+    return (title_el.text if title_el is not None else None), pub_date
+
+
 def resolve_apple_podcasts_url(url: str):
     """Apple Podcasts pages aren't playable media links, so resolve them to
     the actual episode audio file via the iTunes lookup API + the show's
@@ -35,14 +47,20 @@ def resolve_apple_podcasts_url(url: str):
     show_match = re.search(r"/id(\d+)", url)
     if not show_match:
         return url, None
+    show_id = show_match.group(1)
 
     episode_match = re.search(r"[?&]i=(\d+)", url)
+    episode_title_hint = None
+    episode_pub_date_hint = None
+
     if episode_match:
         episode_id = episode_match.group(1)
         lookup_url = f"https://itunes.apple.com/lookup?id={episode_id}&entity=podcastEpisode"
         with urllib.request.urlopen(lookup_url, timeout=15) as resp:
             data = json.load(resp)
         for result in data.get("results", []):
+            if result.get("wrapperType") != "podcastEpisode":
+                continue
             if result.get("episodeUrl"):
                 meta = {
                     "title": result.get("trackName"),
@@ -50,10 +68,14 @@ def resolve_apple_podcasts_url(url: str):
                     "pub_date": (result.get("releaseDate") or "")[:10] or None,
                 }
                 return result["episodeUrl"], meta
+            # Apple didn't give us a direct audio URL for this episode (common
+            # for non-Apple-hosted shows) - remember its title/date so we can
+            # find the matching item in the RSS feed below, instead of
+            # silently falling through to "grab the latest episode."
+            episode_title_hint = result.get("trackName")
+            episode_pub_date_hint = (result.get("releaseDate") or "")[:10] or None
+            break
 
-    # No episode id (or lookup failed) - fall back to the latest episode
-    # in the show's RSS feed.
-    show_id = show_match.group(1)
     lookup_url = f"https://itunes.apple.com/lookup?id={show_id}&entity=podcast"
     with urllib.request.urlopen(lookup_url, timeout=15) as resp:
         data = json.load(resp)
@@ -67,24 +89,42 @@ def resolve_apple_podcasts_url(url: str):
     with urllib.request.urlopen(show_result["feedUrl"], timeout=15) as resp:
         feed_xml = resp.read()
     root = ET.fromstring(feed_xml)
-    item = root.find("./channel/item")
-    if item is not None:
-        enclosure = item.find("enclosure")
-        if enclosure is not None and enclosure.get("url"):
-            title_el = item.find("title")
-            pubdate_el = item.find("pubDate")
-            pub_date = None
-            if pubdate_el is not None and pubdate_el.text:
-                try:
-                    pub_date = parsedate_to_datetime(pubdate_el.text).strftime("%Y-%m-%d")
-                except ValueError:
-                    pub_date = None
-            meta = {
-                "title": title_el.text if title_el is not None else None,
-                "show": show_result.get("collectionName"),
-                "pub_date": pub_date,
-            }
-            return enclosure.get("url"), meta
+    items = root.findall("./channel/item")
+
+    target_item = None
+    if episode_title_hint:
+        for item in items:
+            title, _ = _item_title_and_date(item)
+            if title and title.strip().lower() == episode_title_hint.strip().lower():
+                target_item = item
+                break
+        if target_item is None and episode_pub_date_hint:
+            for item in items:
+                _, pub_date = _item_title_and_date(item)
+                if pub_date == episode_pub_date_hint:
+                    target_item = item
+                    break
+        if target_item is None:
+            # A specific episode was requested but we can't confirm which
+            # feed item it is - return unresolved rather than silently
+            # transcribing the wrong (latest) episode.
+            return url, None
+    elif not episode_match:
+        # No episode specified at all - use the latest episode.
+        target_item = items[0] if items else None
+
+    if target_item is None:
+        return url, None
+
+    enclosure = target_item.find("enclosure")
+    if enclosure is not None and enclosure.get("url"):
+        title, pub_date = _item_title_and_date(target_item)
+        meta = {
+            "title": title or episode_title_hint,
+            "show": show_result.get("collectionName"),
+            "pub_date": pub_date or episode_pub_date_hint,
+        }
+        return enclosure.get("url"), meta
 
     return url, None
 
