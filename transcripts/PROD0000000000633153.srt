@@ -1,0 +1,2332 @@
+1
+00:00:01,490 --> 00:00:07,950
+PodSET, the podcast from Deutsche Bank Research, with interviews on current economic and financial
+
+2
+00:00:07,950 --> 00:00:08,950
+topics.
+
+3
+00:00:08,950 --> 00:00:14,130
+Listen as economists and analysts from Deutsche Bank present their views.
+
+4
+00:00:14,130 --> 00:00:15,130
+Welcome.
+
+5
+00:00:15,130 --> 00:00:18,890
+You're listening to another episode of Macromatter's on PodSET, a series where we discuss some
+
+6
+00:00:18,890 --> 00:00:21,850
+of the best ideas coming out of Deutsche Bank Research.
+
+7
+00:00:21,850 --> 00:00:26,530
+I'm Matt Luzetti, Chief Eos economist, and I'm once again joined by Matt Raskin, US Head
+
+8
+00:00:26,530 --> 00:00:27,930
+of Rates Research.
+
+9
+00:00:27,930 --> 00:00:28,930
+Welcome, Matt.
+
+10
+00:00:28,930 --> 00:00:29,930
+Thanks, Matt.
+
+11
+00:00:29,930 --> 00:00:30,930
+Great BB back here.
+
+12
+00:00:30,930 --> 00:00:37,570
+We're recording this episode on Thursday, July 9th, it's the day after we got the minutes
+
+13
+00:00:37,570 --> 00:00:41,410
+to the June FOMC meeting, the first meeting under Chair Worsh.
+
+14
+00:00:41,410 --> 00:00:46,410
+I would say there were really no major changes to the structure or content of the minutes,
+
+15
+00:00:46,410 --> 00:00:50,770
+and that stands in some contrast to the June meeting itself, where we had a significant
+
+16
+00:00:50,770 --> 00:00:55,930
+rewrite and shortening of the FOMC statement, and then I think Worsh in his press conference
+
+17
+00:00:55,930 --> 00:01:00,890
+was considerably more guarded than we'd see previously sort of reluctant to give guidance
+
+18
+00:01:00,890 --> 00:01:05,850
+on future policy decisions, or really even expound on the decision that the committee
+
+19
+00:01:05,850 --> 00:01:08,210
+had reached at that meeting.
+
+20
+00:01:08,210 --> 00:01:12,210
+Of course we do expect significant changes to Fed communications ahead.
+
+21
+00:01:12,210 --> 00:01:17,410
+Chair Worsh has been quite critical of various aspects of Fed communications, and at the June
+
+22
+00:01:17,410 --> 00:01:24,210
+meeting announced five task forces focused on the broad conduct of monetary policy, one
+
+23
+00:01:24,210 --> 00:01:27,690
+of which will be around Fed communications.
+
+24
+00:01:27,690 --> 00:01:31,570
+We're planning to do a series of research notes on those task forces, we've already
+
+25
+00:01:31,570 --> 00:01:36,850
+done those for communications and for the balance sheet, and we're also planning to do a series
+
+26
+00:01:36,850 --> 00:01:42,410
+of podcasts on each, where we bring in outside experts to discuss the task forces and what
+
+27
+00:01:42,410 --> 00:01:45,370
+we might expect from them.
+
+28
+00:01:45,370 --> 00:01:50,170
+So today's episode will focus on communications and communications task force, and we're
+
+29
+00:01:50,170 --> 00:01:53,770
+delighted today to be joined by Bill English.
+
+30
+00:01:53,770 --> 00:01:58,810
+Bill is a professor at Yale University specializing in monetary policy.
+
+31
+00:01:58,810 --> 00:02:04,530
+Before joining Yale in 2017, Bill spent 25 years at the Federal Reserve Board, including
+
+32
+00:02:04,530 --> 00:02:11,010
+five years as director of the Division of Monetary Affairs and Secretary to the FOMC.
+
+33
+00:02:11,010 --> 00:02:15,970
+The Division of Monetary Affairs supports the board and committee in their decisions around
+
+34
+00:02:15,970 --> 00:02:20,970
+monetary policy strategy, communications, and implementation, and so I think it's accurate
+
+35
+00:02:20,970 --> 00:02:26,050
+to say that Bill held the senior staff level position within the Federal Reserve system
+
+36
+00:02:26,050 --> 00:02:30,330
+that was focused on issues around communications and monetary policy.
+
+37
+00:02:30,330 --> 00:02:35,210
+So he's a wonderful person to have joined us today to talk about communications, and really
+
+38
+00:02:35,210 --> 00:02:39,850
+to think about the task forces more broadly, what they might realistically accomplish, given
+
+39
+00:02:39,850 --> 00:02:42,490
+the fairly tight timelines, and what might follow from them.
+
+40
+00:02:42,490 --> 00:02:47,570
+Yeah, I would just add to that, last year I had the privilege to join the Thomas Lawbock
+
+41
+00:02:47,570 --> 00:02:53,970
+Policy Framework Conference, and Bill commented on Ben Bernanke's suggestions for changes
+
+42
+00:02:53,970 --> 00:03:00,050
+in communications to the SEP and on having a consensus forecast.
+
+43
+00:03:00,050 --> 00:03:04,370
+So I would echo the idea that he's really a perfect person to be able to comment on where
+
+44
+00:03:04,370 --> 00:03:07,010
+communications could go at this integral point.
+
+45
+00:03:07,010 --> 00:03:10,570
+Yeah, so Bill, welcome, thanks so much for being here with us today.
+
+46
+00:03:10,570 --> 00:03:15,050
+Well, thanks for having me, Matt, very happy to be here.
+
+47
+00:03:15,050 --> 00:03:18,970
+So Bill, I think we wanted to structure this, you know, first let's just talk a little
+
+48
+00:03:18,970 --> 00:03:24,410
+bit of a background on Fed communications, we'll then dig a little bit deeper into the task
+
+49
+00:03:24,410 --> 00:03:30,050
+forces than in the various aspects of Fed communications, but just as a starting point, you know, over
+
+50
+00:03:30,050 --> 00:03:34,930
+the past several decades, it seems like the Fed and other central banks have been moving
+
+51
+00:03:34,930 --> 00:03:40,090
+in one direction, and that's one direction of towards greater transparency.
+
+52
+00:03:40,090 --> 00:03:41,090
+More communications.
+
+53
+00:03:41,090 --> 00:03:47,330
+You had a Fed adopt an FMC statement, we got the the SEP and the adopt plot, and we now
+
+54
+00:03:47,330 --> 00:03:50,050
+have press conferences at every meeting.
+
+55
+00:03:50,050 --> 00:03:54,090
+But just as a starting point, can you walk us through maybe the rationale from a central
+
+56
+00:03:54,090 --> 00:04:01,010
+bank perspective about why more transparency, more communications are good from a monetary
+
+57
+00:04:01,010 --> 00:04:02,370
+policy perspective?
+
+58
+00:04:02,370 --> 00:04:03,370
+Sure.
+
+59
+00:04:03,370 --> 00:04:10,210
+I mean, broadly, Matt, there are two rationales for these changes that you're pointing to.
+
+60
+00:04:10,210 --> 00:04:16,610
+One is that better communication can make monetary policy more effective, can simply help
+
+61
+00:04:16,610 --> 00:04:19,370
+monetary policy makers to achieve their objectives.
+
+62
+00:04:19,370 --> 00:04:25,890
+I think the second, which may be you're leaving aside a little bit in your question, is that
+
+63
+00:04:25,890 --> 00:04:30,370
+it allows for greater accountability, and there are questions, of course, particularly now
+
+64
+00:04:30,370 --> 00:04:37,290
+about central bank independence, and how do you justify an independent central bank in a democracy?
+
+65
+00:04:37,290 --> 00:04:44,050
+And so I think that the Fed certainly viewed greater transparency in communication as part
+
+66
+00:04:44,050 --> 00:04:48,810
+of the quick pro quo in effect for independence.
+
+67
+00:04:48,810 --> 00:04:52,970
+So let me talk a little bit about monetary policy effectiveness.
+
+68
+00:04:52,970 --> 00:04:59,650
+The point there is that if folks understand the central bank's objectives and they understand
+
+69
+00:04:59,650 --> 00:05:05,730
+and find credible, the central bank's reaction function, how is it going to handle different
+
+70
+00:05:05,730 --> 00:05:13,690
+possible shocks, and how will policy get the economy back to maximum employment with inflation
+
+71
+00:05:13,690 --> 00:05:19,570
+that's low and stable, then that actually helps to achieve those outcomes.
+
+72
+00:05:19,570 --> 00:05:26,290
+So if the public believes the central bank is going to deliver over the medium term, inflation
+
+73
+00:05:26,290 --> 00:05:28,010
+around 2%.
+
+74
+00:05:28,010 --> 00:05:35,170
+If the public believes that the central bank is going to deliver maximum employment over the
+
+75
+00:05:35,170 --> 00:05:40,650
+same sort of horizon, that really helps the central bank to achieve those things because
+
+76
+00:05:40,650 --> 00:05:43,690
+inflation expectations will be well anchored.
+
+77
+00:05:43,690 --> 00:05:48,170
+There's an inflation shock, inflation will go up, but everybody will expect it to come back
+
+78
+00:05:48,170 --> 00:05:49,530
+down again.
+
+79
+00:05:49,530 --> 00:05:56,170
+So wage and price setters will build in expectations that inflation will come back down again, and
+
+80
+00:05:56,170 --> 00:06:01,250
+that helps to bring inflation back down again, even if you don't do anything, maybe the inflation
+
+81
+00:06:01,370 --> 00:06:06,450
+shock is just temporary, inflation goes up for a few months, but that doesn't have any
+
+82
+00:06:06,450 --> 00:06:11,690
+implication for expectations, everybody trusts the central bank, it's credible, and inflation
+
+83
+00:06:11,690 --> 00:06:15,290
+comes back down again, you never have to type in policy, you don't need any slack to bring
+
+84
+00:06:15,290 --> 00:06:17,330
+inflation back to target.
+
+85
+00:06:17,330 --> 00:06:25,130
+So that sort of credibility is built in part on communication about what is the central bank
+
+86
+00:06:25,130 --> 00:06:27,490
+trying to achieve, how is it trying to achieve it?
+
+87
+00:06:27,970 --> 00:06:31,690
+I think importantly, the same is true on the real side.
+
+88
+00:06:31,690 --> 00:06:37,010
+If there's a big shock and the economy is in a big recession, but people expect the economy
+
+89
+00:06:37,010 --> 00:06:43,410
+to come back to maximum employment relatively quickly, that's support spending now, it supports
+
+90
+00:06:43,410 --> 00:06:48,210
+investment spending now, it supports household spending now, because households look out over
+
+91
+00:06:48,210 --> 00:06:54,970
+the next few years, they see their incomes coming back up again, and so they're more likely
+
+92
+00:06:54,970 --> 00:06:57,130
+to be willing to spend today.
+
+93
+00:06:57,130 --> 00:07:02,210
+So I think the same arguments go for output and employment, that if you communicate
+
+94
+00:07:02,210 --> 00:07:07,570
+clearly incredibly about what you're going to do to achieve your objectives, it helps
+
+95
+00:07:07,570 --> 00:07:09,570
+you to achieve those objectives.
+
+96
+00:07:09,570 --> 00:07:13,370
+Can I ask a quick question there Bill?
+
+97
+00:07:13,370 --> 00:07:18,170
+So I think the way you frame that was very focused on clarity around the objectives themselves,
+
+98
+00:07:18,170 --> 00:07:21,890
+what the Fed is looking to accomplish, how important is it that they also provided information
+
+99
+00:07:21,890 --> 00:07:26,490
+about how they intend to go about achieving those objectives, what people might talk about
+
+100
+00:07:26,490 --> 00:07:28,250
+as the reaction function?
+
+101
+00:07:28,250 --> 00:07:34,290
+So I think it's really important to be clear about the reaction function, because just saying
+
+102
+00:07:34,290 --> 00:07:40,290
+we want inflation to be 2%, isn't necessarily particularly credible.
+
+103
+00:07:40,290 --> 00:07:46,210
+What makes that credible is that here's what we are going to do to get inflation to be 2%
+
+104
+00:07:46,210 --> 00:07:50,970
+to get employment to be near the level of maximum employment, and so you want to be clear
+
+105
+00:07:50,970 --> 00:07:55,090
+both about objectives, but also the reaction function, how are you going to achieve those
+
+106
+00:07:55,090 --> 00:07:56,850
+objectives?
+
+107
+00:07:56,850 --> 00:08:02,290
+And it's the combination of those things, being credible with the public, that gives you
+
+108
+00:08:02,290 --> 00:08:08,210
+that anchoring of expectations, that helps you to achieve your objectives over time.
+
+109
+00:08:08,210 --> 00:08:15,690
+Yeah, I think we might have seen a lot of those benefits from credibility over the 2022
+
+110
+00:08:15,690 --> 00:08:21,330
+price shock that we observed where you might think of an immaculate disinflation, but we
+
+111
+00:08:21,330 --> 00:08:25,810
+didn't really need to observe a lot of slack in the economy, yet we brought inflation
+
+112
+00:08:25,810 --> 00:08:30,250
+down substantially, and I think many analysts would observe that inflation expectations were
+
+113
+00:08:30,250 --> 00:08:32,490
+really important in that.
+
+114
+00:08:32,490 --> 00:08:38,170
+I think you built a good case about, in a compelling case for why greater transparency is important
+
+115
+00:08:38,170 --> 00:08:43,930
+and credibility is important, yet I think we're in an environment where the new Fed chair
+
+116
+00:08:43,930 --> 00:08:47,930
+is questioning, I think, some of the benefits, or maybe that some of this guidance has gone
+
+117
+00:08:48,010 --> 00:08:54,650
+too far, information about specifically what the Fed might do or the reaction function can
+
+118
+00:08:54,650 --> 00:08:56,770
+have some downsides.
+
+119
+00:08:56,770 --> 00:08:59,690
+How do you understand the other side of this?
+
+120
+00:08:59,690 --> 00:09:00,690
+Are there actually downsides?
+
+121
+00:09:00,690 --> 00:09:05,130
+Can a central bank communicate too much, and where might you draw the line?
+
+122
+00:09:05,130 --> 00:09:09,650
+Right, so I think there are two possible downsides.
+
+123
+00:09:09,650 --> 00:09:15,250
+One is just it could be confusing to have too much communication.
+
+124
+00:09:15,370 --> 00:09:21,850
+What sometimes refer to as the cacophony problem, you just, everybody is talking of 19 FOMC
+
+125
+00:09:21,850 --> 00:09:22,850
+participants.
+
+126
+00:09:22,850 --> 00:09:24,850
+I'll give speeches.
+
+127
+00:09:24,850 --> 00:09:29,850
+Some in the public don't necessarily know which speeches, which speakers are more important
+
+128
+00:09:29,850 --> 00:09:31,850
+and who's less important.
+
+129
+00:09:31,850 --> 00:09:36,810
+They're seeing Bloomberg headlines, the Fed officials say this or say that, and it can
+
+130
+00:09:36,810 --> 00:09:39,290
+be hard to know how to interpret that.
+
+131
+00:09:39,290 --> 00:09:45,210
+I think they're well informed market participants, like you guys.
+
+132
+00:09:45,210 --> 00:09:50,930
+Probably know how to read different speeches and know who you want to listen to or carefully
+
+133
+00:09:50,930 --> 00:09:57,410
+and who less carefully and so on, but I think for the general public, it's harder.
+
+134
+00:09:57,410 --> 00:10:02,210
+So I do think there can be some issues around that.
+
+135
+00:10:02,210 --> 00:10:08,210
+The other issue that Chair Worsh has raised is the concern that you can be constrained by
+
+136
+00:10:08,210 --> 00:10:10,490
+your communication.
+
+137
+00:10:10,490 --> 00:10:19,210
+So his concern is that you talk about where a policy might be headed and then you're unwilling
+
+138
+00:10:19,210 --> 00:10:24,970
+at least for a while, perhaps, to back away from that, even if the situation changes, even
+
+139
+00:10:24,970 --> 00:10:27,610
+if you're getting surprised.
+
+140
+00:10:27,610 --> 00:10:32,890
+And so I think he's worried that you end up being constrained by your communication.
+
+141
+00:10:32,890 --> 00:10:39,210
+That leads you to be slow in response to changes in circumstance and that can lead you
+
+142
+00:10:39,210 --> 00:10:42,090
+to policy mistakes.
+
+143
+00:10:42,090 --> 00:10:53,850
+So I think there are risks here and I don't view them as really big in terms of the constraints.
+
+144
+00:10:53,850 --> 00:10:59,450
+You have to be clear about differences between what's your forecast, but your forecast is
+
+145
+00:10:59,450 --> 00:11:00,450
+going to change.
+
+146
+00:11:00,450 --> 00:11:01,450
+Data will come in.
+
+147
+00:11:01,450 --> 00:11:04,210
+The outlook will change and your outlook for policy will change and you have to be clear
+
+148
+00:11:04,210 --> 00:11:06,170
+about that and talk about that.
+
+149
+00:11:06,170 --> 00:11:10,050
+I don't see that as necessarily a serious problem.
+
+150
+00:11:10,050 --> 00:11:17,890
+In terms of the cacophony problem, you know, I think the committee would be helpful probably
+
+151
+00:11:17,890 --> 00:11:25,090
+if a Reserve Bank president who recently dissented was giving a speech on the outlook and monetary
+
+152
+00:11:25,090 --> 00:11:26,090
+policy.
+
+153
+00:11:26,090 --> 00:11:30,250
+They started the speech by saying, well, here's what the committee was thinking in the last
+
+154
+00:11:30,250 --> 00:11:31,250
+meeting.
+
+155
+00:11:31,250 --> 00:11:32,610
+Here's why they did what they did.
+
+156
+00:11:32,610 --> 00:11:34,890
+Here is their sense of the outlook.
+
+157
+00:11:34,970 --> 00:11:36,290
+I had some concerns.
+
+158
+00:11:36,290 --> 00:11:41,930
+I didn't agree with that here how my concerns fit into that narrative.
+
+159
+00:11:41,930 --> 00:11:47,330
+That would both, I think, make clearer what the debate was over and what the difference
+
+160
+00:11:47,330 --> 00:11:52,770
+of opinion was about and also would help to clarify kind of where is the committee coming
+
+161
+00:11:52,770 --> 00:11:56,770
+from and how do they fit into that puzzle.
+
+162
+00:11:56,770 --> 00:11:59,170
+I think it's just hard to get people to do that.
+
+163
+00:11:59,170 --> 00:12:03,010
+They want to talk about their own views and their own sense of the outlook.
+
+164
+00:12:03,130 --> 00:12:09,450
+But you know, you could imagine trying to make progress on that communication issue, but
+
+165
+00:12:09,450 --> 00:12:11,450
+I think it is difficult.
+
+166
+00:12:11,450 --> 00:12:18,330
+There have been, I think, fed chairs sort of at the board for 25 years, I was working closely
+
+167
+00:12:18,330 --> 00:12:25,930
+with a couple of chairs and, you know, they're frustrated at times by the cacophony by all
+
+168
+00:12:25,930 --> 00:12:26,930
+the speeches.
+
+169
+00:12:26,930 --> 00:12:31,090
+They didn't think we're very helpful in clarifying what the committee was doing.
+
+170
+00:12:31,090 --> 00:12:33,570
+So this is not a new issue.
+
+171
+00:12:33,570 --> 00:12:40,330
+It's kind of a perennial problem and you do the best you can, but it is tough at times.
+
+172
+00:12:40,330 --> 00:12:46,330
+There's maybe a third downside that I've heard, Marsh, talk about and I think other kind
+
+173
+00:12:46,330 --> 00:12:48,410
+of commentators have raised it as well.
+
+174
+00:12:48,410 --> 00:12:52,210
+So Jeremy Stein, I remember in the speech back at the board, but it's this idea that you
+
+175
+00:12:52,210 --> 00:12:58,410
+have this hall of mirrors in which, you know, the central bank speaks and the market interprets
+
+176
+00:12:58,410 --> 00:13:02,850
+new news and information in the context of how the central bank will respond to that.
+
+177
+00:13:02,850 --> 00:13:09,450
+And that, in some sense, muddies the signal that the central bank gets back from markets.
+
+178
+00:13:09,450 --> 00:13:14,810
+And so you don't get a pure read about what the market thinks the Fed should do because of
+
+179
+00:13:14,810 --> 00:13:18,770
+the communications from the central bank, and that might be a reason that you want to communicate
+
+180
+00:13:18,770 --> 00:13:23,290
+less, that you want a clear signal from the markets about what the Fed should do.
+
+181
+00:13:23,290 --> 00:13:27,130
+Do you, how do you view that kind of criticism about too much communications?
+
+182
+00:13:27,850 --> 00:13:34,090
+So I'm not sure I've ever really understood that argument.
+
+183
+00:13:34,090 --> 00:13:41,890
+Any time the market is pricing, I don't know, say two-year treasuries, they're building
+
+184
+00:13:41,890 --> 00:13:47,370
+in the Fed's reaction function, their expectation for the Fed's reaction function.
+
+185
+00:13:47,370 --> 00:13:50,330
+And that, that seems fine.
+
+186
+00:13:50,330 --> 00:13:55,130
+If the Fed says we think inflation is going to stay low and we're going to keep policy
+
+187
+00:13:55,610 --> 00:14:01,610
+accommodative and market participants think they're wrong, the policymakers are wrong,
+
+188
+00:14:01,610 --> 00:14:04,970
+the inflation's actually going to be a bigger problem and they're going to have to raise rates.
+
+189
+00:14:05,850 --> 00:14:12,250
+I don't think there's any difficulty in people expressing that view by moving the two-year
+
+190
+00:14:12,250 --> 00:14:19,210
+treasurer yield. And so I'm not sure I agree with that except maybe in the very near term,
+
+191
+00:14:19,210 --> 00:14:24,490
+right over the next few meetings, if the committee is saying we're not going to raise rates,
+
+192
+00:14:24,490 --> 00:14:29,290
+we're not going to raise rates, then probably market participants believe them in the near term.
+
+193
+00:14:29,930 --> 00:14:34,250
+But if they think that's a mistake, they're going to see that as a mistake and they're going
+
+194
+00:14:34,250 --> 00:14:41,130
+to be saying, gee, the Fed's going to figure out that this is a mistake. And in three months or
+
+195
+00:14:41,130 --> 00:14:45,690
+whatever, six months, they're going to be saying, oh shoot, that was a mistake and now we've got to
+
+196
+00:14:45,690 --> 00:14:53,530
+raise rates. And that'll show up in market prices and so on. So I guess I don't really see that,
+
+197
+00:14:53,530 --> 00:15:00,890
+except as a very near term problem. And certainly in my experience working at the board,
+
+198
+00:15:02,810 --> 00:15:09,130
+we thought we were taking signals from what the market was doing with with asset prices and yields.
+
+199
+00:15:09,850 --> 00:15:17,290
+And if longer term yields were going up and inflation risk premium were going up and so on,
+
+200
+00:15:17,290 --> 00:15:23,210
+you could say, well, they think we're pulling behind the curve and you got that signal.
+
+201
+00:15:23,210 --> 00:15:27,370
+You might still do what you thought was right. That doesn't necessarily change what you want
+
+202
+00:15:27,370 --> 00:15:35,530
+to do with policy. But I think that it is, it's less of a problem than at least some people seem to
+
+203
+00:15:35,530 --> 00:15:42,810
+make it out to be. Maybe as a kind of a final question in this upfront section, it seems,
+
+204
+00:15:43,530 --> 00:15:50,090
+I think from the new chair, that there's been this desire to pull back not just from Ford guidance,
+
+205
+00:15:50,970 --> 00:15:58,170
+but potentially from all information about reaction functions and not provide the market with
+
+206
+00:15:58,170 --> 00:16:03,290
+really any guidance about how they might respond. I would note, however, that the minutes yesterday did
+
+207
+00:16:03,290 --> 00:16:08,970
+provide this last section on scenario based analysis. And so maybe what was presented at the June FMC
+
+208
+00:16:08,970 --> 00:16:15,210
+meeting is not where we end up from a communications perspective. But do you think, you know,
+
+209
+00:16:15,210 --> 00:16:19,450
+Central Bank could or should operate in a world in which they're not only not giving Ford guidance,
+
+210
+00:16:19,450 --> 00:16:24,170
+but they're also not detailing the reaction function about how they might respond to incoming data.
+
+211
+00:16:25,130 --> 00:16:32,010
+Yeah. So let me start by expressing a little bit of confusion over what people mean by
+
+212
+00:16:32,010 --> 00:16:38,570
+Ford guidance in this context. So I think of Ford guidance as something you do at the zero lower
+
+213
+00:16:38,570 --> 00:16:45,290
+balance. So you're constrained and you want to tell market participants so you don't think you're
+
+214
+00:16:45,290 --> 00:16:50,490
+going to be raising rates for quite a while from the zero lower bound. And you do that because that
+
+215
+00:16:50,490 --> 00:16:56,570
+lower is longer term interest rates and it helps you to stimulate the economy and so on. So that that's
+
+216
+00:16:57,770 --> 00:17:02,730
+that's clearly what what people have called Ford guidance in the past. I think it can be helpful if
+
+217
+00:17:02,730 --> 00:17:09,130
+you go back to 2009, market participants thought the Fed was going to be lifting off in late 2009 with
+
+218
+00:17:09,130 --> 00:17:16,250
+an unemployment rate of 9% in a place of 1%. That was crazy. And it was right of the committee to push
+
+219
+00:17:16,250 --> 00:17:22,650
+back on that. You know, that's that's really not what we mean. But that sort of Ford guidance
+
+220
+00:17:23,530 --> 00:17:28,170
+does raise this issue of can you be constrained by what you've said, by the guidance that you
+
+221
+00:17:28,170 --> 00:17:34,570
+said. I had a paper with Brian Sack a couple of years ago where we said the Fed kind of got constrained
+
+222
+00:17:34,570 --> 00:17:41,770
+by their guidance post pandemic. And so we we had some concerns about the way that Ford guidance
+
+223
+00:17:41,770 --> 00:17:47,290
+had been structured and you have to you have to you have to trade off kind of how powerful do you want
+
+224
+00:17:47,290 --> 00:17:53,770
+the guidance to be against how constrained do you want to be. And I think that's that's a real a real
+
+225
+00:17:53,770 --> 00:18:00,650
+issue. A second thing that you might think of as Ford guidance, I guess I think of it as at least
+
+226
+00:18:00,650 --> 00:18:09,290
+much less significant guidance is say you're in the midst of a hiking cycle. So it's 2022 and you
+
+227
+00:18:09,290 --> 00:18:13,690
+realize you're behind the curve and you're going to raise rates a lot. I guess you could just raise
+
+228
+00:18:13,690 --> 00:18:20,170
+rates by 300 basis points or something, but the but the Fed doesn't it tends to move gradually. And so
+
+229
+00:18:20,170 --> 00:18:25,610
+they were moving even that it wasn't that gradual. It had a 75 basis points or 50 basis points.
+
+230
+00:18:26,170 --> 00:18:31,370
+But they they wanted to be clear that having raised rates 75 basis points say that they weren't done.
+
+231
+00:18:32,410 --> 00:18:39,530
+And so they said the committee anticipates that more increases are going to be appropriate.
+
+232
+00:18:40,170 --> 00:18:46,490
+And they wanted to to give the sense we're in a process of raising rates, but we're not done yet.
+
+233
+00:18:47,130 --> 00:18:53,290
+I think that's helpful to to be clear about that. And I do wonder what chairwarch would do if you found
+
+234
+00:18:53,290 --> 00:18:58,890
+himself in a situation like that. Would he really be comfortable just raising rates 75 basis points
+
+235
+00:18:58,890 --> 00:19:08,490
+and saying nothing about about the path for rates from there. The third possible meaning here of this
+
+236
+00:19:09,690 --> 00:19:14,650
+of what we mean by guidance is just ordinary meetings. Are you comfortable saying, well,
+
+237
+00:19:14,650 --> 00:19:21,610
+we think the next move is more likely to be up than down. And the FMC has been doing that as a general
+
+238
+00:19:21,610 --> 00:19:28,170
+rule since about 2000. There was a subcommittee on communication headed by Roger Ferguson that came
+
+239
+00:19:28,170 --> 00:19:33,850
+up with kind of formulaic language about the balance of risks being to higher inflation until they were
+
+240
+00:19:33,850 --> 00:19:41,610
+employment. And that that followed on before that, there was a tilt expressed in the directive to
+
+241
+00:19:41,610 --> 00:19:47,370
+the desk. But the directive to the desk wasn't published until after the following FMC meetings. So
+
+242
+00:19:47,450 --> 00:19:52,010
+they knew it. They knew what their tilt was. But the public didn't. And I think they thought it was
+
+243
+00:19:52,010 --> 00:20:00,010
+helpful transparency to give that information to the public. And I think it also was kind of helpful
+
+244
+00:20:00,010 --> 00:20:06,730
+for the committee as a way of getting to agreement. It was kind of a half step. And there would be
+
+245
+00:20:06,730 --> 00:20:12,810
+people who would say, well, I'd really like to raise rates today. But I'm okay holding off as long
+
+246
+00:20:12,810 --> 00:20:18,250
+as we indicate that we're more likely to be raising rates than lowering rates going forward.
+
+247
+00:20:19,050 --> 00:20:27,530
+So I don't really see that as particularly costly. But if if Kevin Worsh wants to not use that sort of
+
+248
+00:20:27,530 --> 00:20:35,690
+tilt language, it doesn't also seem to me like it does a huge amount of damage. The final thing is
+
+249
+00:20:35,690 --> 00:20:41,210
+just providing forecast. So we'll talk probably about the dot plot later on. But I think the
+
+250
+00:20:41,210 --> 00:20:45,770
+SEP is very valuable. I think forecasts are very valuable. But there are just forecasts. They're not
+
+251
+00:20:45,770 --> 00:20:54,730
+any sort of commitment or plan as the FMC has emphasized many times. So with that as preamble,
+
+252
+00:20:55,290 --> 00:21:00,490
+I think you can do without some of these forms of guidance, particularly the kind of softer ones
+
+253
+00:21:00,490 --> 00:21:08,090
+without it being very costly. I do think you need to talk about your reaction function. You need to
+
+254
+00:21:08,170 --> 00:21:14,170
+say something about how you're going to respond in various situations. I actually really liked the
+
+255
+00:21:14,170 --> 00:21:21,130
+paragraph in the minutes on the scenarios. It was a way of trying to get at exactly that reaction
+
+256
+00:21:21,130 --> 00:21:29,510
+function, at least in a kind of qualitative way. I think that is good. I actually wondered in the
+
+257
+00:21:29,510 --> 00:21:38,550
+minutes yesterday having at the June meeting sort of seen chairwurst seem fairly reluctant to
+
+258
+00:21:38,550 --> 00:21:43,910
+again sort of expound on an improvised language around the discussion and decision that the
+
+259
+00:21:43,910 --> 00:21:50,470
+committee had reached and really referred back to the post meeting statement several times in
+
+260
+00:21:50,470 --> 00:21:55,510
+that context. I wonder if we might see the same with the minutes yesterday. We had this language
+
+261
+00:21:56,950 --> 00:22:02,390
+about scenarios and sort of how the committee was thinking about the appropriate policy response
+
+262
+00:22:02,390 --> 00:22:07,830
+to them. And I could imagine a world in which that is language that going forward, at least for
+
+263
+00:22:07,830 --> 00:22:13,510
+the time being, we see chairwurst refer back to in other words, sort of official communications
+
+264
+00:22:14,390 --> 00:22:20,310
+from the committee that it leans on rather than sort of offering up his own language or sort of
+
+265
+00:22:20,310 --> 00:22:27,990
+improvising a description of the reaction function when asked. So that's possible and could be useful
+
+266
+00:22:27,990 --> 00:22:33,990
+though the right scenarios and the committee's response to the scenarios may be different at the
+
+267
+00:22:33,990 --> 00:22:39,350
+next meeting than it was at the last point. So it might have been better if at the press conference
+
+268
+00:22:39,350 --> 00:22:45,510
+after the last meeting, he'd been willing to say, you know, here were some scenarios that got attention
+
+269
+00:22:45,510 --> 00:22:52,470
+and got discussion. And I would have liked that. But boy, he really didn't want to and I don't know
+
+270
+00:22:53,270 --> 00:23:00,070
+if that's, you know, he wants to make a clear break. So maybe he was part of making that clear break
+
+271
+00:23:00,070 --> 00:23:06,470
+and he can he can come back to that. But I thought that paragraph was striking in a way because
+
+272
+00:23:06,470 --> 00:23:12,790
+it seemed so far from what the chair was willing to say at the press conference, which was very little
+
+273
+00:23:13,670 --> 00:23:20,490
+as he saw. Yeah, we thought we thought so too. We've been talking about that and debating it a bit
+
+274
+00:23:20,490 --> 00:23:25,130
+here on our side. Yeah, very interesting. So why don't we take a brief detour bill and want to talk
+
+275
+00:23:25,130 --> 00:23:31,770
+just a little bit about the tasks force on communications, but more generally sort of some of
+
+276
+00:23:31,770 --> 00:23:38,490
+the structure and governance around them. I guess, you know, the timeline, you know, with five task
+
+277
+00:23:38,490 --> 00:23:45,610
+forces across a very wide range of really complex issues, bringing proposals back to the committee
+
+278
+00:23:45,610 --> 00:23:52,170
+by the end of the year as was suggested in the press conference in June. And John Williams did
+
+279
+00:23:52,170 --> 00:23:56,650
+a similar language to what I just did. I think he referred to the timeline as aggressive.
+
+280
+00:23:56,650 --> 00:24:02,970
+I guess I wonder what's realistically achievable by the end of this year. And what should we expect
+
+281
+00:24:02,970 --> 00:24:08,090
+thereafter in terms of committee discussions and ultimately, you know, any changes that they
+
+282
+00:24:08,090 --> 00:24:15,370
+agree coming out of these? How are you thinking about that? So I agree it's an aggressive timeline.
+
+283
+00:24:16,250 --> 00:24:22,890
+But it depends a lot on what exactly is the mandate to the task forces?
+
+284
+00:24:24,490 --> 00:24:31,530
+Who's running them and how big they are? So we know that Mervyn King will be heading up the
+
+285
+00:24:31,530 --> 00:24:39,210
+communications one, for example. King's thought hard about these issues for sure. He's a smart,
+
+286
+00:24:39,210 --> 00:24:45,210
+forceful guy with with a lot of credibility. Give him a task force that's not too big.
+
+287
+00:24:45,850 --> 00:24:51,370
+And they're going to produce a report by December. I'm quite confident they can do that.
+
+288
+00:24:52,410 --> 00:25:00,570
+And so I think if the mandates are not too broad and you just want to report by December,
+
+289
+00:25:01,370 --> 00:25:05,530
+I think, you know, if you have forceful people running the task forces, they'll get it done.
+
+290
+00:25:06,490 --> 00:25:14,650
+And that should be okay. Now, Chair Worsh also suggested, I think, the press conference that
+
+291
+00:25:14,650 --> 00:25:20,810
+there might be some discussion of these issues by the committee this fall. So that suggests the
+
+292
+00:25:20,810 --> 00:25:27,130
+task forces may have some preliminary issues they want to raise with the committee. And they'll be
+
+293
+00:25:27,130 --> 00:25:35,210
+doing maybe briefings and having discussions in the fall. That's fast. But I guess I could
+
+294
+00:25:35,210 --> 00:25:42,570
+imagine at least teaming up some discussion by the committee. A key issue for the Chair
+
+295
+00:25:43,210 --> 00:25:49,770
+is making sure that the FOMC feels like they're being consulted, their views are being taken
+
+296
+00:25:49,770 --> 00:25:58,330
+account of. And so they are feeling represented. In a way to do that would have some discussion
+
+297
+00:25:58,890 --> 00:26:06,810
+this fall. But the other thing to remember is the reports that arrive in December are really just the
+
+298
+00:26:06,810 --> 00:26:12,330
+first step, because the decisions in the end are going to be decisions by the committee.
+
+299
+00:26:13,210 --> 00:26:20,570
+And at least in the past subcommittees on communications have had a couple rounds of discussion
+
+300
+00:26:20,570 --> 00:26:24,490
+with the committee before they come back with something for the committee to decide on.
+
+301
+00:26:25,130 --> 00:26:32,010
+So even if there's a report that's pretty well thought out by December, I would expect at least a
+
+302
+00:26:32,010 --> 00:26:37,850
+couple of meetings with discussions. There'll be a congestion problem potentially with a bunch of
+
+303
+00:26:37,850 --> 00:26:43,290
+task forces trying to get to the committee. So it'll be, I don't know, another six months or
+
+304
+00:26:43,290 --> 00:26:47,690
+something before we really know what comes out of these task forces. I guess.
+
+305
+00:26:48,890 --> 00:26:53,130
+Yeah, I'm reminded of the experience and I think it was most of 2018 where the committee was
+
+306
+00:26:53,130 --> 00:26:57,930
+considering the long run operating framework and it really took the bulk of a year to address what
+
+307
+00:26:57,930 --> 00:27:03,210
+arguably is but one issue as part of the balance sheet task force, which is but one task force
+
+308
+00:27:03,210 --> 00:27:05,930
+among five. So I agree it's going to be quite challenging to sort of.
+
+309
+00:27:06,970 --> 00:27:13,290
+I was thinking of the same thing that you can imagine a lot of back and forth in some sense over
+
+310
+00:27:13,290 --> 00:27:19,290
+over these issues before the committee gets comfortable and makes actual decisions on these things.
+
+311
+00:27:19,930 --> 00:27:24,730
+Yeah, can I just ask on the decisions themselves, should we think about the range of
+
+312
+00:27:24,730 --> 00:27:31,050
+kind of issues and potential decisions the committee will make around the SEP more broadly,
+
+313
+00:27:31,050 --> 00:27:34,490
+are those all committee decisions? To what extent does any of the stuff that
+
+314
+00:27:36,170 --> 00:27:42,650
+Worsh could sort of put in place without broad agreement and consent and a vote from the committee?
+
+315
+00:27:43,210 --> 00:27:49,050
+So the way the SEP was introduced back in 2007, the way the dot plot was introduced in
+
+316
+00:27:49,050 --> 00:28:01,050
+2011 was with a informal kind of straw poll of all 19 FOMC participants. So Subrananki wanted
+
+317
+00:28:01,050 --> 00:28:06,330
+buy-in from all 19 because they're all going to be constrained by this, right? If you start doing
+
+318
+00:28:06,330 --> 00:28:12,170
+SEP, it's not just the 12 people who are FOMC members now, it's all 19 of them who are going to be
+
+319
+00:28:12,170 --> 00:28:17,210
+submitting to the SEP and they're going to have to live with it when they're voters, even if they're
+
+320
+00:28:17,210 --> 00:28:26,970
+not voters this year. So he wanted all 19 to provide buy-in and so after endless discussion,
+
+321
+00:28:28,490 --> 00:28:35,130
+he would ask for a show of hands basically and he would get that and then he would say,
+
+322
+00:28:35,130 --> 00:28:39,450
+okay, so the minutes will show that we've decided to do this and we're going to do it starting next time.
+
+323
+00:28:40,170 --> 00:28:45,690
+And that was the process and I expect that'll be the process now, I think.
+
+324
+00:28:46,330 --> 00:28:54,010
+As I said earlier, the new chair really needs to have buy-in from the FOMC and I think he surely
+
+325
+00:28:54,010 --> 00:29:00,170
+understands that. We'll want to convince people that he has ideas or the task force has ideas
+
+326
+00:29:00,170 --> 00:29:06,170
+that are good ideas and that they should do. I think the only exception is the press conference where
+
+327
+00:29:06,890 --> 00:29:14,250
+presumably the FOMC cannot force the chair to do a press conference. And so if he wants to do
+
+328
+00:29:14,250 --> 00:29:21,530
+a fewer press conferences, I guess he could. And I think that would be a mistake. I don't like that
+
+329
+00:29:21,530 --> 00:29:27,930
+idea. I think the press conference is going back to the Cacophony problem. It's an opportunity for
+
+330
+00:29:27,930 --> 00:29:32,890
+the chair speaking for the committee to be very clear about what is the committee thinking, what is
+
+331
+00:29:32,890 --> 00:29:36,650
+their outlook, what are they trying to achieve with policy, why are they doing what they're doing?
+
+332
+00:29:37,210 --> 00:29:42,650
+And I think it would be a mistake to give that up. But he's talked a couple of times about how he
+
+333
+00:29:42,650 --> 00:29:47,610
+only wants to have press conferences when he has something to talk about. And so that hints at
+
+334
+00:29:47,610 --> 00:29:51,850
+least that he might want to do fewer press conferences. Maybe only press conferences when there's a
+
+335
+00:29:51,850 --> 00:29:59,850
+policy action. I don't know. It hasn't been flushed out. But anyway, I think there maybe he could make
+
+336
+00:29:59,850 --> 00:30:06,810
+a change without going and getting the committee to agree. But otherwise, I think these really are
+
+337
+00:30:06,810 --> 00:30:12,970
+decisions that the committee will have to agree to. On the balance sheet for sure. I mean, if
+
+338
+00:30:12,970 --> 00:30:20,890
+I'm able to have to vote on policy implementation procedures, so he'll need a formal vote. In that case,
+
+339
+00:30:20,890 --> 00:30:28,900
+for sure. Maybe one last question before we get into some of the detailed expectations around
+
+340
+00:30:28,900 --> 00:30:34,420
+elements of communications that might result from the task force. But you mentioned Mervin King has
+
+341
+00:30:34,420 --> 00:30:40,500
+been, I guess, not formally announced, but an indication that he'll be leading or maybe co-leading the
+
+342
+00:30:40,500 --> 00:30:46,340
+task force around communications. You mentioned he's a forceful presence. He'll deliver a report
+
+343
+00:30:46,340 --> 00:30:51,620
+to the committee by year. And if that's what's asked of him, do you take any signal about where they
+
+344
+00:30:51,620 --> 00:30:57,540
+might ultimately land in terms of the decisions and what results from the task force from King's
+
+345
+00:30:57,540 --> 00:31:03,780
+selection? Is there anything useful that we learn about what might result from his participation?
+
+346
+00:31:05,220 --> 00:31:16,820
+I was quite pleased at the announcement on Mervin King. I was worried after the press conference
+
+347
+00:31:16,820 --> 00:31:23,700
+and after the central event that was really seemed to be pulling back from communication almost
+
+348
+00:31:23,700 --> 00:31:31,460
+at all. He didn't want to get into discussions about the outlook because he seemed to feel that was
+
+349
+00:31:31,460 --> 00:31:37,380
+kind of a way of getting him to say something about the outlook for policy. He didn't want to be
+
+350
+00:31:38,100 --> 00:31:45,300
+pulled into that discussion. But Mervin King was somebody who did believe in communication. I mean,
+
+351
+00:31:45,300 --> 00:31:52,420
+he wanted to communicate about the outlook and narrative. What's going on with the economy?
+
+352
+00:31:53,300 --> 00:32:00,580
+How does that affect policy? He was overseeing the publication of forecasts based on
+
+353
+00:32:01,060 --> 00:32:06,820
+I think originally there were a flat path for policy and later a market path for policy.
+
+354
+00:32:06,820 --> 00:32:12,420
+So they weren't writing down kind of an NPC policy path, but on the other hand,
+
+355
+00:32:12,420 --> 00:32:18,340
+there are providing information about the path for policy. If you have a forecast where
+
+356
+00:32:19,380 --> 00:32:25,380
+using say the market path for policy and inflation is 2-DAMI, 2 years out, that suggests that policy
+
+357
+00:32:25,380 --> 00:32:31,380
+path is too low. You're providing information on what the policy path might look like.
+
+358
+00:32:32,180 --> 00:32:37,780
+And so I view Mervin King as somebody who's a lot more willing to communicate
+
+359
+00:32:38,500 --> 00:32:42,740
+about the outlook, including the outlook for policy than worse seems to be.
+
+360
+00:32:43,460 --> 00:32:48,260
+And I think that's a good thing. I think that's a reasonable place to be.
+
+361
+00:32:49,140 --> 00:32:54,980
+And as I said, he's just, he's a smart and serious guy who's a lot about these issues. He has a lot
+
+362
+00:32:54,980 --> 00:33:02,180
+of stature, a lot of credibility. He'll be able to get a task force to agree on some proposals
+
+363
+00:33:02,180 --> 00:33:11,060
+that are, I think, very likely to be reasonable proposals. So I was relieved. I thought the
+
+364
+00:33:11,060 --> 00:33:18,420
+outcome could be much more difficult on communication, but I'm less concerned about that now, I guess.
+
+365
+00:33:19,140 --> 00:33:25,380
+So I'd like to maybe transition over to specifically what we might get out of these task forces
+
+366
+00:33:25,380 --> 00:33:30,740
+across the different elements of the communications. I guess I'm struck with one point of context,
+
+367
+00:33:30,740 --> 00:33:34,180
+which is communications was part of the policy framework review last year.
+
+368
+00:33:34,900 --> 00:33:41,460
+And we didn't get any output from that, but Chair Powell at the time indicated that that was because
+
+369
+00:33:41,460 --> 00:33:46,180
+they couldn't agree on anything. Any meaningful changes to be made. And so that's maybe an important
+
+370
+00:33:46,180 --> 00:33:50,580
+starting point for where officials in the committee have been on on communications, but we have
+
+371
+00:33:50,580 --> 00:33:57,940
+washed coming in as a new head with a different view on things in an external lead, as you mentioned.
+
+372
+00:33:57,940 --> 00:34:03,460
+So maybe starting with the first thing, which is probably the most relevant from an investor perspective,
+
+373
+00:34:05,140 --> 00:34:13,380
+the dot plot. We get questions about that all the time. I'm asked to provide identifications of
+
+374
+00:34:13,380 --> 00:34:20,260
+the individual dots after each meeting. Even after wash, play down the dots, we got more questions
+
+375
+00:34:20,260 --> 00:34:26,100
+about who was who on that dot plot. What do you think maybe will happen with the dot plot, but then
+
+376
+00:34:26,100 --> 00:34:31,940
+also be interested in your view on what should happen with the dot plot? So let me reverse the order.
+
+377
+00:34:31,940 --> 00:34:39,140
+So what should happen? I am one of the few people on the planet I think who likes the SEP. I like the fact
+
+378
+00:34:39,380 --> 00:34:43,940
+that the forecasts are from the policy makers. They're not from a model. They're not from the staff.
+
+379
+00:34:44,660 --> 00:34:50,260
+I like the fact that they include the path for policy because I don't think of forecast make sense
+
+380
+00:34:50,260 --> 00:34:56,980
+without a path for policy. You can have the same outlook for output and employment and inflation
+
+381
+00:34:56,980 --> 00:35:01,860
+with very different policy paths, depending on what you think the underlying strength is an aggregate
+
+382
+00:35:01,860 --> 00:35:08,100
+demand, for example. And so I think it only makes sense if you have a policy path there. So I kind of
+
+383
+00:35:08,100 --> 00:35:15,300
+like the SEP. I can talk more about that. I do some other stuff with the SEP potentially, but
+
+384
+00:35:15,300 --> 00:35:20,660
+but I like it. I do think though that it's possible the dot plot will be dropped back when it was
+
+385
+00:35:20,660 --> 00:35:27,380
+introduced. I think it was the December 2011 meeting. There was a fair amount of pushback. I think
+
+386
+00:35:27,380 --> 00:35:33,060
+there were four or five people who didn't like the dot plot. In the end, Bernanke got the votes and
+
+387
+00:35:33,220 --> 00:35:39,060
+he pressed ahead because he wanted it. But there were people who didn't like it. And I suspect there are
+
+388
+00:35:39,060 --> 00:35:44,420
+people on the committee now who don't like it. And we now have a chair who doesn't like it. So I could
+
+389
+00:35:44,420 --> 00:35:51,220
+imagine the dot plot goes, but as I said, I think that would be costly. I think that's a mistake,
+
+390
+00:35:51,220 --> 00:35:55,780
+but we'll see how that comes out. But that is something that could happen, I think.
+
+391
+00:35:56,740 --> 00:36:00,500
+Yeah, even Powell, I think at his last press conference, said that he's not a big fan of the
+
+392
+00:36:00,500 --> 00:36:06,260
+dot plot, which maybe indicates where it could end up. I guess my perspective on that has been,
+
+393
+00:36:08,100 --> 00:36:12,660
+I think for investors and markets, there is probably too much focus on the median dot.
+
+394
+00:36:14,580 --> 00:36:17,620
+And the Fed has done a number of things to try to reduce that focus,
+
+395
+00:36:18,420 --> 00:36:25,140
+introducing the charts in the back about uncertainty and the errors and the probability
+
+396
+00:36:25,140 --> 00:36:30,500
+distributions around everything. But it seems like as long as that median dot is there,
+
+397
+00:36:31,540 --> 00:36:37,780
+it represents a quantitative forecast, which the market rightly or wrongly, most of the time
+
+398
+00:36:37,780 --> 00:36:43,540
+wrongly, I think takes as a forward guidance element. And I think that's hard to get around as long
+
+399
+00:36:43,540 --> 00:36:50,980
+as that quantitative guidance is there. Yeah, so that may be the argument that people make to drop it.
+
+400
+00:36:51,060 --> 00:36:56,100
+But as I said, I think it does make the forecasts just harder to interpret,
+
+401
+00:36:56,100 --> 00:37:02,740
+less clear what they have in mind and so on. If you don't have, if you don't have a policy path there.
+
+402
+00:37:03,780 --> 00:37:09,140
+I would also just note, I think yes, there is enormous focus, inevitable focus, I think,
+
+403
+00:37:09,140 --> 00:37:14,660
+on the median dots. If you put it out there, people will pay attention and gravitate towards it.
+
+404
+00:37:14,660 --> 00:37:20,420
+That said, it is not at all unusual for market pricing of the Fed funds rate path to deviate quite
+
+405
+00:37:20,500 --> 00:37:26,580
+substantially from those median dots. So it is not as though it is providing an anchor to which market
+
+406
+00:37:26,580 --> 00:37:35,620
+pricing inevitably gravitates. Yeah, interesting. Maybe a second question on the SEP.
+
+407
+00:37:36,660 --> 00:37:47,700
+The balance sheet has been a part of the toolkit now since the GFC. And at times,
+
+408
+00:37:47,700 --> 00:37:55,220
+is a very active part of the toolkit with QE especially. Do you think the Fed should introduce
+
+409
+00:37:55,940 --> 00:38:04,020
+a balance sheet projection as part of the SEP? So I always argued that the SEP should include
+
+410
+00:38:04,580 --> 00:38:11,060
+a balance sheet projection, at least when QE was underway. So in 2012, when the committee began the
+
+411
+00:38:11,060 --> 00:38:17,700
+open-ended purchase program, I thought it was an important part of the forecast. Just as I do,
+
+412
+00:38:17,700 --> 00:38:22,100
+the policy path, the path for the funds rate, I thought it was an important part of the forecast
+
+413
+00:38:22,740 --> 00:38:29,860
+to say, well, how big do you think this QE is going to be? And so I like the idea then. I guess
+
+414
+00:38:29,860 --> 00:38:34,900
+I like it now. In ordinary times, it doesn't really matter, right? The balance sheet is really boring.
+
+415
+00:38:35,380 --> 00:38:42,580
+But particularly if you're in the midst of a QE program, having people write down, how big do they
+
+416
+00:38:42,580 --> 00:38:49,060
+think that QE program is going to be? Seems pretty helpful to me. So I like the idea.
+
+417
+00:38:50,340 --> 00:38:56,180
+The arguments against it were there's a lot of uncertainty about the size and the duration of
+
+418
+00:38:56,180 --> 00:39:01,140
+purchases. There's a lot of uncertainty about the effects of purchases. They didn't really agree
+
+419
+00:39:01,140 --> 00:39:07,300
+necessarily on how powerful that tool was. And so they just didn't want to get into that.
+
+420
+00:39:08,500 --> 00:39:16,100
+And in addition, at least if you purchase programs or kind of fix size, the post-meeting statement
+
+421
+00:39:16,100 --> 00:39:24,100
+is saying we're going to buy some amount. So maybe it was less of a big deal until they got to
+
+422
+00:39:24,100 --> 00:39:29,460
+the open-ended program, then I think it really would have been helpful to say, well, how big do we
+
+423
+00:39:29,460 --> 00:39:37,700
+think this is going to be? I do worry a little that that that could overly anchor market expectations.
+
+424
+00:39:37,700 --> 00:39:47,300
+As you were saying earlier about the funds rate, I think maybe that'd be at least as true and
+
+425
+00:39:47,300 --> 00:39:55,300
+maybe more true of balance sheet purchases. So that also might be a reason for not being quite
+
+426
+00:39:55,300 --> 00:40:01,940
+so open. But there are benefits to be had from that, I think. Was there a very serious
+
+427
+00:40:01,940 --> 00:40:06,740
+consideration about including them in the SEP balance sheet projections? Did it get very far?
+
+428
+00:40:06,740 --> 00:40:12,980
+I got nowhere now. I mean, I found it interesting that the June statement
+
+429
+00:40:14,180 --> 00:40:19,860
+included a line that indicated the committee had reaffirmed ample reserves as their operating
+
+430
+00:40:19,940 --> 00:40:24,660
+regime. And some of the feedback that I got from clients was that, oh, this is
+
+431
+00:40:25,460 --> 00:40:30,500
+but a step towards putting the balance sheet on more equal footing with the funds rate,
+
+432
+00:40:30,500 --> 00:40:34,580
+and including information on it in the statement going forward. I didn't interpret it that way,
+
+433
+00:40:34,580 --> 00:40:38,180
+but we certainly got some feedback of that sort from folks.
+
+434
+00:40:39,540 --> 00:40:48,020
+I was a little surprised by that sentence, too. I took it to be maybe saying for now,
+
+435
+00:40:48,980 --> 00:40:54,020
+but it was taking the ample reserves, but setting up this thought that maybe they won't,
+
+436
+00:40:54,020 --> 00:40:57,780
+once the balance sheet task force has done its work and the committee has had to
+
+437
+00:40:57,780 --> 00:41:05,620
+just discuss this further. One other aspect, I guess, of overall forecasts, where I think the
+
+438
+00:41:05,620 --> 00:41:10,980
+Fed is a bit different than some of the other advanced economy central banks is that there's no
+
+439
+00:41:10,980 --> 00:41:17,540
+consensus forecast. We have kind of 19 individual forecasts. We don't know how the Fed funds
+
+440
+00:41:17,540 --> 00:41:23,460
+projections tie into the economic forecasts, which may limit the view on reaction functions.
+
+441
+00:41:25,060 --> 00:41:29,060
+It seems like something that would make a lot of sense to have a consensus forecast that the
+
+442
+00:41:29,060 --> 00:41:35,460
+central bank produces, and quite intuitive, but I was struck by your conversation and discussion
+
+443
+00:41:35,460 --> 00:41:41,620
+of Ben Bernanke's proposal last year at the conference, and that there seemed to be a lot of
+
+444
+00:41:41,620 --> 00:41:46,900
+impediments to actually implementing that within the Fed specifically. So just be interested in
+
+445
+00:41:47,380 --> 00:41:52,260
+your take on both why a consensus forecast doesn't seem likely from the Fed, and how that might
+
+446
+00:41:52,260 --> 00:42:01,140
+limit the ability for the Fed to talk about risks and scenarios. Yeah, so one point just at the start
+
+447
+00:42:01,940 --> 00:42:07,860
+is there's a distinction to be made between true consensus forecasts by the policy makers and a
+
+448
+00:42:07,860 --> 00:42:15,620
+staff forecast. So the ECB forecast is a staff forecast. The Bank of England is kind of a staff forecast
+
+449
+00:42:15,620 --> 00:42:22,260
+but then the NBC says it's a good place to start discussion or something like that. The
+
+450
+00:42:22,260 --> 00:42:28,900
+Ricksbank is really a consensus forecast by the policy makers. They could do that, they can do that
+
+451
+00:42:28,900 --> 00:42:35,620
+because they're five of them, and they're all located in the same place. As you probably remember
+
+452
+00:42:35,620 --> 00:42:43,940
+back in 2012, the FOMC tried to figure out how to do a consensus forecast, and Mano Man, it was
+
+453
+00:42:43,940 --> 00:42:54,340
+really hard with 19 people across the country. And so in the end, the effort ran out of steam.
+
+454
+00:42:55,220 --> 00:43:01,460
+I think we did two tests of that, if I remember correctly, and there were briefings to the committee.
+
+455
+00:43:02,900 --> 00:43:11,380
+But I think there were two issues there. One was, are you really sure you have a process that
+
+456
+00:43:11,380 --> 00:43:18,180
+will converge? So you'll be able to publish a forecast. And second, how do you deal with people
+
+457
+00:43:18,180 --> 00:43:23,620
+who just disagree? Because with 19 people with very different views of the economy,
+
+458
+00:43:24,340 --> 00:43:27,780
+probably four of them are something you're going to just say, no, this isn't my forecast,
+
+459
+00:43:27,780 --> 00:43:32,900
+I don't like it. It's different enough that I won't sign up. So you have to have some way of them
+
+460
+00:43:32,900 --> 00:43:40,580
+saying, I don't like that consensus forecast. I would do something different. And in the end, it was
+
+461
+00:43:40,580 --> 00:43:46,180
+just too hard to figure out the process and how you do all of that. So I don't think that the FOMC
+
+462
+00:43:46,180 --> 00:43:52,260
+can do that. They could have been, but I think he was suggesting, publish the staff forecast that
+
+463
+00:43:52,260 --> 00:43:59,300
+exists, of course. But one of my concerns there was it is a staff forecast. It's not the committee's
+
+464
+00:43:59,300 --> 00:44:09,780
+forecast. And I wonder if that has the same meaning to it. And I also would wonder if if I were
+
+465
+00:44:10,980 --> 00:44:16,660
+FOMC participants who really didn't like the staff forecast, how would that be captured? Again,
+
+466
+00:44:16,660 --> 00:44:21,460
+you have this issue of how to be able to send from the forecast that you're going to publish.
+
+467
+00:44:22,340 --> 00:44:30,100
+So anyway, I think it's hard to have a consensus forecast. It would be helpful to have one
+
+468
+00:44:31,140 --> 00:44:37,860
+in the sense that then you could do more naturally risks and uncertainties around that scenarios
+
+469
+00:44:37,940 --> 00:44:45,380
+and so on. We tried that too in 2012. We tried to have the committee say, well, what would you do
+
+470
+00:44:45,380 --> 00:44:55,380
+differently if the outlook evolved in some different way? They really didn't like it. And so it was
+
+471
+00:44:55,380 --> 00:45:00,980
+hard to pin them down. They wanted lots of information. Basically, the decision would depend on a
+
+472
+00:45:00,980 --> 00:45:10,020
+huge amount of detail about the scenario. And it was just very hard to get anywhere with that
+
+473
+00:45:10,020 --> 00:45:19,060
+as well. I think almost surely the scenarios would need to be model-based. And then you have to
+
+474
+00:45:19,060 --> 00:45:24,500
+get the committee comfortable with model-based scenarios and some sort of policy rule that you put
+
+475
+00:45:24,580 --> 00:45:31,540
+in to purpose or something like that to do the alternative scenarios. Bill, what do you mean by?
+
+476
+00:45:33,300 --> 00:45:37,220
+I'm sorry, I was just going to ask what do you mean by model-based scenarios in that context?
+
+477
+00:45:38,260 --> 00:45:45,620
+So given that the committee was very hard to pin down on policy paths in some alternative
+
+478
+00:45:45,620 --> 00:45:52,980
+scenario, I think you'd probably use purpose with some sort of policy rule put in. And then you could
+
+479
+00:45:52,980 --> 00:45:58,500
+say, well, but what if inflation is higher, what if output is weaker and so on? You could do some
+
+480
+00:45:58,500 --> 00:46:03,060
+scenarios. They do those, right? I mean, there are a bunch of scenarios in every teal book.
+
+481
+00:46:03,940 --> 00:46:12,100
+So you could use that machinery to do alternative scenarios. But then the committee has to be
+
+482
+00:46:12,100 --> 00:46:17,940
+comfortable with that machinery. And many of them, I think, probably wouldn't be.
+
+483
+00:46:18,020 --> 00:46:24,100
+One thing related to this, which Matt and I were discussing earlier today and yesterday
+
+484
+00:46:24,100 --> 00:46:29,780
+after the minutes, it strikes me that we get the staff forecast description of it in the minutes.
+
+485
+00:46:31,380 --> 00:46:37,620
+But we do not have the staff's assumption for the policy path in the minutes. And it's hard,
+
+486
+00:46:37,620 --> 00:46:45,380
+as you mentioned, I think, to assess that forecast in the absence of what the policy path might be.
+
+487
+00:46:46,020 --> 00:46:50,260
+And, you know, for example, in the current context, just about every policy rule that you
+
+488
+00:46:50,260 --> 00:46:54,580
+can find suggests that the policy ratio should be higher than what it is today. And so it could be
+
+489
+00:46:54,580 --> 00:46:58,660
+very plausible and reasonable that the staff forecast has rate hikes in it and that helps to bring
+
+490
+00:46:58,660 --> 00:47:03,540
+inflation down to target over time. But without that context, it's hard to interpret the staff
+
+491
+00:47:03,540 --> 00:47:10,100
+forecast that we see within the minutes. Yeah, I agree with that. I think that's some sense that's
+
+492
+00:47:10,100 --> 00:47:16,740
+intentional because the the desire in the minutes is not to tell you about the staff's views of
+
+493
+00:47:16,740 --> 00:47:24,100
+policy, but about the committee's views of policy. And so the amount of information on the staff
+
+494
+00:47:24,100 --> 00:47:30,660
+forecast is pretty limited. I mean, you could imagine, including in the minutes, like a table,
+
+495
+00:47:30,660 --> 00:47:36,580
+like table one in the SEP, right, there would give you growth and unemployment rates and inflation
+
+496
+00:47:36,580 --> 00:47:43,860
+in a policy rate over the next few years in the staff forecast. But I think that the committee
+
+497
+00:47:43,860 --> 00:47:49,780
+probably rightly thinks that could distract from the information from the committee about what they
+
+498
+00:47:49,780 --> 00:47:55,220
+think is appropriate policy. You'd end up with lots of questions from people like you saying,
+
+499
+00:47:55,220 --> 00:47:59,940
+why does the committee disagree with the staff? Why does the staff disagree with the committee?
+
+500
+00:48:00,580 --> 00:48:05,140
+And they'd rather keep the focus on the committee's views about the outlook and policy.
+
+501
+00:48:06,020 --> 00:48:08,900
+We would definitely be asking and fielding those questions. I'm sure.
+
+502
+00:48:08,900 --> 00:48:15,060
+Yeah, I mean, we do get that table. We just get it five years after the meeting in the in the briefing
+
+503
+00:48:15,060 --> 00:48:18,660
+materials that are published. I guess just to switch gears, we've been talking about the projections,
+
+504
+00:48:18,660 --> 00:48:23,940
+the forecast a lot. I'm curious coming back to a comment you made sort of where we started about
+
+505
+00:48:23,940 --> 00:48:29,220
+the the cacophony problem. You've got a lot of individuals out there sharing their own view about
+
+506
+00:48:29,220 --> 00:48:34,900
+about the outlook for the economy or for policy. You know, that's clearly one of one of the
+
+507
+00:48:34,900 --> 00:48:41,700
+challenges. Are there mechanisms available to a Fed chair to chair Worsh to actually constrain
+
+508
+00:48:43,060 --> 00:48:48,100
+that? Or is that something that the FOMC participants need to sort of make a judgment on their own
+
+509
+00:48:48,100 --> 00:48:52,740
+that they're going to speak glass or speak differently? Or is there a way that that Worsh can actually
+
+510
+00:48:52,740 --> 00:49:01,060
+you know influence that impact that determine that? Not really. I think I mean in theory the board
+
+511
+00:49:01,060 --> 00:49:07,300
+could fire a reserve bank president for talking too much, I guess. But boy, that would be the nuclear
+
+512
+00:49:07,300 --> 00:49:15,860
+option. I don't expect to see that. The committee could try to all agree that they're going to speak
+
+513
+00:49:15,860 --> 00:49:22,660
+less. Or they could try to agree as I was saying earlier that when they speak they'll try to
+
+514
+00:49:22,660 --> 00:49:28,500
+spend at least some time kind of speaking of the committee's views before they go off on their own
+
+515
+00:49:29,220 --> 00:49:36,820
+possibly dissenting views. So I think it's very hard, but I could imagine a committee that
+
+516
+00:49:36,820 --> 00:49:43,060
+that if if Worsh could commit convince people that this was a serious problem that they could try
+
+517
+00:49:43,780 --> 00:49:50,980
+to constrain themselves. One point on that is that the committee has partly created this problem
+
+518
+00:49:50,980 --> 00:49:58,900
+for itself with its guidelines on FOMC participants communication because those guidelines say
+
+519
+00:49:59,700 --> 00:50:04,740
+that FOMC participants will refrain from describing their personal views about monetary policy
+
+520
+00:50:04,740 --> 00:50:09,780
+in any meeting or conversation unless those views have already been expressed in their public
+
+521
+00:50:09,780 --> 00:50:16,740
+communications. So after those guidelines were brought in I think we saw an increase in the number
+
+522
+00:50:16,900 --> 00:50:23,300
+of speeches about the outlook and monetary policy because FOMC participants wanted to be able to talk
+
+523
+00:50:23,300 --> 00:50:28,820
+to the press. They wanted to be able to talk to visiting groups of bankers. I don't know. They
+
+524
+00:50:28,820 --> 00:50:36,500
+wanted to be able to get out and communicate. And the way you did that post guidelines was you had a
+
+525
+00:50:36,500 --> 00:50:44,820
+speech you could point to. So okay, these are my views. So they could change those rules. That doesn't
+
+526
+00:50:44,820 --> 00:50:50,900
+seem likely to me either. So I think it's just a hard problem unless you can convince the committee
+
+527
+00:50:50,900 --> 00:50:57,060
+it's a problem and get them to to try hard to constrain themselves and it gets this tough.
+
+528
+00:50:57,620 --> 00:51:01,700
+And there was no indication in the minutes yesterday that they had had a discussion of this sort
+
+529
+00:51:01,700 --> 00:51:05,460
+at the meeting where Worsh might have outlined sort of views on how they might communicate
+
+530
+00:51:05,460 --> 00:51:10,580
+differently or more effectively. Should we take should we take from that that there was no such
+
+531
+00:51:10,580 --> 00:51:14,500
+discussion or is it possible they had that and it just didn't appear in any way in the minutes?
+
+532
+00:51:14,500 --> 00:51:19,860
+If it were a serious discussion it should have been in the minutes. I assume that Worsh is leaving
+
+533
+00:51:19,860 --> 00:51:24,980
+this to the task force. The task force will come back and one of the things they could say is
+
+534
+00:51:25,700 --> 00:51:31,780
+boy, oh you are communicating too much and it's unhelpful. Here here are a couple of possible ways
+
+535
+00:51:31,780 --> 00:51:42,180
+that you could limit that and improve overall communication. Maybe one final question here and then
+
+536
+00:51:42,740 --> 00:51:49,300
+would love to get your final thoughts but Worsh should also flagged potential changes or that the
+
+537
+00:51:49,300 --> 00:51:54,660
+minutes in the transcripts would also fall under the review. Is there anything in those two documents
+
+538
+00:51:54,660 --> 00:52:00,260
+that you might anticipate could change? So I worried a little about the minutes actually. I was
+
+539
+00:52:00,260 --> 00:52:09,060
+afraid that the minutes would be paired back and would be less clear about the range of views
+
+540
+00:52:09,060 --> 00:52:16,020
+on the committee but I read them and they they seem they seem fine to me. So so that was a nice
+
+541
+00:52:16,020 --> 00:52:21,540
+a nice thing. I really did think there was a possibility they'd be they'd be trimmed back.
+
+542
+00:52:22,820 --> 00:52:31,220
+On the transcripts it is the case that the publication of the transcripts probably changed
+
+543
+00:52:31,220 --> 00:52:39,140
+meeting some. People came with more formal prepared texts that they read. They interacted
+
+544
+00:52:39,140 --> 00:52:49,620
+less live at the meeting but on the other hand boy I think it's hard to go back on publishing
+
+545
+00:52:49,620 --> 00:52:54,660
+the transcripts. I mean Congress really pushed hard to get the transcripts to be published.
+
+546
+00:52:55,460 --> 00:53:01,140
+That form of seal ultimately agreed to that. There was clearly a trade-off on how long do you
+
+547
+00:53:01,140 --> 00:53:07,060
+want to wait before you publish transcripts? They could have waited 10 years maybe instead of five
+
+548
+00:53:07,780 --> 00:53:14,820
+maybe that would have helped the meetings. But I guess I don't think that that's a big enough problem
+
+549
+00:53:14,820 --> 00:53:21,460
+that it really creates an issue that's worth solving at this point and it would be really hard
+
+550
+00:53:21,460 --> 00:53:27,940
+I think to change the publication of the transcript. Maybe just a final question here Bill.
+
+551
+00:53:28,740 --> 00:53:34,980
+Quickly one thing you you absolutely think should stay from a Fed communications perspective
+
+552
+00:53:35,700 --> 00:53:42,340
+and one thing you would like to see go or change. Okay so so one thing that I'd like to
+
+553
+00:53:42,420 --> 00:53:53,380
+say is the SAP or something broadly similar that gives you the forecast of the outlook for the
+
+554
+00:53:53,380 --> 00:54:00,580
+economy and policy. I just think it's impossible for the committee to explain itself given the policy
+
+555
+00:54:00,580 --> 00:54:07,540
+lags and given all the judgment calls they have to make when deciding on policy without being forward
+
+556
+00:54:07,540 --> 00:54:15,220
+looking without having in mind a forecast and to not talk about that to not provide that seems
+
+557
+00:54:15,220 --> 00:54:21,940
+like a big problem. So if they just abandon the SAP I'd be mighty unhappy as I said earlier right
+
+558
+00:54:21,940 --> 00:54:28,020
+I'd like to keep the dot plot but I'm a little less sure about that. In terms of additions
+
+559
+00:54:28,820 --> 00:54:35,780
+I guess I'd I would have a document around the SAP so they used to be a document but it was
+
+560
+00:54:35,780 --> 00:54:41,060
+completely formulaic and uninteresting and so they abandoned it. It didn't have to be formulaic
+
+561
+00:54:41,860 --> 00:54:49,380
+and abandoned. I could imagine a pretty interesting document that would say you know here the
+
+562
+00:54:49,380 --> 00:54:57,540
+SAP forecast. Here's some of the reasoning behind that for those forecasts. Some people have higher
+
+563
+00:54:57,540 --> 00:55:05,060
+rate pads those people had higher inflation they saw more persistence to the inflation shocks or whatever
+
+564
+00:55:05,060 --> 00:55:12,580
+it is. You could spell out some of the differences across the different forecasts and you could spell out
+
+565
+00:55:12,580 --> 00:55:19,700
+more kind of what are the assumptions that go into those forecasts. So imagine something a bit like the
+
+566
+00:55:20,820 --> 00:55:29,140
+the piece of the minutes on the staff forecast but on the SAP putting together what is the narrative
+
+567
+00:55:29,220 --> 00:55:37,460
+for these forecasts or for the the central tendency of those forecasts and what's the explanation for
+
+568
+00:55:37,460 --> 00:55:42,900
+some of the outliers. I think that would be a really interesting document and I don't think you
+
+569
+00:55:42,900 --> 00:55:47,860
+could do it at the time of the meeting but you could do it at the time of the minutes and I think
+
+570
+00:55:47,860 --> 00:55:56,470
+that would be great. So if I had one thing I could add I'd add that. Great thanks but we'll have to
+
+571
+00:55:57,430 --> 00:56:01,910
+see not this year potentially I guess but next year whether or not we get we see some of those
+
+572
+00:56:01,910 --> 00:56:07,670
+additions and changes made. Bill we'll wrap it up there. Thanks so much for taking the time
+
+573
+00:56:08,390 --> 00:56:13,590
+for your insights it's been a really interesting discussion from our perspective.
+
+574
+00:56:13,590 --> 00:56:17,590
+Thanks so much Bill. Appreciate it. Thanks Matt. That was fun.
+
+575
+00:56:18,550 --> 00:56:22,070
+If you'd like more information on anything discussed please reach out to your Deutsche Bank sales
+
+576
+00:56:22,070 --> 00:56:26,550
+representative. This is Matt Luzetti and Matt Raskin and you've been listening to Macro Matters.
+
+577
+00:56:27,510 --> 00:56:34,950
+PodSept the podcast from Deutsche Bank Research. This podcast has been produced by Deutsche Bank
+
+578
+00:56:34,950 --> 00:56:40,310
+and may contain research as defined in method 2. The information discussed is believed to be
+
+579
+00:56:40,310 --> 00:56:45,590
+reliable and has been obtained from public sources believed to be reliable although Deutsche Bank
+
+580
+00:56:45,590 --> 00:56:51,590
+makes no representation as to its accuracy or completeness. Opinions estimates and projections
+
+581
+00:56:51,590 --> 00:56:56,470
+discussed constitute the current judgment of the speaker at the time of recording. They do not
+
+582
+00:56:56,470 --> 00:57:01,750
+necessarily reflect the opinions of Deutsche Bank and are subject to change without notice.
+
+583
+00:57:01,750 --> 00:57:06,950
+For further important information please visit research.db.com
+
