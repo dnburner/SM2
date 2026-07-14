@@ -72,7 +72,7 @@ def resolve_apple_podcasts_url(url: str) -> str:
 def download_audio(url: str, workdir: Path) -> Path:
     import yt_dlp
 
-    if "podcasts.apple.com" in url:
+    if "podcasts.apple.com" in url or "itunes.apple.com" in url:
         resolved = resolve_apple_podcasts_url(url)
         if resolved != url:
             print(f"Resolved Apple Podcasts link to audio file: {resolved}")
