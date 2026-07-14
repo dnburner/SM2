@@ -1,0 +1,8 @@
+# Podcast Transcripts
+
+Auto-generated index, newest first. New entries are added automatically by the
+"Transcribe Podcast" GitHub Actions workflow.
+
+- **2026-07-09** — [Macro Matters: FOMC June Minutes & Fed Communications Under Chair Worsh](PROD0000000000633153.txt) ([srt](PROD0000000000633153.srt)) — *PodSET (Deutsche Bank Research)*
+- **unknown date** — [State of Distressed Debt — July 2026 edition](BLM3865992185.txt) ([srt](BLM3865992185.srt)) — *FICC Focus (Bloomberg Intelligence)*
+- **unknown date** — [S6 E4: The Nuances in Credit Underwriting that Most People Miss with Frank Rotman](S6 E4： The Nuances in Credit Underwriting that Most People Miss with Frank Rotman - Fintech Takes (1).txt) ([srt](S6 E4： The Nuances in Credit Underwriting that Most People Miss with Frank Rotman - Fintech Takes (1).srt)) — *Fintech Takes*
