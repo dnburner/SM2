@@ -137,13 +137,7 @@ def _format_upload_date(upload_date):
 
 def download_audio(url: str, workdir: Path):
     import yt_dlp
-
-    apple_meta = None
-    if "podcasts.apple.com" in url or "itunes.apple.com" in url:
-        resolved, apple_meta = resolve_apple_podcasts_url(url)
-        if resolved != url:
-            print(f"Resolved Apple Podcasts link to audio file: {resolved}")
-            url = resolved
+    from yt_dlp.utils import DownloadError
 
     outtmpl = str(workdir / "%(title).200s.%(ext)s")
     ydl_opts = {
@@ -160,9 +154,31 @@ def download_audio(url: str, workdir: Path):
         "quiet": False,
     }
 
-    with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-        info = ydl.extract_info(url, download=True)
-        filename = ydl.prepare_filename(info)
+    def run_ydl(target_url):
+        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+            info = ydl.extract_info(target_url, download=True)
+            return info, ydl.prepare_filename(info)
+
+    is_apple_podcasts = "podcasts.apple.com" in url or "itunes.apple.com" in url
+    apple_meta = None
+    resolved_url = url
+
+    if is_apple_podcasts:
+        # yt-dlp has native Apple Podcasts support and correctly scopes to
+        # the exact episode id in the URL, so prefer it - it's more likely
+        # to stay correct as Apple's site changes than our own scraping.
+        try:
+            info, filename = run_ydl(url)
+        except DownloadError as e:
+            print(f"yt-dlp's native Apple Podcasts handling failed ({e}); "
+                  f"falling back to iTunes lookup + RSS resolver...")
+            resolved_url, apple_meta = resolve_apple_podcasts_url(url)
+            if resolved_url == url:
+                raise
+            print(f"Resolved Apple Podcasts link to audio file: {resolved_url}")
+            info, filename = run_ydl(resolved_url)
+    else:
+        info, filename = run_ydl(url)
 
     # after FFmpegExtractAudio, the extension changes to mp3
     audio_path = Path(filename).with_suffix(".mp3")
@@ -177,7 +193,7 @@ def download_audio(url: str, workdir: Path):
         "title": (apple_meta or {}).get("title") or info.get("title") or audio_path.stem,
         "show": (apple_meta or {}).get("show") or info.get("uploader"),
         "pub_date": (apple_meta or {}).get("pub_date") or _format_upload_date(info.get("upload_date")),
-        "source_url": url,
+        "source_url": resolved_url,
     }
     return audio_path, meta
 
