@@ -1,0 +1,1156 @@
+1
+00:00:01,490 --> 00:00:08,490
+PodCent, the podcast from Deutsche Bank Research with interviews on current economic and financial topics.
+
+2
+00:00:08,490 --> 00:00:13,490
+Listen as economists and analysts from Deutsche Bank present their views.
+
+3
+00:00:14,490 --> 00:00:20,490
+Good afternoon, everyone. My name is Ed Reardon. I head up the Securitized Research Team at Deutsche Bank.
+
+4
+00:00:20,490 --> 00:00:25,490
+Today, we're doing a DB PodCent structure thoughts on our mid-year review.
+
+5
+00:00:25,490 --> 00:00:28,490
+So we published our mid-year just this morning.
+
+6
+00:00:28,490 --> 00:00:31,490
+And we wanted to go over some of the key themes in it.
+
+7
+00:00:31,490 --> 00:00:43,490
+So I'm joined here today by the team, Kevin DeRouin on ABS, Bippel Sinha on CNBS, Jamie Flannik on CLOs, and Doug Runtie on Aircraft ABS.
+
+8
+00:00:43,490 --> 00:00:52,490
+And I'm going to just kick it off with kind of an overview of DB's perspective on the economy, which is the word that they use is resilient.
+
+9
+00:00:52,490 --> 00:01:07,490
+So they are forecasting low 2% growth and point to an economy that's weathered tariffs, inflation, higher interest rates, the Iran war, higher oil prices, and a 6.6% budget deficit.
+
+10
+00:01:07,490 --> 00:01:12,490
+So we are writing the AI investment boom, which we'll touch on here.
+
+11
+00:01:12,490 --> 00:01:16,490
+And a couple of other numbers that I would just point out before we get into it.
+
+12
+00:01:16,490 --> 00:01:21,490
+One is unemployment. We expect that to remain low at 4.3% through next year.
+
+13
+00:01:21,490 --> 00:01:27,490
+And then on terms of rates, Fed on hold for the foreseeable future.
+
+14
+00:01:27,490 --> 00:01:31,490
+And the 10-year forecast is at 4.7 to end this year.
+
+15
+00:01:31,490 --> 00:01:33,490
+So that's the kind of backdrop.
+
+16
+00:01:33,490 --> 00:01:35,490
+The key word is resilient.
+
+17
+00:01:35,490 --> 00:01:39,490
+And I think that is a word we'd also use to describe issuance.
+
+18
+00:01:39,490 --> 00:01:41,490
+So we're going to kick it off with issuance.
+
+19
+00:01:41,490 --> 00:01:48,490
+And maybe we'll start with Kavan to go over his issuance forecast for the year and any noteworthy trends there.
+
+20
+00:01:48,490 --> 00:02:01,490
+Sure. So we increased our full year forecast to 360 billion on the strength of just a substantial increase in issuance senior to date.
+
+21
+00:02:01,490 --> 00:02:12,490
+Our largest ABS subsector, which is auto ABS, is essentially flat year over year, which generally wouldn't point to growth and overall supply.
+
+22
+00:02:12,490 --> 00:02:16,490
+Credit card student loan equipment ABS are coming in line with our forecast.
+
+23
+00:02:16,490 --> 00:02:29,490
+So really the year over year growth and overall issuance has been driven by esoteric ABS, which is sort of a catch all category for anything that doesn't fit neatly into the others.
+
+24
+00:02:29,490 --> 00:02:44,490
+We've seen very strong supply in data center, fiber, aircraft, whole business, unsecured consumer loans this year, which is really driving that increase.
+
+25
+00:02:44,490 --> 00:02:46,490
+Just do a round robin here, Beppo.
+
+26
+00:02:46,490 --> 00:02:51,490
+In CNBS, we are calling for 160 billion for the full year.
+
+27
+00:02:51,490 --> 00:02:58,490
+We are keeping our projection roughly flat what we had projected in the beginning of this year.
+
+28
+00:02:58,490 --> 00:03:03,490
+Year to date issuance is about 86 billion, which is up 20% year over year.
+
+29
+00:03:03,490 --> 00:03:11,490
+Post-COVID structural shift continue to be in place. CNBS is increasingly becoming a SASB market.
+
+30
+00:03:11,490 --> 00:03:15,490
+More than half of CNBS issuance volume is coming from SASB.
+
+31
+00:03:15,490 --> 00:03:23,490
+Conduit is shrinking, smaller deals shorter tenor, now predominantly a five year paper.
+
+32
+00:03:23,490 --> 00:03:27,490
+Conduit accounts for just 15% of the issuance.
+
+33
+00:03:27,490 --> 00:03:34,490
+Conduit still has more outstanding than SASB as of today, but SASB should be able to overtake.
+
+34
+00:03:34,490 --> 00:03:46,490
+Conduit volume by year end. Lastly, CRY-CLO's issuance is strong on a gross basis, but net supply has been roughly flat over the last 12 months.
+
+35
+00:03:46,490 --> 00:03:48,490
+That's it.
+
+36
+00:03:48,490 --> 00:03:54,490
+Yeah, in CLOs, we're currently tracking at 75 billion year to date.
+
+37
+00:03:54,490 --> 00:03:59,490
+We think we'll probably reach 80 billion by the mid-year point.
+
+38
+00:03:59,490 --> 00:04:12,490
+Our full year forecast is at 190 billion, which obviously sounds a bit rich from where we are at current levels, with 110 billion to catch up in H2.
+
+39
+00:04:12,490 --> 00:04:21,490
+We think we can get there just because of some of the headwinds that you mentioned at the top with the Iranian War.
+
+40
+00:04:21,490 --> 00:04:32,490
+I think a unique feature of CLOs as well is just the blowback related to software and the other line credit concerns that brought with it.
+
+41
+00:04:32,490 --> 00:04:42,490
+We think that these headwinds that made both pricing and therefore issuance a little bit choppy in H1 will dissipate into H2.
+
+42
+00:04:42,490 --> 00:04:54,490
+Also, when looking at H2 of last year, the monthly average was 18 billion, which is roughly what we need to get to or 190 billion target by the end of this year.
+
+43
+00:04:54,490 --> 00:05:01,490
+But we think with some tailwinds coming down the pike for us over the next month or two, we think it's doable.
+
+44
+00:05:02,490 --> 00:05:08,490
+In aviation, we are well on the way for a record year of issuance for less or aircraft ABS.
+
+45
+00:05:08,490 --> 00:05:16,490
+And probably the second best year in a decade for less or debt overall, including corporate recourse debt.
+
+46
+00:05:16,490 --> 00:05:20,490
+Aircraft ABS issuance here today is approximately 8 billion dollars.
+
+47
+00:05:20,490 --> 00:05:29,490
+Our previous forecast that we put out last November was for 11 to 13 billion of issuance of aircraft ABS in 2026.
+
+48
+00:05:29,490 --> 00:05:43,490
+Our new forecast is for 15 to 17 billion dollars of aircraft ABS issuance and total aircraft less or issuance, including recourse corporate debt of 32 to 36 billion dollars.
+
+49
+00:05:43,490 --> 00:05:50,490
+It will be a mix of regular issuers that we've seen in the past as well as new names we expect.
+
+50
+00:05:50,490 --> 00:05:54,490
+And let me just round it out on the non-agency RNBS side.
+
+51
+00:05:54,490 --> 00:05:58,490
+Our forecast is 215 billion gross, 80 billion net.
+
+52
+00:05:58,490 --> 00:06:07,490
+So far, it's been really fueled by non-QM issuance, but where we do see growth potential is in helox and closed end seconds.
+
+53
+00:06:07,490 --> 00:06:16,490
+And just the overall numbers that we're looking at here across all of these products is the trillion dollars gross issuance and net issuance of just 270 billion.
+
+54
+00:06:16,490 --> 00:06:23,490
+So that will come into play in just a second when we talk about some of the macro themes for the different sectors.
+
+55
+00:06:23,490 --> 00:06:31,490
+But maybe I could just ask everyone to highlight the one trend that they think is most important for their sector.
+
+56
+00:06:31,490 --> 00:06:35,490
+And Jamie, why don't you kick us off on that particular issue?
+
+57
+00:06:35,490 --> 00:06:40,490
+Yeah, I would say the one, and this is actually more of a macro theme than anything.
+
+58
+00:06:40,490 --> 00:06:53,490
+But the one thing that seems to really be blowing the CLO market, well, maybe multiple things coming into H2, but one thing in particular that we saw on H1 is just simply the repracing of the yield curve.
+
+59
+00:06:53,490 --> 00:07:01,490
+Coming into the year, I think the market was forecasting our most forecasters were forecasting about two 25 basis point rate cuts.
+
+60
+00:07:02,490 --> 00:07:21,490
+That subsequently got reprised, I believe some home in March to being on hold, if not now showing the probability 60% or so probability of a rate hike by the FOMCs found on December meeting.
+
+61
+00:07:22,490 --> 00:07:27,490
+All this has been a creative really to two things in the CLO market.
+
+62
+00:07:27,490 --> 00:07:35,490
+On one hand in the secondary market, volatility is great when it comes to relative value trading for CLO managers.
+
+63
+00:07:35,490 --> 00:07:42,490
+And therefore, the secondary trace levels that we've seen this year is up 35% year over year.
+
+64
+00:07:43,490 --> 00:07:57,490
+The second thing which has been a creative to the CLO market has been CLO ETF inflows retail investors oftentimes are more yield buyers than total return buyers.
+
+65
+00:07:57,490 --> 00:08:05,490
+Because of this, we've seen upwards of 9.5 billion coming into US CLO ETFs this year.
+
+66
+00:08:05,490 --> 00:08:18,490
+We think this trend holds into H2 as well, but I would say that probably that macro driver has been one of the most positive tailwinds that we've seen so far in the year.
+
+67
+00:08:18,490 --> 00:08:23,490
+Doug, how about on the aircraft ABSI? What's the most critical issue or trend to highlight?
+
+68
+00:08:23,490 --> 00:08:28,490
+I think I'll take a word that you used a couple of times earlier, resilience.
+
+69
+00:08:28,490 --> 00:08:37,490
+The sector has been remarkably resilient even with the headwinds of the Iran War and the resulting rise in fuel prices beginning in March.
+
+70
+00:08:37,490 --> 00:08:42,490
+Issuances continued after the start of the conflict and spreads have actually tightened.
+
+71
+00:08:42,490 --> 00:08:55,490
+Now with the situation potentially resolving in the Middle East and fuel prices potentially sharply lower and moving down as we speak, aircraft ABS fundamentals look poised to get even better.
+
+72
+00:08:55,490 --> 00:09:04,490
+So a strong aircraft market, airline profitability up, issuance seems poised again for record issuance levels.
+
+73
+00:09:04,490 --> 00:09:11,490
+Bill, how about from your side on CNBS, we've seen resilient issuances you mentioned, but anything that you would highlight on the CNBS side?
+
+74
+00:09:12,490 --> 00:09:29,490
+So this trend we have flagged in our piece, special services have shifted from extent and pretend to actively cleaning the distress backlog and this shift is driving both liquidation volume and loss severity is higher.
+
+75
+00:09:29,490 --> 00:09:41,490
+About 1.8 billion loan volume has been liquidated year to date and analyzed base running 60% above 2025 liquidation volume.
+
+76
+00:09:41,490 --> 00:09:49,490
+Office accounts for more than half of this liquidation volume, but what is important to note is severities.
+
+77
+00:09:49,490 --> 00:10:00,860
+Losses are coming in around 65%, well above 45 to 50% range that we saw in the prior cycle.
+
+78
+00:10:00,860 --> 00:10:02,860
+Kevin, how about on the ABS side?
+
+79
+00:10:02,860 --> 00:10:08,860
+Well, Doug stole my answer, but I would again highlight the resilience.
+
+80
+00:10:08,860 --> 00:10:15,860
+When you look at it, probably the biggest theme in ABS is here, it's been the strength and the new issue market.
+
+81
+00:10:15,860 --> 00:10:39,860
+When you consider the Iran War blowing out spreads, causing market disruptions to be in a position now, we're up year over year versus what was a record year last year and spreads have come back in and retrace their widening for the most part.
+
+82
+00:10:39,860 --> 00:10:50,860
+It just really points to a very resilient ABS market with just a diverse array of asset types that are that are backing the bonds.
+
+83
+00:10:50,860 --> 00:10:58,260
+So let me wrap it up on the macro side for the one trend, which is demand surge.
+
+84
+00:10:58,260 --> 00:11:05,260
+So the title for the mid year piece was actually demand surge pricing and that is coming from all of the inflows.
+
+85
+00:11:05,260 --> 00:11:09,260
+Jamie just mentioned the inflows coming into CLOs by ETFs.
+
+86
+00:11:09,260 --> 00:11:26,260
+We're also seeing inflows into the credit sector by a new ID sales, which is insurance selling annuities and needing to put that money into higher yielding credit and then also into the credit funds mutual funds and ETFs that buy credit.
+
+87
+00:11:26,260 --> 00:11:48,260
+So the total projected inflows into credit or 500 billion, we think a lot of that is being driven by baby boomers and demographics, them needing to buy more fixed income, but that is really a defining characteristic in my mind of the current securitization market and the demand for for bonds.
+
+88
+00:11:49,260 --> 00:12:01,260
+With that, maybe we can move to a credit and or actually, no, let's stop for a second. I think probably you couldn't have a podcast today without mentioning AI.
+
+89
+00:12:01,260 --> 00:12:14,260
+So if there's something to talk about in AI and technology for your sector, we'll go over that now and we'll start with cave on just because data center issuance has been so strong and it's been such a hot topic.
+
+90
+00:12:15,260 --> 00:12:23,260
+Again, one of the maybe top three topics in the ABS universe this year is data center.
+
+91
+00:12:23,260 --> 00:12:40,260
+It's seen substantial growth year over year and is contributing to again to the overall increase in supply, but it's actually coming in behind our forecasted pace for the year, which might be a little surprising.
+
+92
+00:12:41,260 --> 00:13:01,260
+So, you know, it's important to keep in mind that, you know, when you look at the amounts of capex that the hyperscalers are, you know, expected to spend this year upwards of 700, 800 billion, you know, the stuff that's being securitized are facilities that are stabilized.
+
+93
+00:13:01,260 --> 00:13:04,260
+So fully constructed, energized, leased.
+
+94
+00:13:04,260 --> 00:13:08,260
+So it takes time for the supply to become securitizable.
+
+95
+00:13:08,260 --> 00:13:19,260
+You know, what do you, again, when you look at the stuff in the headlines, the mega sized AI training facilities, these really haven't been included in collateral for securitizations at this point.
+
+96
+00:13:19,260 --> 00:13:21,260
+So it's just important to sort of keep that in mind.
+
+97
+00:13:21,260 --> 00:13:23,260
+We do think that the pace picks up a little bit.
+
+98
+00:13:23,260 --> 00:13:34,260
+We think we hit our base case forecast for, you know, data center ABS, which is 25 billion and CMBS, which is 15 billion by the end of the year.
+
+99
+00:13:34,260 --> 00:13:48,260
+So maybe just staying on the topic of AI then in terms of office demand for, from AI tenants, people do you have any perspective for the tenant demand from AI companies?
+
+100
+00:13:48,260 --> 00:13:57,260
+In near term, AI is a net positive for office leasing, but in long term, it may be a threat to office demand.
+
+101
+00:13:57,260 --> 00:14:10,260
+According to CBR, since 2019, AI companies have leased roughly 21 million square feet of space just in Bay Area and about 10 million in Manhattan, Boston and Seattle.
+
+102
+00:14:10,260 --> 00:14:16,260
+In longer term, the fear is that AI may slow down entry level white collar jobs.
+
+103
+00:14:16,260 --> 00:14:27,260
+As per the data, overall unemployment rate is still low, but unemployment rate are up most for recent college graduates.
+
+104
+00:14:27,260 --> 00:14:44,900
+It is difficult to predict the future, but in my view, the effect on office demand will likely be gradual, slower tenant headcount growth, less need for expansion and weaker long term absorption.
+
+105
+00:14:44,900 --> 00:14:49,900
+Okay, so some positives from cave on some positive on the leasing front for AI users.
+
+106
+00:14:49,900 --> 00:14:57,900
+And then I know software has been a big topic for CLOs and they are probably on the other side of the AI equation.
+
+107
+00:14:57,900 --> 00:15:01,900
+So Jamie, anything on the on that side of things to highlight?
+
+108
+00:15:01,900 --> 00:15:08,900
+Definitely, let me try and keep it positive, I know maybe balance, I should say.
+
+109
+00:15:08,900 --> 00:15:16,900
+On the surface, yeah, software has been a problem sector if you will for CLOs.
+
+110
+00:15:16,900 --> 00:15:23,900
+CLOs typically, your average CLO has 11 or 12% of exposure to the sector.
+
+111
+00:15:23,900 --> 00:15:32,900
+If you roll in business services, which oftentimes are tech or software related companies as well, you get up to closer to 20%.
+
+112
+00:15:32,900 --> 00:15:42,900
+So definitely any sort of impact when it comes to credit or depressing through that sector really impacts CLOs quite substantially.
+
+113
+00:15:42,900 --> 00:15:54,900
+In this year, at the end of January heading into February, we saw AI disruption fears really take hold of investor sentiment.
+
+114
+00:15:54,900 --> 00:16:05,900
+Coming into the year, software loans were pricing on average around 95, 96 by the end of February, kind of at the height of the software scare.
+
+115
+00:16:05,900 --> 00:16:12,900
+They were pricing below 80, which is considered to be distress territory.
+
+116
+00:16:12,900 --> 00:16:34,900
+So a complete reversal for this sector, which has been I think really interesting, and this is hopefully where the balance tone comes in, is that if you look at the number of loans within CLOs that saw a price rise from the period of beginning of the year.
+
+117
+00:16:34,900 --> 00:16:50,900
+So January to when the peak of the sell-off was happening, so call it first or second week of March, only 7% of software index loans in CLOs saw a price gain.
+
+118
+00:16:50,900 --> 00:16:54,900
+So more or less the entire sector sold off in CLOs.
+
+119
+00:16:54,900 --> 00:17:03,900
+If you fast forward though and look at that midway point in March to today, roughly 48% have seen a price gain.
+
+120
+00:17:03,900 --> 00:17:18,900
+So we've seen I think investors by this point digesting the headlines and coming up with a workable thesis as to where the possible winners, who the possible winners and losers may be moving forward.
+
+121
+00:17:18,900 --> 00:17:29,420
+And really see the investor sentiment coming into a better balance after what was a pretty bleak couple of months for it.
+
+122
+00:17:29,420 --> 00:17:39,420
+All right, incredibly, there is even an aircraft ABS angle to the AI boom. So Doug, go ahead and give us your perspective on AI and aircraft.
+
+123
+00:17:39,420 --> 00:17:47,420
+Well, I can't really say that aviation is AI adjacent, perhaps though it is a few degrees of separation away.
+
+124
+00:17:47,420 --> 00:17:53,420
+There is one company in the aviation field that has talked about using older jet engines for data center power.
+
+125
+00:17:53,420 --> 00:18:02,420
+That company stock rose tremendously after the announcement, although other lessores have not yet picked up on the concept, at least not publicly.
+
+126
+00:18:02,420 --> 00:18:07,420
+The idea of turning jet engines into power plants does in fact make sense.
+
+127
+00:18:07,420 --> 00:18:14,420
+Many gas-powered power plants today are based on a jet engine that is used to power the Boeing 767, for example.
+
+128
+00:18:14,420 --> 00:18:26,420
+But these so-called arrow-devarivative power plants require a lot more equipment to turn a jet engine which produces thrust after all into a power source that produces electrons.
+
+129
+00:18:27,420 --> 00:18:33,420
+So I guess in summary, the concept makes sense. It's going to require a lot more work.
+
+130
+00:18:33,420 --> 00:18:44,930
+And I think it will be some time before we see it actually have a material effect on economics of aircraft and engine leasing more broadly.
+
+131
+00:18:44,930 --> 00:18:50,930
+So all about the power for the data centers. All right, so let's switch over now to credit.
+
+132
+00:18:50,930 --> 00:18:56,930
+So this is kind of what we spend most of our time on here in the, in the Securitized Research Group.
+
+133
+00:18:56,930 --> 00:19:00,930
+So I'm going to ask Kavan to give us kind of his update on the state of the consumer.
+
+134
+00:19:00,930 --> 00:19:06,930
+And then I'm going to ask each individual analyst to highlight what their biggest credit concern is for their sector.
+
+135
+00:19:06,930 --> 00:19:10,930
+And I'll kind of loop in a rates.
+
+136
+00:19:10,930 --> 00:19:14,930
+If there's anything that's relevant on the rates here to mention it as well.
+
+137
+00:19:14,930 --> 00:19:19,930
+But Kavan, give us a say to the consumer. And then I'm going to pass it around for biggest concerns for each credit sector.
+
+138
+00:19:19,930 --> 00:19:27,930
+Sure. If we were giving letter grades to the state of the US consumer, we'd call it a B at present.
+
+139
+00:19:27,930 --> 00:19:36,930
+So down slightly from a B plus when we published our 2026 year ahead outlook last year, breaking that down at prime and subprime.
+
+140
+00:19:36,930 --> 00:19:40,930
+I'd say prime is an A minus B plus subprime is a C.
+
+141
+00:19:41,930 --> 00:19:46,930
+You know, on the positive side, the unemployment rates actually decreased. The economy continues to grow.
+
+142
+00:19:46,930 --> 00:19:50,930
+So again, very positive things. Unemployment.
+
+143
+00:19:50,930 --> 00:19:59,930
+You know, job losses, the primary driver for for losses in historically and consumer ABS pools.
+
+144
+00:20:00,930 --> 00:20:08,930
+In terms of headwinds, consumer delinquencies point to some weakness at the lower end of the income credit spectrum.
+
+145
+00:20:08,930 --> 00:20:14,930
+Inflation is on the rise again. Food and gas prices are straining household budgets.
+
+146
+00:20:14,930 --> 00:20:17,930
+Consumers are saving less. The personal savings rate is down.
+
+147
+00:20:17,930 --> 00:20:21,930
+And real wage growth is currently negative.
+
+148
+00:20:21,930 --> 00:20:26,930
+Looking at other indicators, consumer sentiment, consumer confidence are low.
+
+149
+00:20:27,930 --> 00:20:34,930
+Although that's probably related to how high gas prices are, because there is a correlation there.
+
+150
+00:20:34,930 --> 00:20:42,930
+So even with, you know, with a sold labor market, you know, the rising inflation means that rate cuts are not in the forecast.
+
+151
+00:20:42,930 --> 00:20:48,930
+So, you know, not really going to see rate relief anytime soon.
+
+152
+00:20:49,930 --> 00:21:02,930
+So, you know, on balance, I'd say that, you know, the headwinds are, you know, putting the US consumer in a slightly weaker state than they were, you know, near the end of last year.
+
+153
+00:21:02,930 --> 00:21:07,930
+And your biggest concern for the consumer would be the subprime rating as a C.
+
+154
+00:21:07,930 --> 00:21:22,930
+Yeah. You know, there's, you know, I go to industry conferences and listen to lenders and, you know, the common theme is that, you know, this, the narrative of the K-shape economy is real.
+
+155
+00:21:22,930 --> 00:21:27,930
+And there are some weakness in, you know, the consumers at the lower end of the credit spectrum.
+
+156
+00:21:27,930 --> 00:21:31,930
+So, you know, to some extent, this is always an issue.
+
+157
+00:21:32,930 --> 00:21:42,930
+But, you know, the rising gas prices, I think, has had some meaningful impact on subprime model performance this year.
+
+158
+00:21:42,930 --> 00:21:55,930
+You know, we didn't see the sort of improvement or, you know, sort of closing the gap in terms of year of your performance in subprime model that we had expected given how strong expectations were for this year's tax refund season.
+
+159
+00:21:55,930 --> 00:21:59,930
+And I think, you know, high gas prices are one of the culprits there.
+
+160
+00:21:59,930 --> 00:22:07,930
+I am concerned, you know, looking forward, you know, to see if there's any spill over into the prime segment.
+
+161
+00:22:07,930 --> 00:22:12,930
+Again, these, these folks generally are in good shape.
+
+162
+00:22:12,930 --> 00:22:21,930
+You know, if you own a home, you own financial assets, you know, you're, you've seen substantial appreciation, which is supporting your spending.
+
+163
+00:22:21,930 --> 00:22:30,930
+So, Doug, can I kick it over to you because obviously the consumer is reflected in demand for flying miles.
+
+164
+00:22:30,930 --> 00:22:34,930
+So, maybe give us some perspective on the consumer from your side.
+
+165
+00:22:34,930 --> 00:22:37,930
+And then also what you think is the biggest credit concern for your sector.
+
+166
+00:22:37,930 --> 00:22:39,930
+Sure. Thanks.
+
+167
+00:22:39,930 --> 00:22:47,930
+Most airlines make money from people sitting in the front of the plane, call it the top two to three deciles of the income brackets.
+
+168
+00:22:47,930 --> 00:22:56,930
+And these people are doing quite well, aided by the wealth effect, unemployment low income rising, real estate prices, as Kavan mentioned, going up.
+
+169
+00:22:56,930 --> 00:23:07,930
+This tremendous wealth effect has really created a lot more price in elasticity for airplane seats than people might have expected just a few years ago.
+
+170
+00:23:08,930 --> 00:23:22,930
+Airlines, though, with a more demand stimulus model, particularly in developing countries where passengers are literally moving from buses and trains to planes, is their income and consumer confidence rise, do face more challenges.
+
+171
+00:23:22,930 --> 00:23:24,930
+And I guess that's my biggest concern.
+
+172
+00:23:24,930 --> 00:23:33,930
+The large established airlines, which are the largest users of airplanes are, in fact, in many cases doing well because their consumers are doing well.
+
+173
+00:23:33,930 --> 00:23:40,930
+However, the demand stimulus model where a lot of the growth and aircraft demand is could be facing more challenges.
+
+174
+00:23:40,930 --> 00:23:46,930
+Now, $5 fair rise for people in the front of a Delta Kavan might not matter very much.
+
+175
+00:23:46,930 --> 00:23:54,930
+A $5 or $10 price rise in ticket prices in developing Asia can make a big difference in underlying demand.
+
+176
+00:23:57,620 --> 00:24:16,620
+So when I think about the resilience theme in terms of credit, I oftentimes think of CNBS maybe finding it a little bit more challenging to fit that description given some of the downgrades and some of the challenges in office, but what is your biggest credit concern for the CNBS sector?
+
+177
+00:24:16,620 --> 00:24:24,620
+The biggest credit concern in CNBS is the magnitude of realized losses that we are seeing in distanced assets.
+
+178
+00:24:24,620 --> 00:24:33,620
+Over the past several years, services were extending and modifying these loans in the anticipation of recovery when the rates will come down.
+
+179
+00:24:33,620 --> 00:24:37,620
+This created a massive backlog of loans in special.
+
+180
+00:24:37,620 --> 00:24:46,620
+Conduit special servicing rate is at 11.5%, and office special servicing rate is at 20%.
+
+181
+00:24:46,620 --> 00:24:51,620
+So now, specials are prioritizing to clear this backlog.
+
+182
+00:24:51,620 --> 00:25:01,620
+As I mentioned earlier, losses are coming in around 65%, well above 45% to 50%, range we saw during GFC.
+
+183
+00:25:01,620 --> 00:25:06,620
+I would say that bill is coming due for extent and pretend.
+
+184
+00:25:06,620 --> 00:25:18,060
+Jamie, you talked a little bit about software on the CLO side. Is that your biggest credit concern or what would you list on the CLO side?
+
+185
+00:25:19,060 --> 00:25:28,060
+That is our biggest credit concern. It is just the number of maturities that are coming up in 2028 that may find it difficult to refinance.
+
+186
+00:25:28,060 --> 00:25:35,060
+Roughly 25% of the loans in the sector outstanding are maturing at that date.
+
+187
+00:25:35,060 --> 00:25:46,060
+There has been some refinancing of that underlying collateral poll, but I think for some of the troubled borrowers as we head deeper into this year and particularly into 2027,
+
+188
+00:25:46,060 --> 00:25:51,060
+there are going to be some major headwinds for a few of them.
+
+189
+00:25:51,060 --> 00:25:58,060
+I would say a second, just to lump in here, I had mentioned that software was trading below 90.
+
+190
+00:25:58,060 --> 00:26:13,060
+That would be the rating equivalent of being put on a credit watch for the sector, but there is an increasingly large tail end of the loan poll that is now trading below 80.
+
+191
+00:26:13,060 --> 00:26:20,060
+If trading below 90 means credit watch, trading below 80 means more likely a rating downgrade.
+
+192
+00:26:20,060 --> 00:26:26,060
+We are now at around 7% at this time last year. It is around 3.2%.
+
+193
+00:26:26,060 --> 00:26:37,060
+What tends to happen when that tail of the market expands, like we are seeing right now, is that the default rate picks up typically 6 to 8 months later.
+
+194
+00:26:37,060 --> 00:26:44,060
+Currently in terms of defaults from a trailing 12 month rate, we are currently sitting around 3% in the loan market.
+
+195
+00:26:44,060 --> 00:26:50,060
+Would not be surprised if that takes up closer to 4% by the end of the year.
+
+196
+00:26:50,060 --> 00:26:54,060
+Let me just round it out with the non-agency RNBS comment.
+
+197
+00:26:54,060 --> 00:27:05,060
+I think one of the things that is happening in the non-agency sector is we have got very intense competition for loans, which oftentimes will lead to stretched underwriting.
+
+198
+00:27:05,060 --> 00:27:25,060
+This is when I think the credit part of a securitized analyst job can be the most difficult is when you have got a market that is kind of a wash with cash, very intense competition for the lending side, and they are introducing new products or new parameters that are slowly and gradually stretching that underwriting box.
+
+199
+00:27:25,060 --> 00:27:40,060
+That is when oftentimes you see mistakes if there is ever a hiccup on the economy or underwriting mistakes, so that would say intense competition would be my biggest credit concern on the non-agency side.
+
+200
+00:27:40,060 --> 00:27:47,060
+I think with that we will move into relative value and where we see opportunities in securitized.
+
+201
+00:27:47,060 --> 00:27:54,060
+We always want to talk about credit that is what we spend most of our time doing, so we can always find something that we are concerned about.
+
+202
+00:27:54,060 --> 00:28:02,060
+When I looked at spread forecasts for the underlying sectors, they were mostly wider, but not by much.
+
+203
+00:28:02,060 --> 00:28:08,060
+I would say a couple of basis points wider across the securitized sector in terms of our forecast.
+
+204
+00:28:08,060 --> 00:28:20,060
+If I could just give a little bit of perspective for where spreads are away from securitized is investment grade corporates are today around 74 bips, high yield corporates are 284 bips.
+
+205
+00:28:20,060 --> 00:28:34,060
+Both of those are within spitting distance of 25 year lows, so if you think about securitized and how it fits into the broader credit market, there are still lots of opportunities.
+
+206
+00:28:34,060 --> 00:28:45,060
+So let me just go start going around with the best opportunity in your sector, what's the spreads, why do you like it, maybe BIPO-1 and we start with you.
+
+207
+00:28:45,060 --> 00:28:46,060
+Yes.
+
+208
+00:28:46,060 --> 00:28:49,060
+So I prefer SASB mes over conduit.
+
+209
+00:28:49,060 --> 00:28:55,060
+With SASB you get transparent collateral and sponsored selection.
+
+210
+00:28:55,060 --> 00:29:00,060
+And if you are comfortable with acid you can move down the stack and pick up higher yield.
+
+211
+00:29:00,060 --> 00:29:09,060
+SASB is singly pricing at so far 240 bips, you'll have all in yields higher than corporate double B.
+
+212
+00:29:09,060 --> 00:29:18,060
+Conduit USB has been diversification, but with smaller deals and fewer loans that benefit has diminished.
+
+213
+00:29:18,060 --> 00:29:26,170
+A couple of large loan defaults can quickly push losses higher up the cap stack.
+
+214
+00:29:26,170 --> 00:29:29,170
+Kvon, on the ABS side, lots of different sectors.
+
+215
+00:29:29,170 --> 00:29:32,170
+I know, so I have a couple here.
+
+216
+00:29:32,170 --> 00:29:37,170
+On the short plane of vanilla side, I like prime auto ABS seniors and equipment seniors.
+
+217
+00:29:37,170 --> 00:29:47,170
+I'd say the three years in particular look wide to bank cards and could actually see a little bit of tightening relative to bank card.
+
+218
+00:29:47,170 --> 00:29:52,170
+Away from that, I like rental car, IG subs.
+
+219
+00:29:52,170 --> 00:29:58,170
+I think single A's, unlike some other ABS assets, I haven't really retraced widening that we've seen here today.
+
+220
+00:29:58,170 --> 00:30:02,170
+And I like the fundamentals there, very stable use car market at present.
+
+221
+00:30:02,170 --> 00:30:09,170
+And again, like the spread pickup to other auto ABS sub-sectors, you know, in sort of the triple A space away from the plane vanilla.
+
+222
+00:30:09,170 --> 00:30:11,170
+I like private student loan seniors.
+
+223
+00:30:11,170 --> 00:30:19,170
+You can get 100 basis points of spread and, you know, call it a three year weighted average life, which I think looks attractive.
+
+224
+00:30:19,170 --> 00:30:24,170
+And then just, you know, versus corporates, I'd say data center, hyper scale seniors.
+
+225
+00:30:24,170 --> 00:30:33,170
+You know, or I'd say we're, you know, the top tier stuff is about 160 basis points over for a five year single A hyper scaler.
+
+226
+00:30:33,170 --> 00:30:39,800
+Like the carry there and the spread pickup to corporates.
+
+227
+00:30:39,800 --> 00:30:41,800
+Doug, on your side.
+
+228
+00:30:41,800 --> 00:30:49,800
+Well, it's present the aircraft ABS sector are relatively tied for senior tranches in particular, looking at historic precedent.
+
+229
+00:30:49,800 --> 00:30:54,800
+Senior tranches in the secondary and primary are plus 150 to 160.
+
+230
+00:30:54,800 --> 00:31:01,800
+So we believe that opportunities in the sector are more idiosyncratic across the space, rather than broad based.
+
+231
+00:31:01,800 --> 00:31:08,800
+We do think there's some interesting opportunities that can be found in sub tranches of early vintage deals that are trading at a discount dollar price.
+
+232
+00:31:08,800 --> 00:31:17,800
+And are well positioned for repayment at par from aircraft sales where the market for aircraft sales is still extremely strong.
+
+233
+00:31:17,800 --> 00:31:34,800
+We believe that senior trench debt offers fair value and prefer current generation seniors due to relative to the mezzanine tranches due to post COVID changes and cash flow waterfalls that favor the seniors and more recent deals in a downside scenario.
+
+234
+00:31:37,210 --> 00:31:48,210
+Jamie, just looking at your spread forecast, I have it roughly two wider to 126 on the triple A's and 10 wider to 295 triple B's.
+
+235
+00:31:48,210 --> 00:31:54,210
+That was one of the more benign forecasts. What do you like in terms of CLOs?
+
+236
+00:31:55,210 --> 00:32:06,210
+I think probably what undergirds that spread forecast is that again, we do see a pickup in new issuance occurring in H2.
+
+237
+00:32:06,210 --> 00:32:15,210
+So we do think that there's going to be in order for that to happen that there's going to be spreads trading within a relatively tight range.
+
+238
+00:32:15,210 --> 00:32:23,210
+I think the flip side of that has been there still have been a number of repricings this year, even though new issues pulled back.
+
+239
+00:32:23,210 --> 00:32:33,210
+Repricings look cheap to us right now, particularly for for refi single A's and triple B's and resets.
+
+240
+00:32:33,210 --> 00:32:40,210
+They're both trading about 20 basis points wider than their comps and new issue.
+
+241
+00:32:40,210 --> 00:32:42,210
+So that looks attractive to us.
+
+242
+00:32:42,210 --> 00:32:53,210
+I would say a second two is just private credit CLOs, obviously a large negative sentiment at the game part of the year around software.
+
+243
+00:32:53,210 --> 00:33:03,210
+Maybe equally large stemming from from last year and still trickling over into BDCs this year as well when it comes to private credit concerns.
+
+244
+00:33:03,210 --> 00:33:08,210
+Because of that, private credit CLOs have also traded off quite a bit this year.
+
+245
+00:33:08,210 --> 00:33:22,210
+Triple A's right now are offering upwards of 30 basis points on average versus their BSL counter parts, double A's at 40 and then going even further down the stack, single A's at 60 basis points.
+
+246
+00:33:22,210 --> 00:33:28,210
+So those would be the two relative value picks for us repricings as well as private credit CLOs.
+
+247
+00:33:28,210 --> 00:33:33,210
+Part of if I could again round it out on the not agency on BS side, we like triple A's.
+
+248
+00:33:33,210 --> 00:33:40,210
+We actually think that the triple A spreads can go tighter from their current levels of T plus 115 call it five to 10 tighter.
+
+249
+00:33:40,210 --> 00:33:48,210
+We think that there's nice carry there for a short duration bond together with a little bit of roll down and then we also do like double B's for de leveraging.
+
+250
+00:33:48,210 --> 00:33:59,210
+So when we looked at bonds, it's right around 18 months from prepays that you get to a loss-adjusted subordination that would typically justify an upgrade to triple B.
+
+251
+00:33:59,210 --> 00:34:07,210
+So we do like double B's in the mid 200s to high 200s for the non-QM sector.
+
+252
+00:34:07,210 --> 00:34:18,210
+So I guess one of the things the themes from our forecast is maybe slightly wider but the carry will be attractive versus IG corporates.
+
+253
+00:34:18,210 --> 00:34:29,210
+So this is a difficult message in my experience for a securitized credit analyst when it doesn't matter what your your bugaboo credit issues are.
+
+254
+00:34:29,210 --> 00:34:42,210
+They all kind of get washed out when demand is as strong as it is today. So you typically see credit curves flatten a lower amount of pickup from your off-the-run issuers or your esoteric sectors.
+
+255
+00:34:42,210 --> 00:34:49,210
+It's a challenging market for credit analysts for investors as well when they're cut back on allocation.
+
+256
+00:34:49,210 --> 00:34:59,210
+So it doesn't mean that we disregard credit. We still try to pick our spots but I think we've all outlined a couple that we find cheap.
+
+257
+00:34:59,210 --> 00:35:09,210
+Is there anything that anyone would highlight on the sectors they feel like are a little rich or they wouldn't participate as aggressively right now?
+
+258
+00:35:09,210 --> 00:35:20,210
+Keva? Sure. I'd say for playing vanilla triple A's credit card ABS looks a little bit rich. I'd rather own prime auto seniors away from that.
+
+259
+00:35:20,210 --> 00:35:31,610
+I'd say time share triple A seniors in the low mid 70s look a little rich right now. I'd rather own privacy loans at 100 over.
+
+260
+00:35:31,610 --> 00:35:44,610
+In CMBS I would say condo triple B it looks cheap but it is actually rich. If you look at the new issue pricing it is at roughly 4-10 bips which seems attractive versus corporates.
+
+261
+00:35:44,610 --> 00:35:51,610
+But if you look at historical data more than half of triple B's have been downgraded.
+
+262
+00:35:51,610 --> 00:36:04,610
+And as I mentioned it only takes one or two large loan defaults when the losses can go up higher up the stack. So the risk reward isn't as attractive what it seems.
+
+263
+00:36:04,610 --> 00:36:15,610
+And I would say if you ever want a little uplift to feel about your sector you can always talk to the CMBS analyst on your team to feel a bit better about your security sector.
+
+264
+00:36:15,610 --> 00:36:29,610
+So look I think in RNBS we think that as single family rentals are a little bit tight you know the sector the structure there has changed has become a little bit more highly levered and they're used a couple of structural tweaks to help the deals work.
+
+265
+00:36:29,610 --> 00:36:38,610
+We just find better value elsewhere. So with that we're at about 35 minutes in so we'll do a lightning round.
+
+266
+00:36:38,610 --> 00:36:59,610
+Maybe the biggest potential either the biggest potential surprise for your sector what people aren't talking about that they should be what people are spending too much time talking about that they shouldn't maybe just give a lightning round kind of answer what's the biggest potential surprise or what gets too much air time.
+
+267
+00:36:59,610 --> 00:37:02,610
+Jamie why don't you kick us off.
+
+268
+00:37:02,610 --> 00:37:20,610
+Yeah sure I would say that the biggest surprise that well I think there'll be a few surprises that unfold in age two but I think when in particular is that the USC a little ETF market has the potential to reach 20 billion of inflows by the end of this year.
+
+269
+00:37:20,610 --> 00:37:38,610
+And this would be remarkable because again we're forecasting a right right around 190 billion so right around 200 billion that would be roughly 10% of the market this year and we see this as a growing part of the CO market of course moving forward.
+
+270
+00:37:38,610 --> 00:37:47,610
+But you know I would say this is probably perhaps one story that has not been talked about quite enough is just how resilient that part of the market has been.
+
+271
+00:37:48,610 --> 00:37:58,610
+Well I like we kick it off with a positive surprise Doug can you keep us going with positive surprises or positive I'll go with what are people not talking about that they should be thinking about.
+
+272
+00:37:58,610 --> 00:38:09,610
+One word engines we talked about engines earlier as a potential power plant but engines broadly in the sector are a really interesting issue.
+
+273
+00:38:09,610 --> 00:38:27,610
+We've actually seen an onset of circumstances where nearly new airplanes are being broken up and thrown away because the two engines are worth more together as engines than they are when attached to an airplane.
+
+274
+00:38:27,610 --> 00:38:45,610
+It's a really bizarre dynamic where we've seen prices of new airplanes go up contractually roughly 3 to 4% per year yet the prices of the engines if they're purchased alone are going up by 8 to 13% a year.
+
+275
+00:38:45,610 --> 00:39:14,610
+So engine costs engine maintenance costs are becoming a rising issue for airlines globally ultimately as prices go up supply demand kicks in some concern that engine pricing might be one of the real barriers to significant further growth of traffic in this industry it's something to keep an eye out on and we'll talk about it in our upcoming conference in September.
+
+276
+00:39:14,610 --> 00:39:27,610
+So that's roughly the equivalent of the theme from the graduate where they say one word plastic your one word is engines okay great and the conference just to have everyone at the date in their mind it's.
+
+277
+00:39:27,610 --> 00:39:56,610
+Yes from September 8th through September 10th that's the week of US Labor Day we will be hosting our 16th annual aviation forum last year here in New York where we'll be having it again we had more than 750 people in attendance to meet with less or aviation manufacturers and airlines this year we have 32 leasing companies committed to speak 30 of those 32 leasing companies
+
+278
+00:39:56,610 --> 00:40:10,950
+will be represented by their chief executive officer president or managing partner so please speak to your Deutsche Bank sales coverage to get an invitation to this event on September 8th through 10th.
+
+279
+00:40:10,950 --> 00:40:17,950
+All right back to the positive potential surprise or things that people are talking about too much or not enough people.
+
+280
+00:40:17,950 --> 00:40:41,950
+So biggest potential surprise for me would be a rate cut before year end that would be good for Sierra and CNBC market and one topic which is under discussed even though data centers continue to receive disproportionate market attention I feel that people are not talking enough about lease structures of these data centers.
+
+281
+00:40:41,950 --> 00:40:52,950
+Reportedly some data center leases include termination options to good by power access interruptions so I would say that.
+
+282
+00:40:52,950 --> 00:41:07,950
+Kevan how about on the ABS side sure I'd say on the maybe too much airtime question I'd say the New York Fed consumer credit panel the frequency data this is the the frequency data that shows up in the household debt and credit report.
+
+283
+00:41:08,950 --> 00:41:26,950
+You know I'd say the K shaped economy narrative is pretty well accepted at this point in the liquid season or problem but this data over states the liquid sees by including defaulted loans it's not comparable to the delinquency numbers we see reported in monthly service reports and ABS but it's frequently cited in the headlines.
+
+284
+00:41:26,950 --> 00:41:55,950
+And I think even today in the Wall Street Journal was an article about fed delinquencies okay last one at least I'll round it out with a positive surprise we could see a very significant pick up and he locks and second lean securitizations there's $34 trillion of home equity trapped in people's homes and they will be looking to unlock that over the course of the next few years but if I could just kind of round it out with revisiting that theme of resilience.
+
+285
+00:41:55,950 --> 00:42:12,950
+Securitized market has come through all of those same things that the economy has gone through with very strong credit stories very strong issue in stories and actually has been a real source of spread pickup and yield pickup for the investors that are active in the space.
+
+286
+00:42:12,950 --> 00:42:23,950
+We think that'll still be a very attractive place to be over the course of the next six months and appreciate all of the feedback we get on our research.
+
+287
+00:42:23,950 --> 00:42:36,950
+And please feel free to reach out to any of the analysts here and engage them on any of the comments they made and always appreciate your your time to listen to the potsept and thanks for joining us today.
+
+288
+00:42:55,870 --> 00:43:12,870
+The Deutsche Bank makes no representation as to its accuracy or completeness opinions estimates and projections discussed constitute the current judgment of the speaker at the time of recording they do not necessarily reflect the opinions of Deutsche Bank and a subject to change without notice.
+
+289
+00:43:12,870 --> 00:43:16,870
+For further important information please visit research.db.com
+
